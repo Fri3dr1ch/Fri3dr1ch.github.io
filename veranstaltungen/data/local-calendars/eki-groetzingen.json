@@ -4,8 +4,8 @@
     "name": "Evangelische Kirche Grötzingen",
     "region": "Grötzingen",
     "url": "https://eki-groetzingen.de/terminkalender/",
-    "status": "ok",
-    "lastAttemptAt": "2026-11-29T07:35:28+00:00",
+    "status": "error",
+    "lastAttemptAt": "2026-11-29T12:01:44+00:00",
     "lastSuccessAt": "2026-11-29T07:35:28+00:00",
     "refreshHours": 24,
     "recordCount": 100,
@@ -18,7 +18,8 @@
     "coverageEnd": "2027-11-25",
     "coverageNote": "Alle 100 ausdrücklich datierten Einträge von 5 veröffentlichten Ergebnisseiten. Ortsangaben aus Übersicht und Termindetails.",
     "extractionMethod": "deterministic-html",
-    "llmRequired": false
+    "llmRequired": false,
+    "lastError": "ValueError: EKI: Ergebnisumfang verändert oder Paginierung ignoriert"
   },
   "events": [
     {
