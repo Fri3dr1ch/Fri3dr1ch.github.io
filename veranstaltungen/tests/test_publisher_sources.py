@@ -151,8 +151,13 @@ class PublisherSourceTests(unittest.TestCase):
         rows, meta = ps.bergdoerfer_records(page(1, 101), url, lambda _:page(2, 102))
         self.assertEqual([r['recordId'] for r in rows], ['101', '102'])
         self.assertEqual(meta['pagesFetched'], 2)
-        with self.assertRaisesRegex(ValueError, 'Ergebnisumfang'):
-            ps.bergdoerfer_records(page(1, 101), url, lambda _:page(2, 102, total=3))
+        def fetch_mismatched_page(page_url):
+            if 'pagerPage_f1092ea5=2' in page_url:
+                return page(2, 102, total=3)
+            return page(1, 101)
+
+        with self.assertRaisesRegex(ValueError, 'Seite 2: erwartet 2–2 von 2, erhalten 2–2 von 3'):
+            ps.bergdoerfer_records(page(1, 101), url, fetch_mismatched_page)
 
         def with_external_link(raw):
             return raw.replace(b'href="/termine-2/detail/', b'href="https://example.org/termine-2/detail/')
