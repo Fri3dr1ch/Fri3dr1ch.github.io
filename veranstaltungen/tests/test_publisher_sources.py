@@ -119,6 +119,26 @@ class PublisherSourceTests(unittest.TestCase):
         self.assertEqual(rows[0]['location'], 'Evang. Kirche Hohenwettersbach, Hohenwettersbach')
         self.assertEqual((rows[0]['startTime'], rows[0]['endTime']), ('16:00', '18:00'))
 
+    def test_bergdoerfer_normalizes_the_known_cms_detail_host(self):
+        base_url = 'https://www.bergdoerfer.info/termine-2/'
+        cms_host = 'www.stiftung-jakobskirche.de'
+        path = '/termine-2/detail/termin/id/910669-gottesdienst-mit-taufen/'
+        page = '''<div class="v-kachel"><div class="date">So. 29.11.2026</div>
+        <div class="v-kachel-titel"><a href="{href}"><h4 class="title">Gottesdienst mit Taufen</h4></a></div></div>'''
+
+        rows, metadata = ps.bergdoerfer_records(
+            page.format(href=f'https://{cms_host}{path}?vt=1&amp;cb-id=193413').encode(), base_url,
+            lambda url: self.fail('unexpected request: ' + url))
+        self.assertEqual(rows[0]['recordId'], '910669')
+        self.assertEqual(rows[0]['url'], f'https://www.bergdoerfer.info{path}?vt=1&cb-id=193413')
+        self.assertNotIn('lastError', metadata)
+
+        for href in (f'http://{cms_host}{path}', f'https://{cms_host}:8443{path}',
+                     f'https://{cms_host}/another-list/detail/termin/id/910669-event/',
+                     f'https://{cms_host}{path}#fragment', f'https://example.org{path}'):
+            with self.subTest(href=href):
+                self.assertEqual(ps.bergdoerfer_page(page.format(href=href).encode(), base_url), [None])
+
     def test_bergdoerfer_does_not_save_only_first_page_of_cms_listing(self):
         url = 'https://www.bergdoerfer.info/termine-2/'
         def page(number, record_id, total=2):

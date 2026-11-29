@@ -302,7 +302,15 @@ def bergdoerfer_page(raw, base_url):
         links = card.xpath('.//div[contains(concat(" ",normalize-space(@class)," ")," v-kachel-titel ")]//a[@href]')
         link = _one(links, 'Bergdörfer Detail-Link')
         try:
-            url = _same_host_url(base_url, link.get('href'))
+            href = link.get('href')
+            target = urlsplit(href)
+            # The CMS sometimes renders this listing with the foundation's hostname.
+            # Its event route also serves the same record on the congregation's site.
+            if (target.scheme == 'https'
+                    and target.netloc == 'www.stiftung-jakobskirche.de'
+                    and re.fullmatch(r'/termine-2/detail/termin/id/[0-9]+-[^/]+/?', target.path)):
+                href = target._replace(netloc=urlsplit(base_url).netloc).geturl()
+            url = _same_host_url(base_url, href)
         except ValueError:
             # Count the card during pagination without publishing its link.
             records.append(None)
