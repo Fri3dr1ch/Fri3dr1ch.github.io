@@ -97,6 +97,39 @@ class EkiCalendarTests(unittest.TestCase):
                 fetch,_=self.fetch_pages({**pages,2:bad})
                 with self.assertRaises(ValueError):eki.fetch_records(fetch)
 
+    def test_pagination_restarts_from_page_one_with_a_fresh_query(self):
+        pages = self.paged()
+        stale_first = pages[1].replace(b'von 7', b'von 8').replace(b'Kirchenchor', b'Veralteter Termin')
+        seen = []
+
+        def fetch(url):
+            query = parse_qs(urlsplit(url).query)
+            number = int(query.get('pagerPage_f1092ea5', ['1'])[0])
+            token = query.get('_calendar_refresh', [None])[0]
+            seen.append((number, token))
+            if token is None:
+                return stale_first if number == 1 else pages[number]
+            # The CMS copies the extra parameter into its generated pager links.
+            refresh = f'?_calendar_refresh={token}&amp;pagerPage_'.encode()
+            return pages[number].replace(b'?pagerPage_', refresh)
+
+        rows, metadata = eki.fetch_records(fetch)
+        self.assertEqual(rows, eki.parse_listing(self.fixture()))
+        self.assertEqual(metadata['pagesFetched'], 3)
+        self.assertEqual(seen[:2], [(1, None), (2, None)])
+        token = seen[2][1]
+        self.assertTrue(token)
+        self.assertEqual(seen[2:], [(1, token), (2, token), (3, token)])
+
+    def test_persistent_page_mismatch_retries_only_once(self):
+        pages = self.paged()
+        pages[2] = pages[2].replace(b'von 7', b'von 8')
+        fetch, seen = self.fetch_pages(pages)
+        with self.assertRaisesRegex(ValueError, r'Seite 2: erwartet 4–6 von 7, erhalten 4–6 von 8'):
+            eki.fetch_records(fetch)
+        self.assertEqual(len(seen), 4)
+        self.assertTrue(all('_calendar_refresh=' in url for url in seen[2:]))
+
     def test_same_calendar_pagination_supports_optional_trailing_slash(self):
         for mixed in (False,True):
             with self.subTest(mixed=mixed):

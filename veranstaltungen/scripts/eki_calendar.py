@@ -5,13 +5,18 @@ Recurrences are never expanded: each imported record has an actual source row.
 """
 from datetime import datetime
 import re
-from urllib.parse import parse_qsl,urljoin,urlsplit,urlunsplit
+from urllib.parse import parse_qsl,urlencode,urljoin,urlsplit,urlunsplit
+from uuid import uuid4
 
 from lxml import html
 
 URL='https://eki-groetzingen.de/terminkalender/'
 CMS_ALIAS='eki-groetzingen.eki-musterhausen.de'
 ORGANIZER='Evangelische Kirche in Grötzingen'
+
+
+class _InconsistentPagination(ValueError):
+    pass
 
 def title_location(title):
     # These titles name the actual venue. The CMS sometimes shows a general
@@ -82,7 +87,7 @@ def parse_listing(raw, *, allow_pagination=False):
     return records
 
 
-def pagination(raw, url=URL):
+def pagination(raw, url=URL, *, refresh_query=None):
     tree=html.fromstring(raw.decode('utf-8') if isinstance(raw,bytes) else raw)
     pagers=tree.xpath('//*['+has_class('termine-pager')+']')
     if not pagers:return None
@@ -106,12 +111,14 @@ def pagination(raw, url=URL):
                 or target.path not in {origin.path,origin.path.rstrip('/')}):
             raise ValueError('EKI: unerwartetes Paginierungsziel')
         query=parse_qsl(target.query,keep_blank_values=True)
+        if refresh_query in query:
+            query.remove(refresh_query)
         if len(query)!=1 or not re.fullmatch(r'pagerPage_[A-Za-z0-9]+',query[0][0]) or not re.fullmatch(r'[1-9]\d*',query[0][1]):
             raise ValueError('EKI: unbekannte Paginierungsparameter')
         key,value=query[0];number=int(value)
         if number>100:raise ValueError('EKI: zu viele Ergebnisseiten')
         keys.add(key)
-        pages[number]=urlunsplit((origin.scheme,origin.netloc,origin.path,target.query,''))
+        pages[number]=urlunsplit((origin.scheme,origin.netloc,origin.path,urlencode(query),''))
         if link.get('aria-current')=='page' or 'pager-active-page' in (link.get('class') or '').split():
             active.append(number)
     if links and (len(keys)!=1 or len(active)!=1):
@@ -123,7 +130,24 @@ def pagination(raw, url=URL):
 
 
 def fetch_listing_pages(first, fetch, url, parse_page):
-    info=pagination(first,url)
+    try:
+        return _fetch_listing_pages(first, fetch, url, parse_page)
+    except _InconsistentPagination as error:
+        # Different cache entries can represent different versions of the list.
+        # Start again at page one with a fresh query shared by the entire scan.
+        print(f'{url}: {error} Paginierung wird einmal neu abgerufen.', flush=True)
+        refresh_query = ('_calendar_refresh', uuid4().hex)
+
+        def fetch_fresh(page_url):
+            target = urlsplit(page_url)
+            query = urlencode([refresh_query, *parse_qsl(target.query, keep_blank_values=True)])
+            return fetch(target._replace(query=query).geturl())
+
+        return _fetch_listing_pages(fetch_fresh(url), fetch_fresh, url, parse_page, refresh_query=refresh_query)
+
+
+def _fetch_listing_pages(first, fetch, url, parse_page, *, refresh_query=None):
+    info=pagination(first,url,refresh_query=refresh_query)
     first_records=parse_page(first)
     pages={1:first_records}
     if info:
@@ -134,10 +158,17 @@ def fetch_listing_pages(first, fetch, url, parse_page):
             raise ValueError('EKI: erste Ergebnisseite oder Seitenzahl ist ungültig')
         pending={}
         def inspect(page,number,records):
+            start, end = (number - 1) * size + 1, min(number * size, total)
             if (not page or page['total']!=total or page['key']!=info['key'] or page['current']!=number
-                    or page['start']!=(number-1)*size+1 or page['end']!=min(number*size,total)
-                    or len(records)!=page['end']-page['start']+1):
-                raise ValueError('EKI: Ergebnisumfang verändert oder Paginierung ignoriert')
+                    or page['start']!=start or page['end']!=end or len(records)!=end-start+1):
+                received = (
+                    f"{page['start']}–{page['end']} von {page['total']}, aktive Seite {page['current']}, "
+                    f"{len(records)} Termine" if page else "keine Paginierung"
+                )
+                raise _InconsistentPagination(
+                    f'Ergebnisumfang verändert oder Paginierung ignoriert. Seite {number}: '
+                    f'erwartet {start}–{end} von {total}, erhalten {received}.'
+                )
             for n,url in page['pages'].items():
                 if not 1<=n<=count:raise ValueError('EKI: verlinkte Seite liegt außerhalb des Ergebnisumfangs')
                 if n not in pages:pending[n]=url
@@ -146,7 +177,7 @@ def fetch_listing_pages(first, fetch, url, parse_page):
             number=min(pending)
             raw=fetch(pending.pop(number))
             records=parse_page(raw)
-            page=pagination(raw,url)
+            page=pagination(raw,url,refresh_query=refresh_query)
             pages[number]=records
             inspect(page,number,records)
         if set(pages)!=set(range(1,count+1)):
