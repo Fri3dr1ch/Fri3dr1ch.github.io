@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:38:36+00:00",
+  "generatedAt": "2026-11-30T08:34:04+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 412,
+    "venues": 408,
     "venueStatuses": {
       "missing": 9,
       "online": 4,
       "queued": 7,
       "excluded": 9,
-      "review": 28,
-      "resolved": 355
+      "review": 30,
+      "resolved": 349
     },
-    "upcomingEvents": 1333,
+    "upcomingEvents": 1319,
     "eventStatuses": {
-      "resolved": 1192,
-      "missing": 87,
-      "review": 29,
+      "resolved": 1177,
+      "missing": 86,
+      "review": 31,
       "queued": 9,
       "online": 6,
       "excluded": 10
     }
   },
   "lookup": {
-    "requested": 10,
+    "requested": 6,
     "failures": []
   },
   "rows": [
@@ -169,48 +169,6 @@
       ]
     },
     {
-      "key": "venue-86c9256b3fc01bc65cf3",
-      "location": "",
-      "scope": "soellingen",
-      "scopeLabel": "Pfinztal-Söllingen",
-      "status": "missing",
-      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "naturfreunde-soellingen"
-      ],
-      "sources": [
-        "NaturFreunde Söllingen"
-      ],
-      "examples": [
-        {
-          "id": "naturfreunde-soellingen-6163615aeb54bd193e1f2592-2026-11-29-unknown",
-          "title": "Martin, Traudel, Max, Leonie, Hoschi",
-          "date": "2026-11-29",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        },
-        {
-          "id": "naturfreunde-soellingen-d9a690cc188dd73f5e93bf2a-2026-12-09-1400",
-          "title": "Wander- und Rentnertreff",
-          "date": "2026-12-09",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        },
-        {
-          "id": "naturfreunde-soellingen-ac89c2ff94677f0d01c55d92-2027-03-12-1900",
-          "title": "OWGV JHV",
-          "date": "2027-03-12",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        }
-      ]
-    },
-    {
       "key": "venue-80fdf1c0ee6118a7776f",
       "location": "Online-Veranstaltung",
       "scope": "karlsruhe",
@@ -249,6 +207,42 @@
           "title": "Wie kommen wir gut durch die Autonomiephase und bleiben trotzdem entspannt?",
           "date": "2026-12-03",
           "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/wie_kommen_wir_gut_durch_die_autonomiephase-2"
+        }
+      ]
+    },
+    {
+      "key": "venue-86c9256b3fc01bc65cf3",
+      "location": "",
+      "scope": "soellingen",
+      "scopeLabel": "Pfinztal-Söllingen",
+      "status": "missing",
+      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "naturfreunde-soellingen"
+      ],
+      "sources": [
+        "NaturFreunde Söllingen"
+      ],
+      "examples": [
+        {
+          "id": "naturfreunde-soellingen-d9a690cc188dd73f5e93bf2a-2026-12-09-1400",
+          "title": "Wander- und Rentnertreff",
+          "date": "2026-12-09",
+          "url": "https://www.naturfreunde-soellingen.de/kalender/"
+        },
+        {
+          "id": "naturfreunde-soellingen-ac89c2ff94677f0d01c55d92-2027-03-12-1900",
+          "title": "OWGV JHV",
+          "date": "2027-03-12",
+          "url": "https://www.naturfreunde-soellingen.de/kalender/"
         }
       ]
     },
@@ -827,6 +821,109 @@
       ]
     },
     {
+      "key": "venue-d26407b5adffef1ad113",
+      "location": "Durlach",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-node-2288130419",
+          "name": "Karlsruhe-Durlach",
+          "latitude": 49.0020232,
+          "longitude": 8.4624774,
+          "address": "Hauptbahnstraße, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/2288130419",
+          "category": "railway",
+          "type": "stop",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Hauptbahnstraße",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-2958859135",
+          "name": "Karlsruhe-Durlach",
+          "latitude": 49.0021033,
+          "longitude": 8.4623351,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/2958859135",
+          "category": "railway",
+          "type": "stop",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-2958859136",
+          "name": "Karlsruhe-Durlach",
+          "latitude": 49.0020956,
+          "longitude": 8.4622543,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/2958859136",
+          "category": "railway",
+          "type": "station",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-4040952278",
+          "name": "Karlsruhe-Durlach",
+          "latitude": 49.0021672,
+          "longitude": 8.4629473,
+          "address": "Hauptbahnstraße, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4040952278",
+          "category": "railway",
+          "type": "stop",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Hauptbahnstraße",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-e1bfd41cd0484f03",
+          "title": "Kostümführung",
+          "date": "2026-12-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/kostumfuhrung-1"
+        }
+      ]
+    },
+    {
       "key": "venue-d3f9b4c8ca2a300099da",
       "location": "Durlach (siehe Beschreibung)",
       "scope": "durlach",
@@ -1369,6 +1466,81 @@
           "title": "Postwachstum – zukunftsfähig Wohlstand schaffen",
           "date": "2026-12-09",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/postwachstum_zukunftsfahig_wohlstand_schaffen"
+        }
+      ]
+    },
+    {
+      "key": "venue-636802aeae3587fb6c46",
+      "location": "Jüdische Kultusgemeinde Karlsruhe K.d.ö.R.",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Mehrere gleich gut passende Kartenobjekte; Auswahl erforderlich.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-way-86984129",
+          "name": "Neue Synagoge",
+          "latitude": 49.0164624,
+          "longitude": 8.3872214,
+          "address": "Knielinger Allee 11, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/86984129",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "city": "Karlsruhe",
+          "district": "Nordstadt",
+          "locality": "Hardtwaldsiedlung",
+          "street": "Knielinger Allee",
+          "houseNumber": "11",
+          "score": 0.273,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-430010538",
+          "name": "Knielinger Allee 11",
+          "latitude": 49.0166564,
+          "longitude": 8.3873242,
+          "address": "Knielinger Allee 11, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/430010538",
+          "category": "building",
+          "type": "office",
+          "city": "Karlsruhe",
+          "district": "Nordstadt",
+          "locality": "Hardtwaldsiedlung",
+          "street": "Knielinger Allee",
+          "houseNumber": "11",
+          "score": 0.12,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Knielinger Allee 11",
+          "city": "Karlsruhe",
+          "postalCode": "76133",
+          "address": "Knielinger Allee 11, 76133 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/chanukka_feier_der_judischen_kultusgemeinde"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-906526bd43b98456",
+          "title": "Chanukka-Feier der Jüdischen Kultusgemeinde Karlsruhe K.d.ö.R.",
+          "date": "2026-12-08",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/chanukka_feier_der_judischen_kultusgemeinde"
         }
       ]
     },
@@ -3409,7 +3581,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 44,
+      "eventCount": 43,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -3423,12 +3595,6 @@
         "Kulturhalle Remchingen"
       ],
       "examples": [
-        {
-          "id": "kulturhalle-remchingen-remchinger-weihnachtsdorf-2026-3-2026-11-29-1200",
-          "title": "Remchinger Weihnachtsdorf",
-          "date": "2026-11-29",
-          "url": "https://www.kulturhalle-remchingen.de/events/maerkte/remchinger-weihnachtsdorf-2026-3"
-        },
         {
           "id": "kulturhalle-remchingen-blutspende-2026-2026-11-30-1430",
           "title": "Blutspende",
@@ -3446,6 +3612,12 @@
           "title": "The Best of Black Gospel",
           "date": "2026-12-17",
           "url": "https://www.kulturhalle-remchingen.de/events/kh-va/the-best-of-black-gospel"
+        },
+        {
+          "id": "remchingen-3196-2026-12-19-2000",
+          "title": "Improvisationstheater Springmaus - Merry Christmaus",
+          "date": "2026-12-19",
+          "url": "https://www.kulturhalle-remchingen.de/events/comedy-kabarett/springmaus"
         }
       ]
     },
@@ -4199,7 +4371,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 17,
+      "eventCount": 18,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -5594,67 +5766,6 @@
       ]
     },
     {
-      "key": "venue-c1425733d9e93a55d45a",
-      "location": "Waldenserkirche, Palmbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-100292905",
-        "name": "Waldenserkirche",
-        "latitude": 48.9458719,
-        "longitude": 8.4819152,
-        "address": "Talstraße 43a, 76228 Karlsruhe-Palmbach",
-        "url": "https://www.openstreetmap.org/way/100292905",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Talstraße",
-        "houseNumber": "43a",
-        "city": "Karlsruhe",
-        "district": "Palmbach"
-      },
-      "candidates": [],
-      "eventCount": 10,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-910690",
-          "title": "Abendgottesdienst",
-          "date": "2026-11-29",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910690-abendgottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-910795",
-          "title": "Gottesdienst mit Abendmahl",
-          "date": "2026-12-13",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910795-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-910863",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910863-krippenspiel/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-923543",
-          "title": "Christmette",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923543-christmette/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
       "key": "venue-ca00d1f8165b07393a28",
       "location": "Das Sandkorn Theater & Mehr",
       "scope": "karlsruhe",
@@ -5876,6 +5987,67 @@
           "title": "Musik und Wort Das Kleine Konzert in der Evangelischen Kirche Weingarten",
           "date": "2027-06-27",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/947/musik-und-wort-das-kleine-konzert-in-der-evangelischen-kirche-weingarten"
+        }
+      ]
+    },
+    {
+      "key": "venue-c1425733d9e93a55d45a",
+      "location": "Waldenserkirche, Palmbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-100292905",
+        "name": "Waldenserkirche",
+        "latitude": 48.9458719,
+        "longitude": 8.4819152,
+        "address": "Talstraße 43a, 76228 Karlsruhe-Palmbach",
+        "url": "https://www.openstreetmap.org/way/100292905",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Talstraße",
+        "houseNumber": "43a",
+        "city": "Karlsruhe",
+        "district": "Palmbach"
+      },
+      "candidates": [],
+      "eventCount": 9,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-910795",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2026-12-13",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910795-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-910863",
+          "title": "Krippenspiel",
+          "date": "2026-12-24",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910863-krippenspiel/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-923543",
+          "title": "Christmette",
+          "date": "2026-12-24",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923543-christmette/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-910896",
+          "title": "Gesamtgottesdienst",
+          "date": "2026-12-25",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910896-gesamtgottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -6782,153 +6954,6 @@
       ]
     },
     {
-      "key": "venue-389f07a15fc328c26527",
-      "location": "Karlsburg (Pfinzgaumuseum) Pfinztalstraße 9 76227 Karlsruhe",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-4799734265",
-        "name": "Pfinzgaumuseum",
-        "latitude": 48.9984162,
-        "longitude": 8.4738459,
-        "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/4799734265",
-        "category": "tourism",
-        "type": "museum",
-        "street": "Pfinztalstraße",
-        "houseNumber": "9"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-4799734265",
-          "name": "Pfinzgaumuseum",
-          "latitude": 48.9984162,
-          "longitude": 8.4738459,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4799734265",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-23229362",
-          "name": "Karlsburg",
-          "latitude": 48.998476,
-          "longitude": 8.4738226,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/23229362",
-          "category": "building",
-          "type": "public",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-10294884305",
-          "name": "Trausaal Karlsburg Standesamt Durlach",
-          "latitude": 48.9988361,
-          "longitude": 8.4739368,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/10294884305",
-          "category": "office",
-          "type": "government",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.39,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-5782635777",
-          "name": "Karlsburg",
-          "latitude": 48.998607,
-          "longitude": 8.4744796,
-          "address": "Karlsburgstraße, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/5782635777",
-          "category": "highway",
-          "type": "bus_stop",
-          "street": "Karlsburgstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-764051158",
-          "name": "Karlsburg",
-          "latitude": 48.9988286,
-          "longitude": 8.4740299,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/764051158",
-          "category": "amenity",
-          "type": "toilets",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 7,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-12147-2026-11-29-1100",
-          "title": "Achtung Zugdurchfahrt! Spielzeugeisenbahnen in Betrieb",
-          "date": "2026-11-29",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12147&tx_events2_events%5Btimestamp%5D=1795946400&cHash=ade567831ce79174d7c8badd5bca01e3"
-        },
-        {
-          "id": "durlach-12155-2026-11-29-1500",
-          "title": "Pfinzgaumuseum: „Lichterglanz und Liedersingen: Badische Weihnachtsbräuche vor rund 100 Jahren“ (Führung)",
-          "date": "2026-11-29",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12155&tx_events2_events%5Btimestamp%5D=1795960800&cHash=76328fe738da6019c682eca76b65a679"
-        },
-        {
-          "id": "durlach-12148-2026-12-05-1400",
-          "title": "Achtung Zugdurchfahrt! Spielzeugeisenbahnen in Betrieb",
-          "date": "2026-12-05",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12148&tx_events2_events%5Btimestamp%5D=1796475600&cHash=79f200d72994d5a870312d1d3b6db44f"
-        },
-        {
-          "id": "durlach-12149-2026-12-06-1100",
-          "title": "Achtung Zugdurchfahrt! Spielzeugeisenbahnen in Betrieb",
-          "date": "2026-12-06",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12149&tx_events2_events%5Btimestamp%5D=1796551200&cHash=78b45c2ae22c0a999b6b292536a617cf"
-        }
-      ]
-    },
-    {
       "key": "venue-48276bda0bffdd20a92e",
       "location": "Kath. Kirche St. Martin Jöhlingen, Walzbachtal",
       "scope": "joehlingen",
@@ -7077,114 +7102,6 @@
           "title": "Glühweinfest OGV Wössingen in Kooperation mit der Gemeinde",
           "date": "2027-01-24",
           "url": "https://www.walzbachtal.de/veranstaltung/Gluehweinfest-OGV-Woessingen-in-Kooperation-mit-der-Gemeinde-event-appointment3487"
-        }
-      ]
-    },
-    {
-      "key": "venue-71aaa816c78b672538d6",
-      "location": "Stadtkirche Durlach (ev.) Marktplatz (Durlach) 76227 Karlsruhe",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-25000998",
-        "name": "Evangelische Stadtkirche",
-        "latitude": 48.9988594,
-        "longitude": 8.4713534,
-        "address": "Pfinztalstraße 31, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/25000998",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Pfinztalstraße",
-        "houseNumber": "31"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-103361548",
-          "name": "Marktplatz",
-          "latitude": 48.9989945,
-          "longitude": 8.4714667,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/103361548",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-131567352",
-          "name": "Marktplatz",
-          "latitude": 48.9990209,
-          "longitude": 8.4714949,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/131567352",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-25000998",
-          "name": "Evangelische Stadtkirche",
-          "latitude": 48.9988594,
-          "longitude": 8.4713534,
-          "address": "Pfinztalstraße 31, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/25000998",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "31",
-          "score": 0.4,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 7,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-11638-2026-11-29-1700",
-          "title": "Konzert der Durlacher Kantorei",
-          "date": "2026-11-29",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11638&tx_events2_events%5Btimestamp%5D=1795968000&cHash=71845c93ab436f50689c9c07df49977e"
-        },
-        {
-          "id": "durlach-11639-2026-12-05-1900",
-          "title": "Weihnachtsoratorium-Singalong",
-          "date": "2026-12-05",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11639&tx_events2_events%5Btimestamp%5D=1796493600&cHash=45741e256a55e9ab2b3052b9965c6f08"
-        },
-        {
-          "id": "durlach-11640-2026-12-13-1700",
-          "title": "Weihnachtssingen bei Kerzenschein",
-          "date": "2026-12-13",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11640&tx_events2_events%5Btimestamp%5D=1797177600&cHash=59d34833e26240c5ff3b7230b6eca9c8"
-        },
-        {
-          "id": "durlach-11641-2026-12-24-1500",
-          "title": "Familiengottesdienst mit Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11641&tx_events2_events%5Btimestamp%5D=1798120800&cHash=f94ffe9d8976bda7143df70e23b080f4"
         }
       ]
     },
@@ -7405,6 +7322,114 @@
           "title": "FIGURENTHEATER: Familie Wutz feiert Weihnachten -- AUSGEBUCHT --",
           "date": "2026-12-09",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/figurentheater_familie_wutz_feiert_weihnachten"
+        }
+      ]
+    },
+    {
+      "key": "venue-71aaa816c78b672538d6",
+      "location": "Stadtkirche Durlach (ev.) Marktplatz (Durlach) 76227 Karlsruhe",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-25000998",
+        "name": "Evangelische Stadtkirche",
+        "latitude": 48.9988594,
+        "longitude": 8.4713534,
+        "address": "Pfinztalstraße 31, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/25000998",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Pfinztalstraße",
+        "houseNumber": "31"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-103361548",
+          "name": "Marktplatz",
+          "latitude": 48.9989945,
+          "longitude": 8.4714667,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/103361548",
+          "category": "highway",
+          "type": "pedestrian",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-131567352",
+          "name": "Marktplatz",
+          "latitude": 48.9990209,
+          "longitude": 8.4714949,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/131567352",
+          "category": "highway",
+          "type": "pedestrian",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-25000998",
+          "name": "Evangelische Stadtkirche",
+          "latitude": 48.9988594,
+          "longitude": 8.4713534,
+          "address": "Pfinztalstraße 31, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/25000998",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "31",
+          "score": 0.4,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 6,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "durlach"
+      ],
+      "sources": [
+        "Durlacher.de · Durlacher Kalender"
+      ],
+      "examples": [
+        {
+          "id": "durlach-11639-2026-12-05-1900",
+          "title": "Weihnachtsoratorium-Singalong",
+          "date": "2026-12-05",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11639&tx_events2_events%5Btimestamp%5D=1796493600&cHash=45741e256a55e9ab2b3052b9965c6f08"
+        },
+        {
+          "id": "durlach-11640-2026-12-13-1700",
+          "title": "Weihnachtssingen bei Kerzenschein",
+          "date": "2026-12-13",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11640&tx_events2_events%5Btimestamp%5D=1797177600&cHash=59d34833e26240c5ff3b7230b6eca9c8"
+        },
+        {
+          "id": "durlach-11641-2026-12-24-1500",
+          "title": "Familiengottesdienst mit Krippenspiel",
+          "date": "2026-12-24",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11641&tx_events2_events%5Btimestamp%5D=1798120800&cHash=f94ffe9d8976bda7143df70e23b080f4"
+        },
+        {
+          "id": "durlach-11642-2026-12-24-1700",
+          "title": "Christvesper mit Kantorei und Bläserensemble",
+          "date": "2026-12-24",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11642&tx_events2_events%5Btimestamp%5D=1798128000&cHash=6ef7ef85b912bc9e675469d2c7b3869e"
         }
       ]
     },
@@ -8094,6 +8119,153 @@
       ]
     },
     {
+      "key": "venue-389f07a15fc328c26527",
+      "location": "Karlsburg (Pfinzgaumuseum) Pfinztalstraße 9 76227 Karlsruhe",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-4799734265",
+        "name": "Pfinzgaumuseum",
+        "latitude": 48.9984162,
+        "longitude": 8.4738459,
+        "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/4799734265",
+        "category": "tourism",
+        "type": "museum",
+        "street": "Pfinztalstraße",
+        "houseNumber": "9"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-4799734265",
+          "name": "Pfinzgaumuseum",
+          "latitude": 48.9984162,
+          "longitude": 8.4738459,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4799734265",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-23229362",
+          "name": "Karlsburg",
+          "latitude": 48.998476,
+          "longitude": 8.4738226,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/23229362",
+          "category": "building",
+          "type": "public",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-10294884305",
+          "name": "Trausaal Karlsburg Standesamt Durlach",
+          "latitude": 48.9988361,
+          "longitude": 8.4739368,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/10294884305",
+          "category": "office",
+          "type": "government",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.39,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-5782635777",
+          "name": "Karlsburg",
+          "latitude": 48.998607,
+          "longitude": 8.4744796,
+          "address": "Karlsburgstraße, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/5782635777",
+          "category": "highway",
+          "type": "bus_stop",
+          "street": "Karlsburgstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-764051158",
+          "name": "Karlsburg",
+          "latitude": 48.9988286,
+          "longitude": 8.4740299,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/764051158",
+          "category": "amenity",
+          "type": "toilets",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 5,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "durlach"
+      ],
+      "sources": [
+        "Durlacher.de · Durlacher Kalender"
+      ],
+      "examples": [
+        {
+          "id": "durlach-12148-2026-12-05-1400",
+          "title": "Achtung Zugdurchfahrt! Spielzeugeisenbahnen in Betrieb",
+          "date": "2026-12-05",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12148&tx_events2_events%5Btimestamp%5D=1796475600&cHash=79f200d72994d5a870312d1d3b6db44f"
+        },
+        {
+          "id": "durlach-12149-2026-12-06-1100",
+          "title": "Achtung Zugdurchfahrt! Spielzeugeisenbahnen in Betrieb",
+          "date": "2026-12-06",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12149&tx_events2_events%5Btimestamp%5D=1796551200&cHash=78b45c2ae22c0a999b6b292536a617cf"
+        },
+        {
+          "id": "durlach-12156-2026-12-06-1500",
+          "title": "Nikolaus-Special im Pfinzgaumuseum",
+          "date": "2026-12-06",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12156&tx_events2_events%5Btimestamp%5D=1796565600&cHash=00a6a9be24a9ffd28115b74f9e53c503"
+        },
+        {
+          "id": "durlach-12150-2026-12-12-1400",
+          "title": "Achtung Zugdurchfahrt! Spielzeugeisenbahnen in Betrieb",
+          "date": "2026-12-12",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12150&tx_events2_events%5Btimestamp%5D=1797080400&cHash=0d3834a9de63c09e974ca27592c07d64"
+        }
+      ]
+    },
+    {
       "key": "venue-57fc2c451cd44a63b2e2",
       "location": "Kleine Kirche Karlsruhe",
       "scope": "karlsruhe",
@@ -8180,112 +8352,6 @@
           "title": "Musikalische Sternstunde für Klein und Groß",
           "date": "2026-12-05",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/musikalische_sternstunde_fur_klein_und_gro"
-        }
-      ]
-    },
-    {
-      "key": "venue-f716024ccc669d2d0e34",
-      "location": "Rathaus Durlach (Gewölbe) Pfinztalstraße 33 76227 Karlsruhe",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-25000999",
-        "name": "Rathaus Durlach",
-        "latitude": 48.9990789,
-        "longitude": 8.4709664,
-        "address": "Pfinztalstraße 33, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/25000999",
-        "category": "amenity",
-        "type": "townhall",
-        "street": "Pfinztalstraße",
-        "houseNumber": "33",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-25000999",
-          "name": "Rathaus Durlach",
-          "latitude": 48.9990789,
-          "longitude": 8.4709664,
-          "address": "Pfinztalstraße 33, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/25000999",
-          "category": "amenity",
-          "type": "townhall",
-          "street": "Pfinztalstraße",
-          "houseNumber": "33",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-10814836788",
-          "name": "Rathaus Nebengebäude",
-          "latitude": 49.0071117,
-          "longitude": 8.4959645,
-          "address": "Rathausplatz 2, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/10814836788",
-          "category": "amenity",
-          "type": "townhall",
-          "street": "Rathausplatz",
-          "houseNumber": "2",
-          "score": 0.4,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-602264562",
-          "name": "Rathaus-Apotheke",
-          "latitude": 49.0075368,
-          "longitude": 8.4956252,
-          "address": "Niddastraße 8, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/602264562",
-          "category": "amenity",
-          "type": "pharmacy",
-          "street": "Niddastraße",
-          "houseNumber": "8",
-          "score": 0.357,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 5,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-12030-2026-11-27-unknown",
-          "title": "Weihnachtsmarkt im Rathaus (1. Adventswochenende)",
-          "date": "2026-11-27",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12030&tx_events2_events%5Btimestamp%5D=1795906800&cHash=30b60635347323d598fe7e7239907fba"
-        },
-        {
-          "id": "durlach-12031-2026-12-04-unknown",
-          "title": "Weihnachtsmarkt im Rathaus (2. Adventswochenende)",
-          "date": "2026-12-04",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12031&tx_events2_events%5Btimestamp%5D=1796338800&cHash=c59fafcd20958841c265d1cd3b158bbc"
-        },
-        {
-          "id": "durlach-12157-2026-12-06-1300",
-          "title": "Weihnachtsmarkt im Rathaus: Der Nikolaus kommt!",
-          "date": "2026-12-06",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12157&tx_events2_events%5Btimestamp%5D=1796558400&cHash=2d768fb0b39e4006ef747e59c20b28d5"
-        },
-        {
-          "id": "durlach-12032-2026-12-11-unknown",
-          "title": "Weihnachtsmarkt im Rathaus (3. Adventswochenende)",
-          "date": "2026-12-11",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12032&tx_events2_events%5Btimestamp%5D=1796943600&cHash=23910b8cecd459c8c96718768d1bab46"
         }
       ]
     },
@@ -9111,90 +9177,6 @@
       ]
     },
     {
-      "key": "venue-7a7915ff250cdcc285ae",
-      "location": "Galerie Kunstfachwerk N6",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-151345444",
-        "name": "Kunstfachwerk N6",
-        "latitude": 49.0073195,
-        "longitude": 8.4956039,
-        "address": "Niddastraße 6, 76229 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/151345444",
-        "category": "amenity",
-        "type": "arts_centre",
-        "city": "Karlsruhe",
-        "district": "Grötzingen",
-        "locality": "Nördlich der Pfinz",
-        "street": "Niddastraße",
-        "houseNumber": "6",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-151345444",
-          "name": "Kunstfachwerk N6",
-          "latitude": 49.0073195,
-          "longitude": 8.4956039,
-          "address": "Niddastraße 6, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151345444",
-          "category": "amenity",
-          "type": "arts_centre",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Niddastraße",
-          "houseNumber": "6",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 4,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "groetzingen-jahresprogramm",
-        "groetzingen-kultur-natur"
-      ],
-      "sources": [
-        "Grötzingen · Jahresprogramm",
-        "Grötzingen · Kultur-Natur-Termine"
-      ],
-      "examples": [
-        {
-          "id": "groetzingen-jahresprogramm-annual-2026-122",
-          "title": "Ausstellung · FBM",
-          "date": "2026-11-06",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Jahresprogramm_Groetzingen_2026_im_CD_sem.pdf#page=10"
-        },
-        {
-          "id": "groetzingen-kultur-natur-nature-2026-034",
-          "title": "Wolfgang Rempfer",
-          "date": "2026-11-29",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Programm_Kulturbroschuere_2_HJ_2026_26-0485_Digitalversion.end.pdf#page=2"
-        },
-        {
-          "id": "groetzingen-kultur-natur-nature-2026-035",
-          "title": "Wolfgang Rempfer",
-          "date": "2026-12-06",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Programm_Kulturbroschuere_2_HJ_2026_26-0485_Digitalversion.end.pdf#page=2"
-        },
-        {
-          "id": "groetzingen-kultur-natur-nature-2026-036",
-          "title": "Wolfgang Rempfer",
-          "date": "2026-12-13",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Programm_Kulturbroschuere_2_HJ_2026_26-0485_Digitalversion.end.pdf#page=2"
-        }
-      ]
-    },
-    {
       "key": "venue-f7df6339befee406bdca",
       "location": "Hochschule für Musik Karlsruhe, CampusOne, Wolfgang-Rihm-Forum",
       "scope": "karlsruhe",
@@ -10001,6 +9983,112 @@
           "title": "Durlacher Duos. Kunstwerke im Dialog",
           "date": "2026-12-13",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog-2"
+        }
+      ]
+    },
+    {
+      "key": "venue-f716024ccc669d2d0e34",
+      "location": "Rathaus Durlach (Gewölbe) Pfinztalstraße 33 76227 Karlsruhe",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-25000999",
+        "name": "Rathaus Durlach",
+        "latitude": 48.9990789,
+        "longitude": 8.4709664,
+        "address": "Pfinztalstraße 33, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/25000999",
+        "category": "amenity",
+        "type": "townhall",
+        "street": "Pfinztalstraße",
+        "houseNumber": "33",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-25000999",
+          "name": "Rathaus Durlach",
+          "latitude": 48.9990789,
+          "longitude": 8.4709664,
+          "address": "Pfinztalstraße 33, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/25000999",
+          "category": "amenity",
+          "type": "townhall",
+          "street": "Pfinztalstraße",
+          "houseNumber": "33",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-10814836788",
+          "name": "Rathaus Nebengebäude",
+          "latitude": 49.0071117,
+          "longitude": 8.4959645,
+          "address": "Rathausplatz 2, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/10814836788",
+          "category": "amenity",
+          "type": "townhall",
+          "street": "Rathausplatz",
+          "houseNumber": "2",
+          "score": 0.4,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-602264562",
+          "name": "Rathaus-Apotheke",
+          "latitude": 49.0075368,
+          "longitude": 8.4956252,
+          "address": "Niddastraße 8, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/602264562",
+          "category": "amenity",
+          "type": "pharmacy",
+          "street": "Niddastraße",
+          "houseNumber": "8",
+          "score": 0.357,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 4,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "durlach"
+      ],
+      "sources": [
+        "Durlacher.de · Durlacher Kalender"
+      ],
+      "examples": [
+        {
+          "id": "durlach-12031-2026-12-04-unknown",
+          "title": "Weihnachtsmarkt im Rathaus (2. Adventswochenende)",
+          "date": "2026-12-04",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12031&tx_events2_events%5Btimestamp%5D=1796338800&cHash=c59fafcd20958841c265d1cd3b158bbc"
+        },
+        {
+          "id": "durlach-12157-2026-12-06-1300",
+          "title": "Weihnachtsmarkt im Rathaus: Der Nikolaus kommt!",
+          "date": "2026-12-06",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12157&tx_events2_events%5Btimestamp%5D=1796558400&cHash=2d768fb0b39e4006ef747e59c20b28d5"
+        },
+        {
+          "id": "durlach-12032-2026-12-11-unknown",
+          "title": "Weihnachtsmarkt im Rathaus (3. Adventswochenende)",
+          "date": "2026-12-11",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12032&tx_events2_events%5Btimestamp%5D=1796943600&cHash=23910b8cecd459c8c96718768d1bab46"
+        },
+        {
+          "id": "durlach-12033-2026-12-18-unknown",
+          "title": "Weihnachtsmarkt im Rathaus (4. Adventswochenende)",
+          "date": "2026-12-18",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12033&tx_events2_events%5Btimestamp%5D=1797548400&cHash=e8d73813f2eb45264d1e460a1cc60609"
         }
       ]
     },
@@ -10819,61 +10907,6 @@
       ]
     },
     {
-      "key": "venue-b8462e52df2e3c9f4d25",
-      "location": "Festhalle Stutensee",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-69605556",
-        "name": "Festhalle Blankenloch",
-        "latitude": 49.0654475,
-        "longitude": 8.4742338,
-        "address": "Badstraße 7, 76297 Stutensee-Blankenloch",
-        "url": "https://www.openstreetmap.org/way/69605556",
-        "category": "amenity",
-        "type": "community_centre",
-        "street": "Badstraße",
-        "houseNumber": "7",
-        "city": "Stutensee",
-        "district": "Blankenloch"
-      },
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "stutensee"
-      ],
-      "sources": [
-        "Stadt Stutensee · Veranstaltungskalender"
-      ],
-      "examples": [
-        {
-          "id": "stutensee-2829",
-          "title": "Kinder-Nikolausfeier",
-          "date": "2026-11-29",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2829"
-        },
-        {
-          "id": "stutensee-2327",
-          "title": "Kindernikolaus",
-          "date": "2026-12-03",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2327"
-        },
-        {
-          "id": "stutensee-2837",
-          "title": "Weihnachtsfeier",
-          "date": "2026-12-05",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2837"
-        }
-      ]
-    },
-    {
       "key": "venue-12631c2047f30abfe98a",
       "location": "Friedhof Weingarten",
       "scope": "weingarten",
@@ -10999,6 +11032,84 @@
           "title": "Weihnachtsklänge auf dem Friedhof",
           "date": "2027-12-24",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/962/weihnachtsklaenge-auf-dem-friedhof"
+        }
+      ]
+    },
+    {
+      "key": "venue-7a7915ff250cdcc285ae",
+      "location": "Galerie Kunstfachwerk N6",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-151345444",
+        "name": "Kunstfachwerk N6",
+        "latitude": 49.0073195,
+        "longitude": 8.4956039,
+        "address": "Niddastraße 6, 76229 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/151345444",
+        "category": "amenity",
+        "type": "arts_centre",
+        "city": "Karlsruhe",
+        "district": "Grötzingen",
+        "locality": "Nördlich der Pfinz",
+        "street": "Niddastraße",
+        "houseNumber": "6",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-151345444",
+          "name": "Kunstfachwerk N6",
+          "latitude": 49.0073195,
+          "longitude": 8.4956039,
+          "address": "Niddastraße 6, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151345444",
+          "category": "amenity",
+          "type": "arts_centre",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Niddastraße",
+          "houseNumber": "6",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 3,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "groetzingen-jahresprogramm",
+        "groetzingen-kultur-natur"
+      ],
+      "sources": [
+        "Grötzingen · Jahresprogramm",
+        "Grötzingen · Kultur-Natur-Termine"
+      ],
+      "examples": [
+        {
+          "id": "groetzingen-jahresprogramm-annual-2026-122",
+          "title": "Ausstellung · FBM",
+          "date": "2026-11-06",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Jahresprogramm_Groetzingen_2026_im_CD_sem.pdf#page=10"
+        },
+        {
+          "id": "groetzingen-kultur-natur-nature-2026-035",
+          "title": "Wolfgang Rempfer",
+          "date": "2026-12-06",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Programm_Kulturbroschuere_2_HJ_2026_26-0485_Digitalversion.end.pdf#page=2"
+        },
+        {
+          "id": "groetzingen-kultur-natur-nature-2026-036",
+          "title": "Wolfgang Rempfer",
+          "date": "2026-12-13",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Programm_Kulturbroschuere_2_HJ_2026_26-0485_Digitalversion.end.pdf#page=2"
         }
       ]
     },
@@ -12574,61 +12685,6 @@
       ]
     },
     {
-      "key": "venue-d6fbbff9bd5ad6cc85bf",
-      "location": "Talblickhalle, Auerbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-215295161",
-        "name": "Talblickhalle",
-        "latitude": 48.9155735,
-        "longitude": 8.531074,
-        "address": "Am Rain 7, 76307 Karlsbad-Auerbach",
-        "url": "https://www.openstreetmap.org/way/215295161",
-        "category": "amenity",
-        "type": "arts_centre",
-        "street": "Am Rain",
-        "houseNumber": "7",
-        "city": "Karlsbad",
-        "district": "Auerbach"
-      },
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-202e0653-02ac-3816-89e7-af4ea05d7b9c",
-          "title": "Lokalschau",
-          "date": "2026-11-29",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12548"
-        },
-        {
-          "id": "karlsbad-1e7f517d-9849-3c91-a649-4c7e417eb075",
-          "title": "Seniorenweihnachtsfeier",
-          "date": "2026-12-06",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12553"
-        },
-        {
-          "id": "karlsbad-63176182-78b1-30e4-bc8a-7ab53695a0d5",
-          "title": "Winterkonzert",
-          "date": "2026-12-13",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12537"
-        }
-      ]
-    },
-    {
       "key": "venue-29f2752d0c1e4a97ace2",
       "location": "Tanzsportzentrum des TSC Rot-Weiss Karlsruhe e.V.",
       "scope": "karlsruhe",
@@ -14101,6 +14157,55 @@
           "title": "Mädchen Flohmarkt - Beauty Jungle Xmas Edition",
           "date": "2026-12-12",
           "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12096&tx_events2_events%5Btimestamp%5D=1797076800&cHash=530e73ea5dde612c82de77768513d1eb"
+        }
+      ]
+    },
+    {
+      "key": "venue-b8462e52df2e3c9f4d25",
+      "location": "Festhalle Stutensee",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-69605556",
+        "name": "Festhalle Blankenloch",
+        "latitude": 49.0654475,
+        "longitude": 8.4742338,
+        "address": "Badstraße 7, 76297 Stutensee-Blankenloch",
+        "url": "https://www.openstreetmap.org/way/69605556",
+        "category": "amenity",
+        "type": "community_centre",
+        "street": "Badstraße",
+        "houseNumber": "7",
+        "city": "Stutensee",
+        "district": "Blankenloch"
+      },
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "stutensee"
+      ],
+      "sources": [
+        "Stadt Stutensee · Veranstaltungskalender"
+      ],
+      "examples": [
+        {
+          "id": "stutensee-2327",
+          "title": "Kindernikolaus",
+          "date": "2026-12-03",
+          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2327"
+        },
+        {
+          "id": "stutensee-2837",
+          "title": "Weihnachtsfeier",
+          "date": "2026-12-05",
+          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2837"
         }
       ]
     },
@@ -15867,101 +15972,6 @@
       ]
     },
     {
-      "key": "venue-990d989f75d480926f5e",
-      "location": "Rathausplatz Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-221068024",
-        "name": "Rathausplatz",
-        "latitude": 49.0073431,
-        "longitude": 8.4958747,
-        "address": "Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/221068024",
-        "category": "place",
-        "type": "square",
-        "street": "",
-        "houseNumber": "",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-221068024",
-          "name": "Rathausplatz",
-          "latitude": 49.0073431,
-          "longitude": 8.4958747,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/221068024",
-          "category": "place",
-          "type": "square",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "",
-          "street": "",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-401763983",
-          "name": "Rathausplatz",
-          "latitude": 48.9437813,
-          "longitude": 8.5343249,
-          "address": "Karlsbad-Mutschelbach",
-          "url": "https://www.openstreetmap.org/way/401763983",
-          "category": "highway",
-          "type": "pedestrian",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        },
-        {
-          "id": "osm-way-60198509",
-          "name": "Rathausplatz",
-          "latitude": 49.0519442,
-          "longitude": 8.5312365,
-          "address": "76356 Weingarten",
-          "url": "https://www.openstreetmap.org/way/60198509",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "groetzingen-jahresprogramm-annual-2026-138",
-          "title": "Adventslieder singen",
-          "date": "2026-11-29",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Jahresprogramm_Groetzingen_2026_im_CD_sem.pdf#page=11"
-        },
-        {
-          "id": "groetzingen-jahresprogramm-annual-2026-141",
-          "title": "Glühweinmarkt",
-          "date": "2026-12-19",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Jahresprogramm_Groetzingen_2026_im_CD_sem.pdf#page=11"
-        }
-      ]
-    },
-    {
       "key": "venue-d6b73e3d8ee9ced96e7e",
       "location": "Rathausplatz Weingarten",
       "scope": "weingarten",
@@ -16623,6 +16633,55 @@
           "title": "Herbstkonzert",
           "date": null,
           "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "key": "venue-d6fbbff9bd5ad6cc85bf",
+      "location": "Talblickhalle, Auerbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-215295161",
+        "name": "Talblickhalle",
+        "latitude": 48.9155735,
+        "longitude": 8.531074,
+        "address": "Am Rain 7, 76307 Karlsbad-Auerbach",
+        "url": "https://www.openstreetmap.org/way/215295161",
+        "category": "amenity",
+        "type": "arts_centre",
+        "street": "Am Rain",
+        "houseNumber": "7",
+        "city": "Karlsbad",
+        "district": "Auerbach"
+      },
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsbad"
+      ],
+      "sources": [
+        "Gemeinde Karlsbad"
+      ],
+      "examples": [
+        {
+          "id": "karlsbad-1e7f517d-9849-3c91-a649-4c7e417eb075",
+          "title": "Seniorenweihnachtsfeier",
+          "date": "2026-12-06",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12553"
+        },
+        {
+          "id": "karlsbad-63176182-78b1-30e4-bc8a-7ab53695a0d5",
+          "title": "Winterkonzert",
+          "date": "2026-12-13",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12537"
         }
       ]
     },
@@ -18310,88 +18369,6 @@
       ]
     },
     {
-      "key": "venue-dda795c0e33d15311815",
-      "location": "Bildungszentrum",
-      "scope": "berghausen",
-      "scopeLabel": "Pfinztal-Berghausen",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-457397565",
-        "name": "Bildungszentrum Pfinztal",
-        "latitude": 49.0034752,
-        "longitude": 8.5331145,
-        "address": "Schloßgartenstraße 9 11, 76327 Berghausen",
-        "url": "https://www.openstreetmap.org/way/457397565",
-        "category": "amenity",
-        "type": "school",
-        "city": "Berghausen",
-        "district": "",
-        "locality": "",
-        "street": "Schloßgartenstraße",
-        "houseNumber": "9 11",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-457397565",
-          "name": "Bildungszentrum Pfinztal",
-          "latitude": 49.0034752,
-          "longitude": 8.5331145,
-          "address": "Schloßgartenstraße 9 11, 76327 Berghausen",
-          "url": "https://www.openstreetmap.org/way/457397565",
-          "category": "amenity",
-          "type": "school",
-          "city": "Berghausen",
-          "district": "",
-          "locality": "",
-          "street": "Schloßgartenstraße",
-          "houseNumber": "9 11",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-215422677",
-          "name": "Bildungszentrum Pfinztal, Mensagebäude",
-          "latitude": 49.0035376,
-          "longitude": 8.5340114,
-          "address": "Am Stadion 4 2, 76327 Berghausen",
-          "url": "https://www.openstreetmap.org/way/215422677",
-          "category": "building",
-          "type": "school",
-          "city": "Berghausen",
-          "district": "Berghausen",
-          "locality": "",
-          "street": "Am Stadion",
-          "houseNumber": "4 2",
-          "score": 0.698,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "pfinztal-vereine"
-      ],
-      "sources": [
-        "Pfinztal · Vereinskalender"
-      ],
-      "examples": [
-        {
-          "id": "pfinztal-vereine-pdf-2026-berghausen-p03-r012-2026-11-28-unknown",
-          "title": "Weihnachtsmarkt",
-          "date": "2026-11-28",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=3"
-        }
-      ]
-    },
-    {
       "key": "venue-812f0ca28c4535841aa2",
       "location": "Bildungszentrum Roncalli-Forum Karlsruhe, Ignatius-Saal",
       "scope": "karlsruhe",
@@ -19558,48 +19535,6 @@
       ]
     },
     {
-      "key": "venue-7ac5affe604a1b484211",
-      "location": "Evangelische Kirche Friedrichstal",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-220348883",
-        "name": "Evangelische Kirche Friedrichstal",
-        "latitude": 49.1066382,
-        "longitude": 8.4828812,
-        "address": "1, 76297 Stutensee-Friedrichstal",
-        "url": "https://www.openstreetmap.org/way/220348883",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "houseNumber": "1",
-        "city": "Stutensee",
-        "district": "Friedrichstal"
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "stutensee"
-      ],
-      "sources": [
-        "Stadt Stutensee · Veranstaltungskalender"
-      ],
-      "examples": [
-        {
-          "id": "stutensee-2874",
-          "title": "Konzert \"Irish Christmas\"",
-          "date": "2026-11-29",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2874"
-        }
-      ]
-    },
-    {
       "key": "venue-61a404fa91975fd86430",
       "location": "Evangelische Kirche Spöck",
       "scope": null,
@@ -19677,63 +19612,6 @@
           "title": "Christvesper mit Krippenspiel",
           "date": "2026-12-24",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12565"
-        }
-      ]
-    },
-    {
-      "key": "venue-24e68165334ab289a212",
-      "location": "Evangelische Michaelskirche Söllingen",
-      "scope": "soellingen",
-      "scopeLabel": "Pfinztal-Söllingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-29227015",
-        "name": "Evangelische Michaelskirche Söllingen",
-        "latitude": 48.9856801,
-        "longitude": 8.5404585,
-        "address": "Kirchhofstraße, 76327 Söllingen",
-        "url": "https://www.openstreetmap.org/way/29227015",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Kirchhofstraße",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-way-29227015",
-          "name": "Evangelische Michaelskirche Söllingen",
-          "latitude": 48.9856801,
-          "longitude": 8.5404585,
-          "address": "Kirchhofstraße, 76327 Söllingen",
-          "url": "https://www.openstreetmap.org/way/29227015",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "street": "Kirchhofstraße",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "pfinztal-vereine"
-      ],
-      "sources": [
-        "Pfinztal · Vereinskalender"
-      ],
-      "examples": [
-        {
-          "id": "pfinztal-vereine-pdf-2026-söllingen-p05-r028-2026-11-29-unknown",
-          "title": "Advent rund um die Kirche",
-          "date": "2026-11-29",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=5"
         }
       ]
     },
@@ -21401,6 +21279,79 @@
       ]
     },
     {
+      "key": "venue-cc0e5bd8f84c64b953cf",
+      "location": "IBZ (Internationales Begegnungszentrum), Kaiserallee 12 d, Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-5168018882",
+        "name": "Internationales Begegnungszentrum",
+        "latitude": 49.0112896,
+        "longitude": 8.3766608,
+        "address": "Kaiserallee 12d, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/5168018882",
+        "category": "amenity",
+        "type": "community_centre",
+        "street": "Kaiserallee",
+        "houseNumber": "12d"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-5168018882",
+          "name": "Internationales Begegnungszentrum",
+          "latitude": 49.0112896,
+          "longitude": 8.3766608,
+          "address": "Kaiserallee 12d, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/5168018882",
+          "category": "amenity",
+          "type": "community_centre",
+          "street": "Kaiserallee",
+          "houseNumber": "12d",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-110320997",
+          "name": "Seminar an der Kaiserallee 11",
+          "latitude": 49.010184,
+          "longitude": 8.3851411,
+          "address": "Kaiserallee 11, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/110320997",
+          "category": "building",
+          "type": "apartments",
+          "street": "Kaiserallee",
+          "houseNumber": "11",
+          "city": "Karlsruhe",
+          "score": 0.434,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-b1de5706f1db87a0",
+          "title": "Wir schlagen die Trommeln für Frauenrechte",
+          "date": "2026-12-03",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/wir_schlagen_die_trommeln_fur_frauenrechte"
+        }
+      ]
+    },
+    {
       "key": "venue-85eb030812607fa84525",
       "location": "InformatiKOM, Adenauerring 12, 76131 Karlsruhe",
       "scope": "karlsruhe",
@@ -22237,7 +22188,7 @@
           "id": "durlach-12026-2026-11-25-unknown",
           "title": "Mittelalterlicher Weihnachtsmarkt",
           "date": "2026-11-25",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1795948200&cHash=9e03c611458f0171adf4c9fc851023e3"
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796034600&cHash=52e314cc07cddfb7118e46dde6af2fc5"
         }
       ]
     },
@@ -23541,67 +23492,6 @@
       ]
     },
     {
-      "key": "venue-f02bdab4de479de5b93c",
-      "location": "Kleingartenanlage Sandäcker, vor dem Vereinsheim",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-23199164",
-        "name": "Kleingartenanlage Sandäcker",
-        "latitude": 49.0218179,
-        "longitude": 8.5027688,
-        "address": "Bruchwaldstraße 76, 76229 Karlsruhe-Grötzingen",
-        "url": "https://www.openstreetmap.org/way/23199164",
-        "category": "landuse",
-        "type": "allotments",
-        "city": "Karlsruhe",
-        "district": "Grötzingen",
-        "street": "Bruchwaldstraße",
-        "houseNumber": "76"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-23199164",
-          "name": "Kleingartenanlage Sandäcker",
-          "latitude": 49.0218179,
-          "longitude": 8.5027688,
-          "address": "Bruchwaldstraße 76, 76229 Karlsruhe-Grötzingen",
-          "url": "https://www.openstreetmap.org/way/23199164",
-          "category": "landuse",
-          "type": "allotments",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "street": "Bruchwaldstraße",
-          "houseNumber": "76",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "aushang-groetzingen"
-      ],
-      "sources": [
-        "Vereinsaushang Grötzingen"
-      ],
-      "examples": [
-        {
-          "id": "aushang-groetzingen-owg-gluehweinfestle-2026-2026-11-29-1500",
-          "title": "Glühweinfestle des OWG Grötzingen",
-          "date": "2026-11-29",
-          "url": "https://github.com/Fri3dr1ch/Fri3dr1ch.github.io/blob/main/veranstaltungen/data/local-calendars/aushang-groetzingen.json"
-        }
-      ]
-    },
-    {
       "key": "venue-ae8507ea24498c08f6a1",
       "location": "Konzerthaus Karlsruhe",
       "scope": "karlsruhe",
@@ -24414,63 +24304,6 @@
           "title": "Offene Sprechstunde der Psychologischen Beratungsstelle für Eltern, Kinder und Jugendliche des Landkreises Karlsruhe",
           "date": "2026-12-09",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2701"
-        }
-      ]
-    },
-    {
-      "key": "venue-8e7c2a929dcc57d107f5",
-      "location": "Mehrzweckhalle",
-      "scope": "woeschbach",
-      "scopeLabel": "Pfinztal-Wöschbach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-243492434",
-        "name": "Mehrzweckhalle Wöschbach",
-        "latitude": 48.9974842,
-        "longitude": 8.5670688,
-        "address": "Im Eigen 10, 76327 Wöschbach",
-        "url": "https://www.openstreetmap.org/way/243492434",
-        "category": "building",
-        "type": "school",
-        "street": "Im Eigen",
-        "houseNumber": "10"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-243492434",
-          "name": "Mehrzweckhalle Wöschbach",
-          "latitude": 48.9974842,
-          "longitude": 8.5670688,
-          "address": "Im Eigen 10, 76327 Wöschbach",
-          "url": "https://www.openstreetmap.org/way/243492434",
-          "category": "building",
-          "type": "school",
-          "street": "Im Eigen",
-          "houseNumber": "10",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "Akkordeonring 1963 Wöschbach",
-      "sourceContext": null,
-      "sourceIds": [
-        "pfinztal-vereine"
-      ],
-      "sources": [
-        "Pfinztal · Vereinskalender"
-      ],
-      "examples": [
-        {
-          "id": "pfinztal-vereine-pdf-2026-wöschbach-p08-r017-2026-11-29-1530",
-          "title": "Adventsfeier",
-          "date": "2026-11-29",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=8"
         }
       ]
     },
@@ -25410,129 +25243,6 @@
       ]
     },
     {
-      "key": "venue-55a637b860677ead49f3",
-      "location": "Orgelfabrik (OrgelFabrikHalle)",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-12458900144",
-        "name": "Orgelfabrik",
-        "latitude": 48.9978755,
-        "longitude": 8.4716673,
-        "address": "Am Stadtgraben, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/12458900144",
-        "category": "amenity",
-        "type": "community_centre",
-        "street": "Am Stadtgraben",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-12458900135",
-          "name": "Orgelfabrik",
-          "latitude": 48.9978139,
-          "longitude": 8.4718127,
-          "address": "Weiherhof, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900135",
-          "category": "information",
-          "type": "board",
-          "street": "Weiherhof",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900144",
-          "name": "Orgelfabrik",
-          "latitude": 48.9978755,
-          "longitude": 8.4716673,
-          "address": "Am Stadtgraben, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900144",
-          "category": "amenity",
-          "type": "community_centre",
-          "street": "Am Stadtgraben",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458903415",
-          "name": "Kulturzentrum Orgelfabrik",
-          "latitude": 48.9979313,
-          "longitude": 8.47122,
-          "address": "Amthausstraße, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458903415",
-          "category": "information",
-          "type": "board",
-          "street": "Amthausstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900137",
-          "name": "Orgelfabrik Verein",
-          "latitude": 48.9978389,
-          "longitude": 8.4715895,
-          "address": "Amthausstraße 17-19, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900137",
-          "category": "club",
-          "type": "history",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Amthausstraße",
-          "houseNumber": "17-19",
-          "score": 0.652,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900138",
-          "name": "Theater in der Orgelfabrik",
-          "latitude": 48.9978917,
-          "longitude": 8.4717746,
-          "address": "Amthausstraße 19, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900138",
-          "category": "amenity",
-          "type": "theatre",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Amthausstraße",
-          "houseNumber": "19",
-          "score": 0.556,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-12029-2026-11-28-unknown",
-          "title": "ARTVENT#24: Kunst & Handwerk – Handwerk & Kunst",
-          "date": "2026-11-28",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12029&tx_events2_events%5Btimestamp%5D=1795946400&cHash=208ed63d6ae6fee056dce821e32e1e0f"
-        }
-      ]
-    },
-    {
       "key": "venue-c65d1627b77d241cc6cd",
       "location": "Orgelfabrik Halle",
       "scope": "karlsruhe",
@@ -26388,6 +26098,95 @@
           "title": "Weihnachtsspielen",
           "date": "2026-12-19",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12564"
+        }
+      ]
+    },
+    {
+      "key": "venue-990d989f75d480926f5e",
+      "location": "Rathausplatz Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-221068024",
+        "name": "Rathausplatz",
+        "latitude": 49.0073431,
+        "longitude": 8.4958747,
+        "address": "Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/221068024",
+        "category": "place",
+        "type": "square",
+        "street": "",
+        "houseNumber": "",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-221068024",
+          "name": "Rathausplatz",
+          "latitude": 49.0073431,
+          "longitude": 8.4958747,
+          "address": "Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/221068024",
+          "category": "place",
+          "type": "square",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-401763983",
+          "name": "Rathausplatz",
+          "latitude": 48.9437813,
+          "longitude": 8.5343249,
+          "address": "Karlsbad-Mutschelbach",
+          "url": "https://www.openstreetmap.org/way/401763983",
+          "category": "highway",
+          "type": "pedestrian",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        },
+        {
+          "id": "osm-way-60198509",
+          "name": "Rathausplatz",
+          "latitude": 49.0519442,
+          "longitude": 8.5312365,
+          "address": "76356 Weingarten",
+          "url": "https://www.openstreetmap.org/way/60198509",
+          "category": "highway",
+          "type": "pedestrian",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "groetzingen-jahresprogramm-annual-2026-141",
+          "title": "Glühweinmarkt",
+          "date": "2026-12-19",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Jahresprogramm_Groetzingen_2026_im_CD_sem.pdf#page=11"
         }
       ]
     },
@@ -29259,63 +29058,6 @@
           "title": "Arrtist Duo: DENKRÄUME: MY SPACE - YOUR SPACE",
           "date": "2026-11-20",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/arrtist_duo_denkraume_my_space_your_space"
-        }
-      ]
-    },
-    {
-      "key": "venue-7b4d3d137f75e2263adb",
-      "location": "Vereinsgelände des Kleintierzuchtvereins C 182 Söllingen",
-      "scope": "soellingen",
-      "scopeLabel": "Pfinztal-Söllingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-1329579839",
-        "name": "Kleintierzuchtverein C 182 Söllingen",
-        "latitude": 48.9796279,
-        "longitude": 8.5353861,
-        "address": "Am Bruch (verlängerte Rittnertstraße), 76327 Söllingen",
-        "url": "https://www.openstreetmap.org/node/1329579839",
-        "category": "tourism",
-        "type": "zoo",
-        "street": "Am Bruch",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-1329579839",
-          "name": "Kleintierzuchtverein C 182 Söllingen",
-          "latitude": 48.9796279,
-          "longitude": 8.5353861,
-          "address": "Am Bruch (verlängerte Rittnertstraße), 76327 Söllingen",
-          "url": "https://www.openstreetmap.org/node/1329579839",
-          "category": "tourism",
-          "type": "zoo",
-          "street": "Am Bruch",
-          "houseNumber": "",
-          "score": 0.722,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "pfinztal-vereine"
-      ],
-      "sources": [
-        "Pfinztal · Vereinskalender"
-      ],
-      "examples": [
-        {
-          "id": "pfinztal-vereine-pdf-2026-söllingen-p05-r027-2026-11-29-1500",
-          "title": "Winterfeier",
-          "date": "2026-11-29",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=5"
         }
       ]
     },
