@@ -3,7 +3,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from copy import deepcopy
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
@@ -14,7 +14,8 @@ from calendar_sources import PUBLISHER_SOURCE_IDS
 from import_groetzingen import ROOT, BERLIN, check_review, next_review, save_dataset
 from import_local_calendars import SOURCES, refresh, build_current
 import karlsruhe
-from pdf_checks import check as check_pdfs, load_extracts
+from pdf_checks import SOURCE_PAGE, check as check_pdfs
+from walzbachtal import URL as WALZBACHTAL_URL
 from validate_calendar import validate, validate_files
 from venue_locations import enrich as locate_venues, render_review, review_problem
 
@@ -58,13 +59,18 @@ def problems(data, today, at=None):
                 'lastSuccessAt': source.get('lastSuccessAt')}
         error_key, review_key = 'error:' + sid, 'review:' + sid
         last_check = source.get('lastCheckedAt') or source.get('lastSuccessAt')
+        age = at - datetime.fromisoformat(last_check) if last_check else None
         # A daily refresh can miss the next six-hour slot by a few seconds.
         # Allow one scheduling interval before reporting stale data.
-        stale = bool(source.get('refreshHours') and last_check and
-                     (at - datetime.fromisoformat(last_check)).total_seconds() > (source['refreshHours'] + 6) * 3600)
+        stale = bool(source.get('refreshHours') and age is not None and
+                     age > timedelta(hours=source['refreshHours'] + 6))
         if source['status'] in {'error', 'partial'} or stale:
+            # Give a recent verified snapshot two scheduled intervals to recover.
+            # An open issue still requires a successful check to be resolved.
+            recent_fallback = (source.get('retryableFailure') and not stale and age is not None
+                               and timedelta(0) <= age < timedelta(hours=12))
             active.append({**base, 'key': error_key, 'kind': 'error',
-                           'reportOnly': sid in PUBLISHER_SOURCE_IDS,
+                           'reportOnly': bool(recent_fallback) or sid in PUBLISHER_SOURCE_IDS,
                            'reason': source.get('lastError') or ('Quellenstand ist älter als das vorgesehene Abrufintervall.' if stale else 'Quellenabruf unvollständig.')})
         else:
             resolved.append(error_key)
@@ -119,7 +125,7 @@ def markdown(report):
     elif not report.get('sourceWarnings'):
         lines += ['', 'Keine fälligen Quellenprüfungen und keine Abruffehler.']
     if report.get('sourceWarnings'):
-        lines += ['', '## Abrufwarnungen zu ergänzenden Quellen', '']
+        lines += ['', '## Abrufwarnungen', '']
         for item in report['sourceWarnings']:
             reason = item['reason'].replace('\n', ' ').replace('@', '@\u200b')[:1200]
             lines.append('- **' + item['sourceName'] + '**: ' + reason)
@@ -128,7 +134,7 @@ def markdown(report):
 
 def run(root, selected='all', offline=False, jobs=3, client=None, report_dir=None):
     started = now()
-    client = client or HttpClient(service_unavailable_retry_urls=(karlsruhe.FEED,))
+    client = client or HttpClient(service_unavailable_retry_urls=(karlsruhe.FEED, SOURCE_PAGE, WALZBACHTAL_URL))
     current = read_json(root / 'dist/events.json')
     if current is None:
         raise ValueError('Startdatenstand fehlt; geprüfte Startdaten mit ausliefern')

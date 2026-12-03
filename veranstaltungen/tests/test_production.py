@@ -1,7 +1,7 @@
 """Production failures, source-specific date semantics and GitHub hand-off."""
 from copy import deepcopy
 from contextlib import redirect_stderr
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from io import BytesIO, StringIO
 import json
 import os
@@ -23,6 +23,7 @@ import update_calendar
 from prepare_pages import stage
 from build_github_bundle import build, workflow_path
 from sync_github_issues import BOT, contents, synchronize
+from venue_locations import exact_address
 
 
 def rss(start='Fri, 13 Nov 2026 19:00:00 +0100', duplicate=False):
@@ -177,6 +178,14 @@ class HTTPTests(unittest.TestCase):
         self.assertEqual(waits, [15, 30])
         self.assertEqual([call.args[0].full_url for call in opener.open.call_args_list], [karlsruhe.FEED] * 3)
 
+    def test_critical_endpoint_recovers_from_one_read_timeout(self):
+        opener, waits = Mock(), []
+        opener.open.side_effect = [URLError(TimeoutError('timed out')), self.Reply(b'valid')]
+        client = HttpClient(opener=opener, sleep=waits.append,
+                            service_unavailable_retry_urls=(karlsruhe.FEED,))
+        self.assertEqual(client(karlsruhe.FEED), b'valid')
+        self.assertEqual(waits, [15])
+
     def test_persistent_503_preserves_snapshot_and_caps_retry_after(self):
         previous = {'sources': [{'id': 'karlsruhe', 'lastSuccessAt': '2026-11-23T07:47:15+00:00'}],
                     'events': [{'id': 'cached-event'}]}
@@ -187,6 +196,7 @@ class HTTPTests(unittest.TestCase):
         result = karlsruhe.refresh(previous, client)
 
         self.assertEqual(result['sources'][0]['status'], 'error')
+        self.assertTrue(result['sources'][0]['retryableFailure'])
         self.assertEqual(result['sources'][0]['lastSuccessAt'], previous['sources'][0]['lastSuccessAt'])
         self.assertEqual(result['events'], previous['events'])
         self.assertEqual(waits, [60, 60])
@@ -283,6 +293,32 @@ class IssueTests(unittest.TestCase):
 
 
 class PDFAndPipelineTests(unittest.TestCase):
+    def test_transient_fallback_warns_then_escalates_and_only_success_resolves(self):
+        checked = datetime(2026, 12, 3, 7, tzinfo=timezone.utc)
+        source = {'id': 'walzbachtal', 'name': 'Walzbachtal', 'status': 'error',
+                  'lastSuccessAt': checked.isoformat(), 'retryableFailure': True}
+        snapshot = {'sources': [source]}
+        key = 'error:walzbachtal'
+        active, resolved = update_calendar.problems(snapshot, checked.date(), at=checked + timedelta(hours=6))
+        self.assertTrue(active[0]['reportOnly'])
+        self.assertNotIn(key, resolved)
+        active, resolved = update_calendar.problems(snapshot, checked.date(), at=checked + timedelta(hours=12))
+        self.assertFalse(active[0]['reportOnly'])
+        self.assertNotIn(key, resolved)
+        source['retryableFailure'] = False
+        active, _ = update_calendar.problems(snapshot, checked.date(), at=checked + timedelta(minutes=1))
+        self.assertFalse(active[0]['reportOnly'])
+        source['status'] = 'ok'
+        active, resolved = update_calendar.problems(snapshot, checked.date(), at=checked + timedelta(hours=12))
+        self.assertEqual(active, [])
+        self.assertIn(key, resolved)
+
+    def test_house_number_suffix_is_required_but_spacing_is_irrelevant(self):
+        self.assertTrue(exact_address('Karlstraße 45 A', {'street': 'Karlstraße', 'houseNumber': '45a'}))
+        self.assertTrue(exact_address('Karlstr. 45a', {'street': 'Karlstraße', 'houseNumber': '45 A'}))
+        self.assertFalse(exact_address('Karlstraße 45 A', {'street': 'Karlstraße', 'houseNumber': '45'}))
+        self.assertFalse(exact_address('Karlstraße 45 B', {'street': 'Karlstraße', 'houseNumber': '45a'}))
+
     def test_new_pdf_triggers_review_even_while_old_pdf_remains_linked(self):
         extracts = pdf_checks.load_extracts(ROOT)
         import hashlib

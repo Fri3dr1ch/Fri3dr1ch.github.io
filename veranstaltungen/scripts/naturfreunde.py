@@ -267,7 +267,16 @@ def fetch_groetzingen_reviewed(fetch, review_file=REVIEW_FILE):
     reviewed = json.loads(Path(review_file).read_text())
     observed = groetzingen_evidence(fetch(GROETZ), fetch)
     changed = observed != reviewed['evidence']
-    return reviewed['records'], {'coverageKind': 'reviewed-announcements', 'refreshHours': 24,
+    records = reviewed['records']
+    coverage = {}
+    if reviewed.get('reviewedThrough'):
+        end = date.fromisoformat(reviewed['reviewedThrough'])
+        last_event = max((date.fromisoformat(r.get('endDate') or r['startDate'])
+                          for r in records if r.get('startDate')), default=end)
+        if end < max(last_event, date.fromisoformat(reviewed['reviewedOn'])):
+            raise ValueError('Grötzingen: geprüfter Zeitraum endet vor dem letzten bestätigten Termin oder dem Prüfdatum')
+        coverage['coverageEnd'] = end.isoformat()
+    return records, {**coverage, 'coverageKind': 'reviewed-announcements', 'refreshHours': 24,
                                  'lastReviewedAt': reviewed['reviewedOn'],
                                  'nextReviewOn': monthly_review(reviewed['reviewedOn']),
                                  'reviewRequired': changed, 'observedEvidence': observed,

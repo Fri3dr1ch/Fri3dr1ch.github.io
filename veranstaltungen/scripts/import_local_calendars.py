@@ -300,6 +300,8 @@ def fetch_source(source_id,stamp,fetch=download,root=ROOT,previous=None):
     return snapshot_with_locations(source,records,stamp,{'pagesFetched':pages,'coverageNote':scope},fetch,previous)
 
 def refresh(source_id,stamp,previous=None,fetch=download,root=ROOT):
+    from http_client import retryable_error
+
     try:
         snapshot=fetch_source(source_id,stamp,fetch,root,previous)
         validate_events(snapshot['events'],{source_id})
@@ -308,7 +310,8 @@ def refresh(source_id,stamp,previous=None,fetch=download,root=ROOT):
         message=type(exc).__name__+': '+str(exc)
         if previous is None:return None,message
         retained=json.loads(json.dumps(previous))
-        retained['source'].update({'status':'error','lastAttemptAt':stamp,'lastError':message})
+        retained['source'].update({'status':'error','lastAttemptAt':stamp,'lastError':message,
+                                   'retryableFailure':retryable_error(exc)})
         return retained,message
 
 def build_current(root,stamp):

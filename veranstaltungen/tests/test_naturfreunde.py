@@ -3,7 +3,9 @@ from datetime import date
 import json
 from pathlib import Path
 import sys
+import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -159,6 +161,19 @@ class NaturfreundeTests(unittest.TestCase):
         self.assertNotIn('2026-10-18', days)
         self.assertFalse(any(date.fromisoformat(d).month == 8 for d in days))
         self.assertGreater(meta['excludedOpeningCount'], 0)
+
+    def test_review_coverage_can_extend_past_the_last_event(self):
+        evidence = [{'title': 'Dezemberprogramm'}]
+        extract = {'reviewedOn': '2026-12-03', 'reviewedThrough': '2026-12-31',
+                   'records': [{'startDate': '2026-12-12', 'endDate': '2026-12-12'}], 'evidence': evidence}
+        with tempfile.TemporaryDirectory() as folder:
+            filename = Path(folder) / 'reviewed.json'
+            filename.write_text(json.dumps(extract), encoding='utf-8')
+            with patch.object(nf, 'groetzingen_evidence', return_value=evidence):
+                _, source = nf.fetch_groetzingen_reviewed(lambda url: b'', review_file=filename)
+        self.assertFalse(source['reviewRequired'])
+        self.assertEqual(source['coverageEnd'], '2026-12-31')
+        self.assertEqual(source['nextReviewOn'], '2027-01-01')
 
     def test_monthly_review_is_due_on_first_of_next_month_including_year_end(self):
         self.assertEqual(nf.monthly_review('2026-11-13'), '2026-12-01')

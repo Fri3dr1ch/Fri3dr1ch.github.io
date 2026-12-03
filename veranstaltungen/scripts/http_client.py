@@ -2,12 +2,25 @@
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
-import socket
+from http.client import IncompleteRead
+import ssl
 import threading
 import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+RETRYABLE_STATUS = frozenset({408, 429, 500, 502, 503, 504})
+NETWORK_ERRORS = (URLError, TimeoutError, ConnectionError, IncompleteRead)
+
+
+def retryable_error(error):
+    if isinstance(error, HTTPError):
+        return error.code in RETRYABLE_STATUS
+    if isinstance(error, URLError) and isinstance(error.reason, ssl.SSLError):
+        return False
+    return isinstance(error, NETWORK_ERRORS)
+
 
 ALLOWED_HOSTS = frozenset({
     'kalender.karlsruhe.de', 'xkale.karlsruhe.de', 'www.karlsruhe.de', 'karlsruhe.de',
@@ -86,7 +99,7 @@ class HttpClient:
                 if error.code == 304:
                     with self._lock: self._failures[host] = 0
                     return Response(b'', 304, dict(error.headers.items()))
-                if error.code not in {408, 429, 500, 502, 503, 504}:
+                if not retryable_error(error):
                     raise
                 retry_headers = error.headers or {}
                 if error.code == 503 and url in self.service_unavailable_retry_urls:
@@ -94,10 +107,16 @@ class HttpClient:
                     minimum, maximum = min(15 * 2 ** attempt, 60), 60
                     delay = minimum
                 failure = error
-            except (URLError, TimeoutError, socket.timeout, ConnectionError) as error:
+            except NETWORK_ERRORS as error:
+                if not retryable_error(error):
+                    raise
                 failure = error
+                if url in self.service_unavailable_retry_urls:
+                    delay = min(15 * 2 ** attempt, 60)
             if attempt + 1 == self.attempts:
                 with self._lock: self._failures[host] = self._failures.get(host, 0) + 1
+                # Log the endpoint without request parameters.
+                print(f'{host}{urlsplit(url).path}: {type(failure).__name__} nach {self.attempts} Versuchen', flush=True)
                 raise failure
             hint = retry_headers.get('Retry-After', '')
             if hint:
