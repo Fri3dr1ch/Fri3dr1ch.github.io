@@ -44,6 +44,8 @@ Es gibt keinen ChatGPT-Task und keinen automatischen LLM-Aufruf.
 2. Die `evidence` mit `naturfreunde.groetzingen_evidence(download(GROETZ), download)`
    neu erfassen und gegen die tatsächlich geprüften Inhalte abgleichen.
    Erst nach dieser Sichtkontrolle `reviewedOn` und `reviewNote` aktualisieren.
+   `reviewedThrough` hält das Ende des tatsächlich geprüften Programmzeitraums
+   fest. Der Zeitraum darf auch bestätigte veranstaltungsfreie Tage umfassen.
    Die Bilder selbst müssen nicht im Repository abgelegt werden.
 3. Den Import für diese Quelle erneut ausführen, Tests prüfen und die Vorschau
    aktualisieren. `reviewRequired` muss bei unveränderter Quelle false sein.
