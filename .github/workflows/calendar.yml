@@ -72,6 +72,7 @@ jobs:
       CALENDAR_ISSUE_ASSIGNEE: ${{ vars.CALENDAR_ISSUE_ASSIGNEE || github.repository_owner }}
     outputs:
       pages_ready: ${{ steps.pages-upload.outcome == 'success' }}
+      pages_artifact: ${{ steps.pages-package.outputs.name }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -169,11 +170,17 @@ jobs:
           --repo-root "$GITHUB_WORKSPACE"
           --calendar-root "$GITHUB_WORKSPACE/veranstaltungen"
           --output "$RUNNER_TEMP/calendar-pages"
+      - name: Pages-Paket für diesen Laufversuch benennen
+        id: pages-package
+        if: always() && steps.stage.outcome == 'success'
+        # GitHub keeps artifacts from earlier attempts of the same run.
+        run: printf 'name=github-pages-%s\n' "$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
       - name: Pages-Ausgabe hochladen
         id: pages-upload
-        if: always() && steps.stage.outcome == 'success'
+        if: always() && steps.pages-package.outcome == 'success'
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
+          name: ${{ steps.pages-package.outputs.name }}
           path: ${{ runner.temp }}/calendar-pages
       - name: Fehlgeschlagene Importe oder Prüfungen als Fehler kennzeichnen
         id: final
@@ -198,3 +205,5 @@ jobs:
       - name: Website veröffentlichen
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+        with:
+          artifact_name: ${{ needs.update.outputs.pages_artifact }}

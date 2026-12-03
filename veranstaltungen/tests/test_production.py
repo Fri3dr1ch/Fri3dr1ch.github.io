@@ -374,13 +374,33 @@ class DeliveryTests(unittest.TestCase):
         self.assertIn("|| steps.report.outputs.valid != 'true'", steps['final']['if'])
         self.assertEqual(steps['final']['run'], 'exit 1')
         self.assertNotIn('continue-on-error', steps['final'])
-        self.assertIn("steps.stage.outcome == 'success'", steps['pages-upload']['if'])
+        self.assertIn("steps.stage.outcome == 'success'", steps['pages-package']['if'])
+        self.assertIn("steps.pages-package.outcome == 'success'", steps['pages-upload']['if'])
         self.assertIn("needs.update.outputs.pages_ready == 'true'", workflow['jobs']['deploy']['if'])
         self.assertNotIn('pages', update['permissions'])
         self.assertEqual(workflow['jobs']['deploy']['permissions']['pages'], 'write')
         import re
         for step in update['steps'] + workflow['jobs']['deploy']['steps']:
             if 'uses' in step: self.assertRegex(step['uses'], r'@' + '[a-f0-9]{40}$')
+
+    def test_pages_artifact_names_are_attempt_specific_and_passed_to_deploy(self):
+        import yaml
+        workflow = yaml.load(workflow_path(ROOT).read_text(), Loader=yaml.BaseLoader)
+        update = workflow['jobs']['update']
+        steps = {step.get('id'): step for step in update['steps']}
+        names = []
+        with tempfile.TemporaryDirectory() as folder:
+            for attempt in (1, 2):
+                out = Path(folder) / f'output-{attempt}'
+                env = {**os.environ, 'GITHUB_RUN_ATTEMPT': str(attempt), 'GITHUB_OUTPUT': str(out)}
+                subprocess.run(['bash', '-ec', steps['pages-package']['run']], env=env, check=True)
+                names.append(out.read_text().strip())
+        self.assertEqual(names, ['name=github-pages-1', 'name=github-pages-2'])
+        name_output = '${{ steps.pages-package.outputs.name }}'
+        self.assertEqual(steps['pages-upload']['with']['name'], name_output)
+        self.assertEqual(update['outputs']['pages_artifact'], name_output)
+        deployment = next(step for step in workflow['jobs']['deploy']['steps'] if step.get('id') == 'deployment')
+        self.assertEqual(deployment['with']['artifact_name'], '${{ needs.update.outputs.pages_artifact }}')
 
     def test_workflow_report_distinguishes_failed_checks_and_keeps_import_errors(self):
         import yaml
