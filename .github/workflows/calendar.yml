@@ -45,10 +45,13 @@ jobs:
               snapshot = json.loads(Path('veranstaltungen/dist/events.json').read_text(encoding='utf-8'))
               generated_at = datetime.fromisoformat(snapshot['generatedAt'])
               age = datetime.now(timezone.utc) - generated_at
-              fresh = timedelta(0) <= age < timedelta(hours=6)
+              recent = timedelta(0) <= age < timedelta(hours=6)
+              failed_sources = any(source.get('retryableFailure') and source.get('status') == 'error'
+                                   for source in snapshot['sources'])
+              fresh = recent and not failed_sources
           except (OSError, ValueError, KeyError, TypeError):
               print('Datenstand fehlt oder hat keinen gültigen Zeitstempel.')
-          print('Datenstand ist jünger als sechs Stunden.' if fresh else 'Ein Kalenderimport ist fällig.')
+          print('Datenstand ist aktuell und kein erneuter Abruf ist fällig.' if fresh else 'Ein Kalenderimport ist fällig.')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
               output.write(f'fresh={str(fresh).lower()}\n')
           PY
@@ -76,7 +79,7 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          ref: ${{ github.event_name == 'schedule' && github.event.repository.default_branch || '' }}
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
@@ -136,16 +139,11 @@ jobs:
           with open(os.environ['GITHUB_OUTPUT'],'a') as output:
               output.write('valid='+str(bool(report.get('validationPassed'))).lower()+'\n')
           PY
-      - name: Prüfhinweise und Abruffehler als Issues abgleichen
-        if: always()
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: python3 scripts/sync_github_issues.py --assignee "$CALENDAR_ISSUE_ASSIGNEE"
       - name: Bericht sichern
         if: always()
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
-          name: calendar-etl-report
+          name: calendar-etl-report-${{ github.run_attempt }}
           path: veranstaltungen/.etl/
           include-hidden-files: true
           if-no-files-found: warn
@@ -162,6 +160,11 @@ jobs:
             git push
           fi
           echo 'publish_ready=true' >> "$GITHUB_OUTPUT"
+      - name: Prüfhinweise und Abruffehler als Issues abgleichen
+        if: always() && (steps.persist.outcome == 'success' || steps.report.outputs.valid != 'true')
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_github_issues.py --assignee "$CALENDAR_ISSUE_ASSIGNEE"
       - name: Gesamte Website für GitHub Pages vorbereiten
         id: stage
         if: always() && steps.persist.outputs.publish_ready == 'true' && vars.CALENDAR_DEPLOY_ENABLED == 'true'

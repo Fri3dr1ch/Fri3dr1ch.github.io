@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 from urllib.parse import unquote, urldefrag
 
+from http_client import retryable_error
 from import_groetzingen import PdfLinks, SOURCE_PAGE
 
 DEFAULT_FILES = ['groetzingen-jahresprogramm-2026.json', 'groetzingen-kultur-natur-2026.json']
@@ -76,5 +77,6 @@ def check(root, fetch, old_sources, previous_checks=None):
                             'reviewReason': ' '.join(reasons), 'candidateUrls': candidates}
         except Exception as error:
             results[sid] = {**retained, 'status': 'error', 'lastAttemptAt': attempted,
+                            'retryableFailure': retryable_error(error),
                             'lastError': type(error).__name__ + ': ' + str(error)}
     return results

@@ -11,6 +11,8 @@ from zoneinfo import ZoneInfo
 from icalendar import Calendar
 from lxml import etree, html
 
+from http_client import retryable_error
+
 BERLIN = ZoneInfo('Europe/Berlin')
 FEED = 'https://kalender.karlsruhe.de/db/termine/rss'
 GROETZINGEN_LIBRARY = 'https://kalender.karlsruhe.de/db/termine/549983/'
@@ -277,6 +279,7 @@ def refresh(previous, client):
     except Exception as error:
         retained = deepcopy(previous)
         retained['sources'][0].update(status='error', lastAttemptAt=attempted,
+                                      retryableFailure=retryable_error(error),
                                       lastError=type(error).__name__ + ': ' + str(error))
         return retained
     old = {e['sourceGuid']: e for e in previous.get('events', [])}
@@ -333,6 +336,7 @@ def refresh(previous, client):
               'feedItemCount': len(records), 'eventCount': len(events), 'detailFailures': len(errors),
               'refreshHours': 24, 'upcomingStartThrough': max(r['rssStart'][:10] for r in records)}
     source.pop('lastError', None)
+    source.pop('retryableFailure', None)
     if errors: source['lastError'] = '; '.join(errors[:5])
     source = supplement_groetzingen_library(events, previous, client, source)
     source['eventCount'] = len(events)

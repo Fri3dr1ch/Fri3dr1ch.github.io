@@ -214,7 +214,13 @@ def address_match(location, place):
     # matches and no interpretation of an isolated year as a house number.
     if not street or not number:
         return None
-    return re.search(r'\b'+re.escape(street)+r'\s*'+re.escape(number)+r'\b',street_norm(location))
+    suffix = re.fullmatch(r'(\d+)\s*([a-z])', number)
+    number_pattern = re.escape(number)
+    if suffix:
+        number_pattern = suffix[1] + r'\s*' + suffix[2]
+    elif number.isdecimal():
+        number_pattern += r'(?!\s+[a-z]\b)'
+    return re.search(r'\b' + re.escape(street) + r'\s*' + number_pattern + r'\b', street_norm(location))
 
 
 def exact_address(location, place):

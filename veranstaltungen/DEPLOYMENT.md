@@ -73,8 +73,8 @@ Erinnerungsmail aus; sie bleiben als offene Aufgabe sichtbar.
 Die regulären Startzeiten sind **00:17, 06:17, 12:17 und 18:17 UTC**. Zu
 **03:47, 09:47, 15:47 und 21:47 UTC** prüft ein Ersatzlauf den Zeitstempel des
 zuletzt auf dem Standardbranch gespeicherten Kalenderstands. Ist er sechs
-Stunden alt oder älter, fehlt er oder ist der Zeitstempel ungültig, startet der
-Ersatzlauf den Import. GitHub kann geplante Läufe verzögern oder auslassen.
+Stunden alt oder älter, fehlt er, ist der Zeitstempel ungültig oder ist ein
+vorübergehender Abruffehler vermerkt, startet der Ersatzlauf den Import. GitHub kann geplante Läufe verzögern oder auslassen.
 Zeitpläne laufen auf dem Standardbranch. GitHub kann sie in öffentlichen
 Repositories nach längerer Inaktivität deaktivieren. In diesem Fall lässt sich
 der Zeitplan unter Actions erneut aktivieren.
@@ -112,10 +112,13 @@ Actions-Zusammenfassung und sichert den Bericht für 14 Tage als Artefakt.
 Die Berichte enthalten keine Tokens. `data/` enthält die letzten verwendeten
 Quellenstände und bleibt versioniert.
 
-- Quellenfehler: gültige frühere Angaben und echte alte Zeitstempel bleiben
-  erhalten, Warnung in der Oberfläche, eigenes Issue und roter Lauf. Erfolgreiche
-  andere Quellen werden trotzdem aktualisiert. Wenn Kalender und Tests gültig
-  sind, kann dieser gekennzeichnete Ersatzstand veröffentlicht werden.
+- Quellenfehler: Der Kalender behält die letzten geprüften Daten und zeigt
+  deren Alter. Vorübergehende Netzwerkfehler mit einem bestätigten Stand aus
+  den letzten zwölf Stunden erscheinen als Warnung. Andauernde Fehler einer
+  Kernquelle, Strukturfehler und fehlende Ersatzstände lösen ein Issue und
+  einen fehlgeschlagenen Lauf aus. Ein erfolgreich geprüfter Gesamtstand kann
+  trotzdem veröffentlicht werden. Offene Fehler-Issues schließen sich nach
+  einem bestätigten Quellenabruf.
 - Neue PDF/Bildaushänge oder fällige Sichtprüfung: Prüf-Issue; bestätigte Termine
   bleiben erhalten. Keine automatische LLM-Freigabe.
 - Ungültiger gemeinsamer Kalender oder fehlgeschlagene Tests: keine Übernahme
