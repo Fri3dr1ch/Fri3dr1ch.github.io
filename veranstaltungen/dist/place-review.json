@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T18:08:53+00:00",
+  "generatedAt": "2026-12-03T07:36:20+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 457,
+    "venues": 461,
     "venueStatuses": {
       "missing": 9,
-      "review": 76,
+      "review": 77,
       "online": 3,
       "queued": 7,
       "excluded": 9,
-      "resolved": 353
+      "resolved": 356
     },
-    "upcomingEvents": 1523,
+    "upcomingEvents": 1534,
     "eventStatuses": {
-      "resolved": 1283,
-      "review": 118,
+      "resolved": 1280,
+      "review": 119,
       "online": 6,
-      "missing": 97,
+      "missing": 110,
       "queued": 9,
       "excluded": 10
     }
   },
   "lookup": {
-    "requested": 4,
+    "requested": 5,
     "failures": []
   },
   "rows": [
@@ -40,7 +40,7 @@
       "method": null,
       "place": null,
       "candidates": [],
-      "eventCount": 42,
+      "eventCount": 55,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -71,10 +71,10 @@
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1031/jahresmeisterfeier-boxenstopp-"
         },
         {
-          "id": "weingarten-958-2027-02-13-0900",
-          "title": "FVgg Jugend-Hallenturnier",
-          "date": "2027-02-13",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/958/fvgg-jugend-hallenturnier"
+          "id": "weingarten-1101-2027-01-30-unknown",
+          "title": "83. Frauen-Frühstück: Jedem Anfang wohn ein Zauber inne...",
+          "date": "2027-01-30",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1101/83-frauen-fruehstueck-jedem-anfang-wohn-ein-zauber-inne"
         }
       ]
     },
@@ -861,16 +861,16 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-c620facf403c868d",
-          "title": "Durchatmen. Loslassen. Ankommen.",
-          "date": "2026-12-02",
-          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/durchatmen_loslassen_ankommen-1"
-        },
-        {
           "id": "karlsruhe-ea07b2b39a64a89d",
           "title": "Money Mindset",
           "date": "2026-12-14",
           "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/money_mindset-1"
+        },
+        {
+          "id": "karlsruhe-337f48afebcc2531",
+          "title": "Durchatmen. Loslassen. Ankommen.",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/durchatmen_loslassen_ankommen-2"
         }
       ]
     },
@@ -1360,6 +1360,81 @@
           "title": "Weihnachtsferien",
           "date": "2026-12-23",
           "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=10424&tx_events2_events%5Btimestamp%5D=1797980400&cHash=ab296ef7da4f243fc9db15f0ea395df8"
+        }
+      ]
+    },
+    {
+      "key": "venue-a70e8c47ef36443874ef",
+      "location": "AN SIBIN Irish Pub",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Mehrere gleich gut passende Kartenobjekte; Auswahl erforderlich.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-node-29990272",
+          "name": "An Sibin",
+          "latitude": 49.0091469,
+          "longitude": 8.3915269,
+          "address": "Amalienstraße 32a, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/29990272",
+          "category": "amenity",
+          "type": "pub",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Amalienstraße",
+          "houseNumber": "32a",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-109189195",
+          "name": "Amalienstraße 32a",
+          "latitude": 49.0092013,
+          "longitude": 8.3913482,
+          "address": "Amalienstraße 32a, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/109189195",
+          "category": "building",
+          "type": "apartments",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Amalienstraße",
+          "houseNumber": "32a",
+          "score": 0.167,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Amalienstraße 32A",
+          "city": "Karlsruhe",
+          "postalCode": "76133",
+          "address": "Amalienstraße 32A, 76133 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/queen_tribute_show"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-2fa8805d83d27732",
+          "title": "Queen Tribute Show",
+          "date": "2026-12-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/queen_tribute_show"
         }
       ]
     },
@@ -4754,7 +4829,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 52,
+      "eventCount": 51,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -4766,12 +4841,6 @@
         "NaturFreunde Söllingen"
       ],
       "examples": [
-        {
-          "id": "naturfreunde-soellingen-3142452def60ede3fff61376-2026-12-02-1530",
-          "title": "Nordic Walking",
-          "date": "2026-12-02",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        },
         {
           "id": "naturfreunde-soellingen-4b31a02a7fb25596f912923d-2026-12-09-1530",
           "title": "Nordic Walking",
@@ -4788,6 +4857,12 @@
           "id": "naturfreunde-soellingen-252f7d7716d7affb2231ff14-2026-12-23-1530",
           "title": "Nordic Walking",
           "date": "2026-12-23",
+          "url": "https://www.naturfreunde-soellingen.de/kalender/"
+        },
+        {
+          "id": "naturfreunde-soellingen-1ba109d8b32aed62667e2c89-2026-12-30-1530",
+          "title": "Nordic Walking",
+          "date": "2026-12-30",
           "url": "https://www.naturfreunde-soellingen.de/kalender/"
         }
       ]
@@ -5134,7 +5209,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 36,
+      "eventCount": 35,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -5155,12 +5230,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-e9f5bdac84f17fc6",
-          "title": "Lars - der kleine Eisbär",
-          "date": "2026-12-03",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/lars_der_kleine_eisbar-81"
-        },
-        {
           "id": "karlsruhe-6671b097d11ec7b1",
           "title": "Monster im All : Einsteins Raumzeit & das Mysterium schwarzer Löcher",
           "date": "2026-12-03",
@@ -5177,6 +5246,12 @@
           "title": "Captain Schnuppes Weltraumreise",
           "date": "2026-12-04",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/captain_schnuppes_weltraumreise-51"
+        },
+        {
+          "id": "karlsruhe-824bacfe61521e61",
+          "title": "Aurora - Wunder des Nordlichts",
+          "date": "2026-12-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-132"
         }
       ]
     },
@@ -5508,7 +5583,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 23,
+      "eventCount": 24,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -5653,67 +5728,6 @@
       ]
     },
     {
-      "key": "venue-e4daa9604584095f0306",
-      "location": "Jakobskirche, Wolfartsweier",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-103573224",
-        "name": "Evangelische Jakobskirche",
-        "latitude": 48.9755135,
-        "longitude": 8.4517825,
-        "address": "Wettersteinstraße 17, 76228 Karlsruhe-Wolfartsweier",
-        "url": "https://www.openstreetmap.org/way/103573224",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Wettersteinstraße",
-        "houseNumber": "17",
-        "city": "Karlsruhe",
-        "district": "Wolfartsweier"
-      },
-      "candidates": [],
-      "eventCount": 20,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1114268",
-          "title": "Advent im Turm: Annette zu Dohna",
-          "date": "2026-12-02",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1114268-advent-im-turm-annette-zu-dohna/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1123739",
-          "title": "Chorprobe Krippenspiel",
-          "date": "2026-12-04",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1123739-chorprobe-krippenspiel/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1032857",
-          "title": "Gottesdienst",
-          "date": "2026-12-06",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1032857-gottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1123740",
-          "title": "Krippenspielprobe",
-          "date": "2026-12-09",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1123740-krippenspielprobe/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
       "key": "venue-a881ffcee73f90200662",
       "location": "Staatliches Museum für Naturkunde Karlsruhe",
       "scope": "karlsruhe",
@@ -5836,6 +5850,67 @@
           "title": "Vortrag: Quantum Computers Meet Artifical Intelligence (auf Englisch)",
           "date": "2026-12-03",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/vortrag_quantum_computers_meet_artifical"
+        }
+      ]
+    },
+    {
+      "key": "venue-e4daa9604584095f0306",
+      "location": "Jakobskirche, Wolfartsweier",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-103573224",
+        "name": "Evangelische Jakobskirche",
+        "latitude": 48.9755135,
+        "longitude": 8.4517825,
+        "address": "Wettersteinstraße 17, 76228 Karlsruhe-Wolfartsweier",
+        "url": "https://www.openstreetmap.org/way/103573224",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Wettersteinstraße",
+        "houseNumber": "17",
+        "city": "Karlsruhe",
+        "district": "Wolfartsweier"
+      },
+      "candidates": [],
+      "eventCount": 19,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1123739",
+          "title": "Chorprobe Krippenspiel",
+          "date": "2026-12-04",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1123739-chorprobe-krippenspiel/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1032857",
+          "title": "Gottesdienst",
+          "date": "2026-12-06",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1032857-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1123740",
+          "title": "Krippenspielprobe",
+          "date": "2026-12-09",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1123740-krippenspielprobe/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1114269",
+          "title": "Advent im Turm: Stiftung Jakobskirche",
+          "date": "2026-12-09",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1114269-advent-im-turm-stiftung-jakobskirche/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -6687,6 +6762,96 @@
       ]
     },
     {
+      "key": "venue-ca00d1f8165b07393a28",
+      "location": "Das Sandkorn Theater & Mehr",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-289245508",
+        "name": "Sandkorn-Theater",
+        "latitude": 49.0099865,
+        "longitude": 8.3841087,
+        "address": "Kaiserallee, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/289245508",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Kaiserallee",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-node-289245508",
+          "name": "Sandkorn-Theater",
+          "latitude": 49.0099865,
+          "longitude": 8.3841087,
+          "address": "Kaiserallee, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/289245508",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Kaiserallee",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-4029945652",
+          "name": "Sandkorn Theater gGmbH",
+          "latitude": 49.010054,
+          "longitude": 8.3845843,
+          "address": "Kaiserallee 11b, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4029945652",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Kaiserallee",
+          "houseNumber": "11b",
+          "score": 0.745,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 11,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-fbeee07347245a8b",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-03",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-72"
+        },
+        {
+          "id": "karlsruhe-29852d7651177617",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-74"
+        },
+        {
+          "id": "karlsruhe-658032111505f5ad",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-73"
+        },
+        {
+          "id": "karlsruhe-42a36d2540ce4a22",
+          "title": "Regenbogenhummel",
+          "date": "2026-12-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/regenbogenhummel"
+        }
+      ]
+    },
+    {
       "key": "venue-bab6179984b29f16edd2",
       "location": "Evang. Kirche Hohenwettersbach, Hohenwettersbach",
       "scope": null,
@@ -7041,96 +7206,6 @@
       ]
     },
     {
-      "key": "venue-ca00d1f8165b07393a28",
-      "location": "Das Sandkorn Theater & Mehr",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-289245508",
-        "name": "Sandkorn-Theater",
-        "latitude": 49.0099865,
-        "longitude": 8.3841087,
-        "address": "Kaiserallee, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/289245508",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Kaiserallee",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-289245508",
-          "name": "Sandkorn-Theater",
-          "latitude": 49.0099865,
-          "longitude": 8.3841087,
-          "address": "Kaiserallee, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/289245508",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Kaiserallee",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-4029945652",
-          "name": "Sandkorn Theater gGmbH",
-          "latitude": 49.010054,
-          "longitude": 8.3845843,
-          "address": "Kaiserallee 11b, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4029945652",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Kaiserallee",
-          "houseNumber": "11b",
-          "score": 0.745,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 10,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-fbeee07347245a8b",
-          "title": "Disco Queen - Im Fieber der 70er",
-          "date": "2026-12-03",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-72"
-        },
-        {
-          "id": "karlsruhe-29852d7651177617",
-          "title": "Disco Queen - Im Fieber der 70er",
-          "date": "2026-12-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-74"
-        },
-        {
-          "id": "karlsruhe-658032111505f5ad",
-          "title": "Disco Queen - Im Fieber der 70er",
-          "date": "2026-12-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-73"
-        },
-        {
-          "id": "karlsruhe-42a36d2540ce4a22",
-          "title": "Regenbogenhummel",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/regenbogenhummel"
-        }
-      ]
-    },
-    {
       "key": "venue-8d82ceee140fb91c2b76",
       "location": "Stadtbibliothek Karlsruhe - Zentralbibliothek im Neuen Ständehaus",
       "scope": "karlsruhe",
@@ -7203,142 +7278,6 @@
           "title": "Sprechstunde: Einfach digital!",
           "date": "2026-12-08",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/sprechstunde_einfach_digital-61"
-        }
-      ]
-    },
-    {
-      "key": "venue-e97d27c69e39df33d545",
-      "location": "Badisches Staatstheater, Kleines Haus",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-4058925",
-        "name": "Badisches Staatstheater",
-        "latitude": 49.004712,
-        "longitude": 8.406662,
-        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4058925",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Hermann-Levi-Platz",
-        "houseNumber": "1",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.807,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3605775457",
-          "name": "Tages- & Abokasse Badisches Staatstheater",
-          "latitude": 49.0051947,
-          "longitude": 8.4042783,
-          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3605775457",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Ettlinger-Tor-Platz",
-          "houseNumber": "1a",
-          "score": 0.708,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 9,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-008009a6bf7f367b",
-          "title": "Ach, diese Lücke, diese entsetzliche Lücke (Wiederaufnahme)",
-          "date": "2026-12-02",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/ach_diese_lucke_diese_entsetzliche_lucke_wiederaufnahme"
-        },
-        {
-          "id": "karlsruhe-676ca9ad86abdae4",
-          "title": "1984 / 2052 (Wiederaufnahme)",
-          "date": "2026-12-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/1984_2052_wiederaufnahme"
-        },
-        {
-          "id": "karlsruhe-44c7824c10b3ea8b",
-          "title": "Geschichten aus dem Wiener Wald",
-          "date": "2026-12-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/geschichten_aus_dem_wiener_wald"
-        },
-        {
-          "id": "karlsruhe-b8e62554cf50912e",
-          "title": "Prima Facie (Staatstheater entspannt)",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/prima_facie_staatstheater_entspannt"
         }
       ]
     },
@@ -7691,6 +7630,142 @@
       ]
     },
     {
+      "key": "venue-e97d27c69e39df33d545",
+      "location": "Badisches Staatstheater, Kleines Haus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-4058925",
+        "name": "Badisches Staatstheater",
+        "latitude": 49.004712,
+        "longitude": 8.406662,
+        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/4058925",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Hermann-Levi-Platz",
+        "houseNumber": "1",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.807,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3605775457",
+          "name": "Tages- & Abokasse Badisches Staatstheater",
+          "latitude": 49.0051947,
+          "longitude": 8.4042783,
+          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3605775457",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Ettlinger-Tor-Platz",
+          "houseNumber": "1a",
+          "score": 0.708,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 8,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-676ca9ad86abdae4",
+          "title": "1984 / 2052 (Wiederaufnahme)",
+          "date": "2026-12-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/1984_2052_wiederaufnahme"
+        },
+        {
+          "id": "karlsruhe-44c7824c10b3ea8b",
+          "title": "Geschichten aus dem Wiener Wald",
+          "date": "2026-12-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/geschichten_aus_dem_wiener_wald"
+        },
+        {
+          "id": "karlsruhe-b8e62554cf50912e",
+          "title": "Prima Facie (Staatstheater entspannt)",
+          "date": "2026-12-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/prima_facie_staatstheater_entspannt"
+        },
+        {
+          "id": "karlsruhe-df555396d938170f",
+          "title": "Die Wut, die bleibt (Im Rahmen der Orange Days)",
+          "date": "2026-12-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_im_rahmen_der_orange_days"
+        }
+      ]
+    },
+    {
       "key": "venue-315f6dd2ee828bd892f8",
       "location": "Bürgersaal Rathaus Weingarten (Baden)",
       "scope": "weingarten",
@@ -7792,6 +7867,142 @@
           "title": "Öffentliche Sitzung: Gemeinderat",
           "date": "2026-12-15",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/753/oeffentliche-sitzung-gemeinderat"
+        }
+      ]
+    },
+    {
+      "key": "venue-bc9d31e0e0802b36296b",
+      "location": "Hemingway Lounge in Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-2062749519",
+        "name": "Hemingway Lounge",
+        "latitude": 49.0092744,
+        "longitude": 8.3747702,
+        "address": "Uhlandstraße 26, 76135 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/2062749519",
+        "category": "amenity",
+        "type": "pub",
+        "street": "Uhlandstraße",
+        "houseNumber": "26",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-2062749519",
+          "name": "Hemingway Lounge",
+          "latitude": 49.0092744,
+          "longitude": 8.3747702,
+          "address": "Uhlandstraße 26, 76135 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/2062749519",
+          "category": "amenity",
+          "type": "pub",
+          "street": "Uhlandstraße",
+          "houseNumber": "26",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13286241725",
+          "name": "Beauty Lounge",
+          "latitude": 49.0085467,
+          "longitude": 8.3925047,
+          "address": "Amalienstraße 39, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13286241725",
+          "category": "shop",
+          "type": "beauty",
+          "street": "Amalienstraße",
+          "houseNumber": "39",
+          "score": 0.625,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-910255965",
+          "name": "smoothie lounge",
+          "latitude": 49.0062721,
+          "longitude": 8.4027984,
+          "address": "Kriegsstraße, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/910255965",
+          "category": "amenity",
+          "type": "fast_food",
+          "street": "Kriegsstraße",
+          "houseNumber": "",
+          "score": 0.529,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-6700852650",
+          "name": "Gentlemen's Barber Lounge",
+          "latitude": 49.0102392,
+          "longitude": 8.3998344,
+          "address": "Herrenstraße, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6700852650",
+          "category": "shop",
+          "type": "hairdresser",
+          "street": "Herrenstraße",
+          "houseNumber": "",
+          "score": 0.5,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-5641892654",
+          "name": "Karisma Cafe Lounge",
+          "latitude": 49.0087288,
+          "longitude": 8.3915105,
+          "address": "Hirschstraße, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/5641892654",
+          "category": "amenity",
+          "type": "pub",
+          "street": "Hirschstraße",
+          "houseNumber": "",
+          "score": 0.421,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 8,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-709e1d9adcd0ddfe",
+          "title": "Manhattan Suite . Trio Kircher & Lehel & Nuss",
+          "date": "2026-12-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/manhattan_suite_trio_kircher_lehel_nuss-1"
+        },
+        {
+          "id": "karlsruhe-a1ec35b8d73f4240",
+          "title": "Manhattan Suite . Trio Kircher & Lehel & Nuss",
+          "date": "2026-12-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/manhattan_suite_trio_kircher_lehel_nuss"
+        },
+        {
+          "id": "karlsruhe-de86373cf2bc1303",
+          "title": "jazz market . Good Old New Orleans . Jazz Boys Rastatt",
+          "date": "2026-12-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/jazz_market_good_old_new_orleans_jazz_boys_rastatt-1"
+        },
+        {
+          "id": "karlsruhe-d0d4ec2acd2050a4",
+          "title": "Christmas Jazz . Christoph Georgii Trio",
+          "date": "2026-12-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/christmas_jazz_christoph_georgii_trio"
         }
       ]
     },
@@ -8267,142 +8478,6 @@
           "title": "Jahreshauptversammlung",
           "date": null,
           "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=9"
-        }
-      ]
-    },
-    {
-      "key": "venue-bc9d31e0e0802b36296b",
-      "location": "Hemingway Lounge in Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-2062749519",
-        "name": "Hemingway Lounge",
-        "latitude": 49.0092744,
-        "longitude": 8.3747702,
-        "address": "Uhlandstraße 26, 76135 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/2062749519",
-        "category": "amenity",
-        "type": "pub",
-        "street": "Uhlandstraße",
-        "houseNumber": "26",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-2062749519",
-          "name": "Hemingway Lounge",
-          "latitude": 49.0092744,
-          "longitude": 8.3747702,
-          "address": "Uhlandstraße 26, 76135 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/2062749519",
-          "category": "amenity",
-          "type": "pub",
-          "street": "Uhlandstraße",
-          "houseNumber": "26",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13286241725",
-          "name": "Beauty Lounge",
-          "latitude": 49.0085467,
-          "longitude": 8.3925047,
-          "address": "Amalienstraße 39, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13286241725",
-          "category": "shop",
-          "type": "beauty",
-          "street": "Amalienstraße",
-          "houseNumber": "39",
-          "score": 0.625,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-910255965",
-          "name": "smoothie lounge",
-          "latitude": 49.0062721,
-          "longitude": 8.4027984,
-          "address": "Kriegsstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/910255965",
-          "category": "amenity",
-          "type": "fast_food",
-          "street": "Kriegsstraße",
-          "houseNumber": "",
-          "score": 0.529,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6700852650",
-          "name": "Gentlemen's Barber Lounge",
-          "latitude": 49.0102392,
-          "longitude": 8.3998344,
-          "address": "Herrenstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6700852650",
-          "category": "shop",
-          "type": "hairdresser",
-          "street": "Herrenstraße",
-          "houseNumber": "",
-          "score": 0.5,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-5641892654",
-          "name": "Karisma Cafe Lounge",
-          "latitude": 49.0087288,
-          "longitude": 8.3915105,
-          "address": "Hirschstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/5641892654",
-          "category": "amenity",
-          "type": "pub",
-          "street": "Hirschstraße",
-          "houseNumber": "",
-          "score": 0.421,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 7,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-709e1d9adcd0ddfe",
-          "title": "Manhattan Suite . Trio Kircher & Lehel & Nuss",
-          "date": "2026-12-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/manhattan_suite_trio_kircher_lehel_nuss-1"
-        },
-        {
-          "id": "karlsruhe-a1ec35b8d73f4240",
-          "title": "Manhattan Suite . Trio Kircher & Lehel & Nuss",
-          "date": "2026-12-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/manhattan_suite_trio_kircher_lehel_nuss"
-        },
-        {
-          "id": "karlsruhe-de86373cf2bc1303",
-          "title": "jazz market . Good Old New Orleans . Jazz Boys Rastatt",
-          "date": "2026-12-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/jazz_market_good_old_new_orleans_jazz_boys_rastatt-1"
-        },
-        {
-          "id": "karlsruhe-d0d4ec2acd2050a4",
-          "title": "Christmas Jazz . Christoph Georgii Trio",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/christmas_jazz_christoph_georgii_trio"
         }
       ]
     },
@@ -10005,96 +10080,6 @@
       ]
     },
     {
-      "key": "venue-57fc2c451cd44a63b2e2",
-      "location": "Kleine Kirche Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-90034224",
-        "name": "Kleine Kirche",
-        "latitude": 49.0092404,
-        "longitude": 8.4053095,
-        "address": "Kaiserstraße 131, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/90034224",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-Ost",
-        "locality": "Innenstadt-Ost Südwestlicher Teil",
-        "street": "Kaiserstraße",
-        "houseNumber": "131",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-90034224",
-          "name": "Kleine Kirche",
-          "latitude": 49.0092404,
-          "longitude": 8.4053095,
-          "address": "Kaiserstraße 131, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/90034224",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "131",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 5,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Kaiserstraße 131 nähe Marktplatz",
-          "city": "Karlsruhe",
-          "postalCode": "",
-          "address": "Kaiserstraße 131 nähe Marktplatz, Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-9"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-4d9c1dfe0de4d6dd",
-          "title": "music makes friends – Eine jugendliche Konzertreihe",
-          "date": "2026-12-02",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/music_makes_friends_eine_jugendliche_konzertreihe-1"
-        },
-        {
-          "id": "karlsruhe-ab67d57ec7e67b44",
-          "title": "„Lichtersingen”",
-          "date": "2026-12-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/lichtersingen"
-        },
-        {
-          "id": "karlsruhe-e77e202e857ed8cd",
-          "title": "Musikalische Sternstunde für Klein und Groß",
-          "date": "2026-12-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/musikalische_sternstunde_fur_klein_und_gro"
-        },
-        {
-          "id": "karlsruhe-a9bac0d7a9f7bff2",
-          "title": "Orgelpunkt",
-          "date": "2026-12-09",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-12"
-        }
-      ]
-    },
-    {
       "key": "venue-2dc0ff27c4d2135c9118",
       "location": "Stadtbibliothek Karlsruhe - Stadtteilbibliothek Grötzingen",
       "scope": "groetzingen",
@@ -11558,6 +11543,96 @@
       ]
     },
     {
+      "key": "venue-57fc2c451cd44a63b2e2",
+      "location": "Kleine Kirche Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-90034224",
+        "name": "Kleine Kirche",
+        "latitude": 49.0092404,
+        "longitude": 8.4053095,
+        "address": "Kaiserstraße 131, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/90034224",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "city": "Karlsruhe",
+        "district": "Innenstadt-Ost",
+        "locality": "Innenstadt-Ost Südwestlicher Teil",
+        "street": "Kaiserstraße",
+        "houseNumber": "131",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-90034224",
+          "name": "Kleine Kirche",
+          "latitude": 49.0092404,
+          "longitude": 8.4053095,
+          "address": "Kaiserstraße 131, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/90034224",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kaiserstraße",
+          "houseNumber": "131",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 4,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Kaiserstraße 131 nähe Marktplatz",
+          "city": "Karlsruhe",
+          "postalCode": "",
+          "address": "Kaiserstraße 131 nähe Marktplatz, Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-9"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-ab67d57ec7e67b44",
+          "title": "„Lichtersingen”",
+          "date": "2026-12-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/lichtersingen"
+        },
+        {
+          "id": "karlsruhe-e77e202e857ed8cd",
+          "title": "Musikalische Sternstunde für Klein und Groß",
+          "date": "2026-12-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/musikalische_sternstunde_fur_klein_und_gro"
+        },
+        {
+          "id": "karlsruhe-a9bac0d7a9f7bff2",
+          "title": "Orgelpunkt",
+          "date": "2026-12-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-12"
+        },
+        {
+          "id": "karlsruhe-335a658345088b51",
+          "title": "Orgelpunkt",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-13"
+        }
+      ]
+    },
+    {
       "key": "venue-78defb2823c4adeb7f63",
       "location": "Marktplatz Karlsruhe",
       "scope": "karlsruhe",
@@ -12230,67 +12305,6 @@
           "title": "Nikolaus beim Sängerheim",
           "date": "2027-12-09",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3057"
-        }
-      ]
-    },
-    {
-      "key": "venue-0f37cbea3f8b60a85728",
-      "location": "Walzbachtal-Jöhlingen, Neue Schule, Raum 206",
-      "scope": "joehlingen",
-      "scopeLabel": "Walzbachtal-Jöhlingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-1372455957",
-        "name": "Neue Schule Jöhlingen",
-        "latitude": 49.032602,
-        "longitude": 8.5718867,
-        "address": "Kirchplatz 18, 75045 Walzbachtal-Jöhlingen",
-        "url": "https://www.openstreetmap.org/way/1372455957",
-        "category": "amenity",
-        "type": "school",
-        "street": "Kirchplatz",
-        "houseNumber": "18",
-        "city": "Walzbachtal",
-        "district": "Jöhlingen"
-      },
-      "candidates": [],
-      "eventCount": 4,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "vhs-karlsruhe-land-walzbachtal"
-      ],
-      "sources": [
-        "vhs Karlsruhe Land · Außenstelle Walzbachtal"
-      ],
-      "examples": [
-        {
-          "id": "vhs-karlsruhe-land-walzbachtal-M829H003WL",
-          "title": "Nassfilzen für Kinder - Kleines weihnachtliches Windlicht (ab 6 Jahren)",
-          "date": "2026-12-02",
-          "url": "https://www.vhs-karlsruhe-land.de/programm/kultur-gestalten/kw/bereich/kursdetails/kurs/M829H003WL/kursname/Nassfilzen fuer Kinder - Kleines weihnachtliches Windlicht ab 6 Jahren/kategorie-id/1"
-        },
-        {
-          "id": "vhs-karlsruhe-land-walzbachtal-M209H001WL",
-          "title": "Trockenfilzen - Verschiedene Tiere (Erwachsene)",
-          "date": "2026-12-02",
-          "url": "https://www.vhs-karlsruhe-land.de/programm/kultur-gestalten/kw/bereich/kursdetails/kurs/M209H001WL/kursname/Trockenfilzen - Verschiedene Tiere Erwachsene/kategorie-id/1"
-        },
-        {
-          "id": "vhs-karlsruhe-land-walzbachtal-M828H001WL",
-          "title": "Last-Minute-Weihnachtsgeschenke - Bastelwerkstatt für Kinder und Jugendliche (7 bis 13 Jahre)",
-          "date": "2026-12-18",
-          "url": "https://www.vhs-karlsruhe-land.de/programm/kultur-gestalten/kw/bereich/kursdetails/kurs/M828H001WL/kursname/Last-Minute-Weihnachtsgeschenke - Bastelwerkstatt fuer Kinder und Jugendliche/kategorie-id/1"
-        },
-        {
-          "id": "vhs-karlsruhe-land-walzbachtal-M829H004WL",
-          "title": "Nassfilzen für Kinder - Kleine Schneeglöckchen-Püppchen (ab 6 Jahren)",
-          "date": "2027-01-13",
-          "url": "https://www.vhs-karlsruhe-land.de/programm/kultur-gestalten/kw/bereich/kursdetails/kurs/M829H004WL/kursname/Nassfilzen fuer Kinder - Kleine Schneegloeckchen-Pueppchen ab 6 Jahren/kategorie-id/1"
         }
       ]
     },
@@ -13842,57 +13856,6 @@
           "title": "Gottesdienst",
           "date": "2027-02-14",
           "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075661-gottesdienst/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
-      "key": "venue-ebadb41a085e0ae2d623",
-      "location": "Kirchgasse, Spielberg",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-265986914",
-        "name": "Evangelische Kirche an der Kirchgasse",
-        "address": "Kirchgasse, 76307 Karlsbad-Spielberg",
-        "latitude": 48.8974673,
-        "longitude": 8.4718541,
-        "url": "https://www.openstreetmap.org/way/265986914",
-        "category": "amenity",
-        "type": "place_of_worship"
-      },
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-60ee5f31-1142-3a1f-a184-24162cc7cba1",
-          "title": "Wochenmarkt Spielberg",
-          "date": "2026-12-02",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12673"
-        },
-        {
-          "id": "karlsbad-1174f88b-ba53-30ec-87e5-0ccee9dea1ec",
-          "title": "Wochenmarkt Spielberg",
-          "date": "2026-12-09",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12674"
-        },
-        {
-          "id": "karlsbad-dff3a33e-3705-3b01-b8a4-17dc85a2551e",
-          "title": "Wochenmarkt Spielberg",
-          "date": "2026-12-16",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12675"
         }
       ]
     },
@@ -16673,6 +16636,51 @@
       ]
     },
     {
+      "key": "venue-ebadb41a085e0ae2d623",
+      "location": "Kirchgasse, Spielberg",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-265986914",
+        "name": "Evangelische Kirche an der Kirchgasse",
+        "address": "Kirchgasse, 76307 Karlsbad-Spielberg",
+        "latitude": 48.8974673,
+        "longitude": 8.4718541,
+        "url": "https://www.openstreetmap.org/way/265986914",
+        "category": "amenity",
+        "type": "place_of_worship"
+      },
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsbad"
+      ],
+      "sources": [
+        "Gemeinde Karlsbad"
+      ],
+      "examples": [
+        {
+          "id": "karlsbad-1174f88b-ba53-30ec-87e5-0ccee9dea1ec",
+          "title": "Wochenmarkt Spielberg",
+          "date": "2026-12-09",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12674"
+        },
+        {
+          "id": "karlsbad-dff3a33e-3705-3b01-b8a4-17dc85a2551e",
+          "title": "Wochenmarkt Spielberg",
+          "date": "2026-12-16",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12675"
+        }
+      ]
+    },
+    {
       "key": "venue-b6631600cb3551b4fa30",
       "location": "Kronenplatz",
       "scope": "karlsruhe",
@@ -17408,6 +17416,24 @@
           "score": 0.935,
           "exact": false,
           "outsideContext": false
+        },
+        {
+          "id": "osm-node-13517355727",
+          "name": "Rheinstrandbad Rappenwört",
+          "latitude": 48.9995276,
+          "longitude": 8.294558,
+          "address": "Hermann-Schneider-Allee, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13517355727",
+          "category": "shop",
+          "type": "ticket",
+          "city": "Karlsruhe",
+          "district": "Daxlanden",
+          "locality": "Alt-Daxlanden",
+          "street": "Hermann-Schneider-Allee",
+          "houseNumber": "",
+          "score": 0.556,
+          "exact": false,
+          "outsideContext": false
         }
       ],
       "eventCount": 2,
@@ -17497,69 +17523,6 @@
           "title": "Weihnachtliche Klänge auf dem Neuen Friedhof Jöhlingen",
           "date": "2027-12-24",
           "url": "https://www.walzbachtal.de/veranstaltung/Weihnachtliche-Klaenge-auf-dem-Neuen-Friedhof-Joehlingen-event-appointment6116"
-        }
-      ]
-    },
-    {
-      "key": "venue-64703e1b2b6166a111fb",
-      "location": "Pizzeria Gemelli",
-      "scope": "walzbachtal",
-      "scopeLabel": "Walzbachtal",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-298858706",
-        "name": "Ristorante Pizzeria Gemelli",
-        "latitude": 49.0153015,
-        "longitude": 8.600918,
-        "address": "Wössinger Straße 119, 75045 Walzbachtal-Wössingen",
-        "url": "https://www.openstreetmap.org/way/298858706",
-        "category": "amenity",
-        "type": "restaurant",
-        "street": "Wössinger Straße",
-        "houseNumber": "119"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-298858706",
-          "name": "Ristorante Pizzeria Gemelli",
-          "latitude": 49.0153015,
-          "longitude": 8.600918,
-          "address": "Wössinger Straße 119, 75045 Walzbachtal-Wössingen",
-          "url": "https://www.openstreetmap.org/way/298858706",
-          "category": "amenity",
-          "type": "restaurant",
-          "street": "Wössinger Straße",
-          "houseNumber": "119",
-          "score": 0.744,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "walzbachtal"
-      ],
-      "sources": [
-        "Walzbachtal · Jöhlingen und Wössingen"
-      ],
-      "examples": [
-        {
-          "id": "walzbachtal-5547-2026-12-02-1500",
-          "title": "Offener Stammtisch-Treff 60+",
-          "date": "2026-12-02",
-          "url": "https://www.walzbachtal.de/veranstaltung/Offener-Stammtisch-Treff-60-event-appointment5547"
-        },
-        {
-          "id": "walzbachtal-6194-2027-01-13-1500",
-          "title": "Offener Stammtisch-Treff 60+",
-          "date": "2027-01-13",
-          "url": "https://www.walzbachtal.de/veranstaltung/Offener-Stammtisch-Treff-60-event-appointment6194"
         }
       ]
     },
@@ -18886,6 +18849,55 @@
           "title": "Sommerfest 2027 Vogelpark Waldbrücke",
           "date": "2027-09-12",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1020/sommerfest-2027-vogelpark-waldbruecke"
+        }
+      ]
+    },
+    {
+      "key": "venue-0f37cbea3f8b60a85728",
+      "location": "Walzbachtal-Jöhlingen, Neue Schule, Raum 206",
+      "scope": "joehlingen",
+      "scopeLabel": "Walzbachtal-Jöhlingen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-1372455957",
+        "name": "Neue Schule Jöhlingen",
+        "latitude": 49.032602,
+        "longitude": 8.5718867,
+        "address": "Kirchplatz 18, 75045 Walzbachtal-Jöhlingen",
+        "url": "https://www.openstreetmap.org/way/1372455957",
+        "category": "amenity",
+        "type": "school",
+        "street": "Kirchplatz",
+        "houseNumber": "18",
+        "city": "Walzbachtal",
+        "district": "Jöhlingen"
+      },
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "vhs-karlsruhe-land-walzbachtal"
+      ],
+      "sources": [
+        "vhs Karlsruhe Land · Außenstelle Walzbachtal"
+      ],
+      "examples": [
+        {
+          "id": "vhs-karlsruhe-land-walzbachtal-M828H001WL",
+          "title": "Last-Minute-Weihnachtsgeschenke - Bastelwerkstatt für Kinder und Jugendliche (7 bis 13 Jahre)",
+          "date": "2026-12-18",
+          "url": "https://www.vhs-karlsruhe-land.de/programm/kultur-gestalten/kw/bereich/kursdetails/kurs/M828H001WL/kursname/Last-Minute-Weihnachtsgeschenke - Bastelwerkstatt fuer Kinder und Jugendliche/kategorie-id/1"
+        },
+        {
+          "id": "vhs-karlsruhe-land-walzbachtal-M829H004WL",
+          "title": "Nassfilzen für Kinder - Kleine Schneeglöckchen-Püppchen (ab 6 Jahren)",
+          "date": "2027-01-13",
+          "url": "https://www.vhs-karlsruhe-land.de/programm/kultur-gestalten/kw/bereich/kursdetails/kurs/M829H004WL/kursname/Nassfilzen fuer Kinder - Kleine Schneegloeckchen-Pueppchen ab 6 Jahren/kategorie-id/1"
         }
       ]
     },
@@ -22920,6 +22932,88 @@
       ]
     },
     {
+      "key": "venue-85eb030812607fa84525",
+      "location": "InformatiKOM, Adenauerring 12, 76131 Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-937998754",
+        "name": "InformatiKOM 1",
+        "latitude": 49.0113163,
+        "longitude": 8.4187652,
+        "address": "Adenauerring 12, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/937998754",
+        "category": "building",
+        "type": "university",
+        "city": "Karlsruhe",
+        "district": "Oststadt",
+        "locality": "Oststadt Westlicher Teil",
+        "street": "Adenauerring",
+        "houseNumber": "12",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-937998754",
+          "name": "InformatiKOM 1",
+          "latitude": 49.0113163,
+          "longitude": 8.4187652,
+          "address": "Adenauerring 12, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/937998754",
+          "category": "building",
+          "type": "university",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Oststadt Westlicher Teil",
+          "street": "Adenauerring",
+          "houseNumber": "12",
+          "score": 0.583,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-99161356",
+          "name": "Marienstraße 12",
+          "latitude": 49.0034363,
+          "longitude": 8.4078124,
+          "address": "Marienstraße 12, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/99161356",
+          "category": "building",
+          "type": "apartments",
+          "city": "Karlsruhe",
+          "district": "Südstadt",
+          "locality": "Südstadt Nördlicher Teil",
+          "street": "Marienstraße",
+          "houseNumber": "12",
+          "score": 0.4,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-0290c07e02adf3b1",
+          "title": "ABGESAGT: Wenn KI Therapien empfiehlt: Wie gerecht ist die Medizin der Zukunft?",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/abgesagt_wenn_ki_therapien_empfiehlt"
+        }
+      ]
+    },
+    {
       "key": "venue-c63c5309c4dbcc013b2b",
       "location": "JuZe Walzbachtal, Walzbachtal",
       "scope": "walzbachtal",
@@ -23807,7 +23901,7 @@
           "id": "durlach-12026-2026-11-25-unknown",
           "title": "Mittelalterlicher Weihnachtsmarkt",
           "date": "2026-11-25",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796207400&cHash=8cde5cc6bf174961f2c352f76440ea56"
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796293800&cHash=f6188b1c54bedd2365a26050b4e048b5"
         }
       ]
     },
@@ -25148,6 +25242,130 @@
           "title": "Fête de la Musique",
           "date": "2027-06-26",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1071/fete-de-la-musique"
+        }
+      ]
+    },
+    {
+      "key": "venue-9b441c47d879df4cf570",
+      "location": "Konzerthaus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-15526557",
+        "name": "Konzerthaus",
+        "latitude": 49.0025569,
+        "longitude": 8.3999343,
+        "address": "Festplatz 9, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/15526557",
+        "category": "amenity",
+        "type": "concert_hall",
+        "city": "Karlsruhe",
+        "district": "Südweststadt",
+        "locality": "Südweststadt Östlicher Teil",
+        "street": "Festplatz",
+        "houseNumber": "9",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-15526557",
+          "name": "Konzerthaus",
+          "latitude": 49.0025569,
+          "longitude": 8.3999343,
+          "address": "Festplatz 9, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/15526557",
+          "category": "amenity",
+          "type": "concert_hall",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Südweststadt Östlicher Teil",
+          "street": "Festplatz",
+          "houseNumber": "9",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1589010441",
+          "name": "Konzerthaus",
+          "latitude": 49.0033628,
+          "longitude": 8.399427,
+          "address": "Beiertheimer Allee, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1589010441",
+          "category": "railway",
+          "type": "stop",
+          "street": "Beiertheimer Allee",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1589010447",
+          "name": "Konzerthaus",
+          "latitude": 49.0037707,
+          "longitude": 8.39994,
+          "address": "Beiertheimer Allee, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1589010447",
+          "category": "railway",
+          "type": "stop",
+          "street": "Beiertheimer Allee",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-147603975",
+          "name": "Konzerthaus",
+          "latitude": 49.00351,
+          "longitude": 8.3997798,
+          "address": "76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/147603975",
+          "category": "highway",
+          "type": "path",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-163920142",
+          "name": "Konzerthaus",
+          "latitude": 49.0035885,
+          "longitude": 8.3996295,
+          "address": "76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/163920142",
+          "category": "highway",
+          "type": "footway",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-69fed32f00ef9bf1",
+          "title": "God save the Queen",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/god_save_the_queen"
         }
       ]
     },
@@ -27511,6 +27729,63 @@
       ]
     },
     {
+      "key": "venue-64703e1b2b6166a111fb",
+      "location": "Pizzeria Gemelli",
+      "scope": "walzbachtal",
+      "scopeLabel": "Walzbachtal",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-298858706",
+        "name": "Ristorante Pizzeria Gemelli",
+        "latitude": 49.0153015,
+        "longitude": 8.600918,
+        "address": "Wössinger Straße 119, 75045 Walzbachtal-Wössingen",
+        "url": "https://www.openstreetmap.org/way/298858706",
+        "category": "amenity",
+        "type": "restaurant",
+        "street": "Wössinger Straße",
+        "houseNumber": "119"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-298858706",
+          "name": "Ristorante Pizzeria Gemelli",
+          "latitude": 49.0153015,
+          "longitude": 8.600918,
+          "address": "Wössinger Straße 119, 75045 Walzbachtal-Wössingen",
+          "url": "https://www.openstreetmap.org/way/298858706",
+          "category": "amenity",
+          "type": "restaurant",
+          "street": "Wössinger Straße",
+          "houseNumber": "119",
+          "score": 0.744,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "walzbachtal"
+      ],
+      "sources": [
+        "Walzbachtal · Jöhlingen und Wössingen"
+      ],
+      "examples": [
+        {
+          "id": "walzbachtal-6194-2027-01-13-1500",
+          "title": "Offener Stammtisch-Treff 60+",
+          "date": "2027-01-13",
+          "url": "https://www.walzbachtal.de/veranstaltung/Offener-Stammtisch-Treff-60-event-appointment6194"
+        }
+      ]
+    },
+    {
       "key": "venue-eb1723145d79ea8f9bad",
       "location": "Platz vor der Spechaahalle Spöck",
       "scope": null,
@@ -28085,6 +28360,133 @@
           "title": "Weihnachtliche Rundfahrt",
           "date": "2026-12-13",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtliche_rundfahrt"
+        }
+      ]
+    },
+    {
+      "key": "venue-34cacf8f14cedf584365",
+      "location": "Rheinstrandbad Rappenwört",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-98940634",
+        "name": "Rheinstrandbad Rappenwört",
+        "latitude": 48.9995321,
+        "longitude": 8.2926327,
+        "address": "Hermann-Schneider-Allee 54, 76189 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/98940634",
+        "category": "leisure",
+        "type": "water_park",
+        "city": "Karlsruhe",
+        "district": "Daxlanden",
+        "locality": "Alt-Daxlanden",
+        "street": "Hermann-Schneider-Allee",
+        "houseNumber": "54",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-98940634",
+          "name": "Rheinstrandbad Rappenwört",
+          "latitude": 48.9995321,
+          "longitude": 8.2926327,
+          "address": "Hermann-Schneider-Allee 54, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/98940634",
+          "category": "leisure",
+          "type": "water_park",
+          "city": "Karlsruhe",
+          "district": "Daxlanden",
+          "locality": "Alt-Daxlanden",
+          "street": "Hermann-Schneider-Allee",
+          "houseNumber": "54",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13517355727",
+          "name": "Rheinstrandbad Rappenwört",
+          "latitude": 48.9995276,
+          "longitude": 8.294558,
+          "address": "Hermann-Schneider-Allee, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13517355727",
+          "category": "shop",
+          "type": "ticket",
+          "city": "Karlsruhe",
+          "district": "Daxlanden",
+          "locality": "Alt-Daxlanden",
+          "street": "Hermann-Schneider-Allee",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-4369597671",
+          "name": "Naturschutzzentrum Karlsruhe-Rappenwört",
+          "latitude": 48.9951391,
+          "longitude": 8.3025127,
+          "address": "Waldlehrpfad, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4369597671",
+          "category": "information",
+          "type": "board",
+          "street": "Waldlehrpfad",
+          "houseNumber": "",
+          "score": 0.63,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-6423346915",
+          "name": "Naturschutzzentrum Rappenwört",
+          "latitude": 48.9964442,
+          "longitude": 8.3037637,
+          "address": "Hermann-Schneider-Allee, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6423346915",
+          "category": "shop",
+          "type": "gift",
+          "street": "Hermann-Schneider-Allee",
+          "houseNumber": "",
+          "score": 0.63,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-439340927",
+          "name": "Naturschutzzentrum Rappenwört",
+          "latitude": 48.9961878,
+          "longitude": 8.3035929,
+          "address": "Hermann-Schneider-Allee 47, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/439340927",
+          "category": "tourism",
+          "type": "museum",
+          "street": "Hermann-Schneider-Allee",
+          "houseNumber": "47",
+          "score": 0.63,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-25b5287d08167dea",
+          "title": "Glühwein und Punsch im Rappele",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/gluhwein_und_punsch_im_rappele"
         }
       ]
     },
