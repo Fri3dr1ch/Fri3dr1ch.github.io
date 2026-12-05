@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T03:09:52+00:00",
+  "generatedAt": "2026-12-05T07:56:30+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 455,
+    "venues": 454,
     "venueStatuses": {
       "missing": 8,
       "review": 60,
       "queued": 6,
       "excluded": 10,
       "online": 2,
-      "resolved": 369
+      "resolved": 368
     },
-    "upcomingEvents": 1521,
+    "upcomingEvents": 1519,
     "eventStatuses": {
-      "resolved": 1286,
+      "resolved": 1284,
       "missing": 109,
       "review": 102,
       "excluded": 12,
@@ -16725,99 +16725,6 @@
       ]
     },
     {
-      "key": "venue-b78bffd9affaea9a150a",
-      "location": "Stephanplatz",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-557072881",
-        "name": "Stephanplatz",
-        "latitude": 49.0085873,
-        "longitude": 8.3940855,
-        "address": "76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/557072881",
-        "category": "highway",
-        "type": "pedestrian",
-        "street": "",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-way-162539268",
-          "name": "Stephanplatz",
-          "latitude": 49.0084419,
-          "longitude": 8.3941593,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/162539268",
-          "category": "place",
-          "type": "square",
-          "street": "",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-557072881",
-          "name": "Stephanplatz",
-          "latitude": 49.0085873,
-          "longitude": 8.3940855,
-          "address": "76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/557072881",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1749651556",
-          "name": "Stephanplatz",
-          "latitude": 49.0080986,
-          "longitude": 8.3927228,
-          "address": "Amalienstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1749651556",
-          "category": "amenity",
-          "type": "parking",
-          "street": "Amalienstraße",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-9296f2b59f6b2129",
-          "title": "Wochenmarkt Stephanplatz",
-          "date": "2025-11-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/wochenmarkt_stephanplatz"
-        },
-        {
-          "id": "karlsruhe-cde1d6ffe3bb98a9",
-          "title": "City-Flohmarkt",
-          "date": "2026-12-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/city_flohmarkt-18"
-        }
-      ]
-    },
-    {
       "key": "venue-e07696e8044d74187247",
       "location": "TSV-Halle",
       "scope": "berghausen",
@@ -23093,119 +23000,6 @@
           "title": "Wandern für Seniorinnen und Senioren",
           "date": "2026-12-16",
           "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/wandern_fur_seniorinnen_und_senioren-19"
-        }
-      ]
-    },
-    {
-      "key": "venue-7bd93e3c877119cbbfa1",
-      "location": "Karlsruhe Hauptbahnhof - Halle Treffpunkt",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-2889922863",
-        "name": "Hauptbahnhof Karlsruhe, Eingang zur Bahnhofshalle",
-        "address": "Bahnhofplatz 1a, 76137 Karlsruhe",
-        "latitude": 48.9942104,
-        "longitude": 8.4003785,
-        "url": "https://www.openstreetmap.org/node/2889922863",
-        "category": "railway",
-        "type": "train_station_entrance"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-2541436126",
-          "name": "Karlsruhe Hauptbahnhof",
-          "latitude": 48.9931917,
-          "longitude": 8.4017106,
-          "address": "Hinterm Hauptbahnhof, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/2541436126",
-          "category": "railway",
-          "type": "stop",
-          "street": "Hinterm Hauptbahnhof",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-25443575",
-          "name": "Karlsruhe Hauptbahnhof",
-          "latitude": 48.9940078,
-          "longitude": 8.4016492,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/25443575",
-          "category": "railway",
-          "type": "stop",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3216079568",
-          "name": "Karlsruhe Hauptbahnhof",
-          "latitude": 48.9933687,
-          "longitude": 8.4021034,
-          "address": "Hinterm Hauptbahnhof, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3216079568",
-          "category": "railway",
-          "type": "stop",
-          "street": "Hinterm Hauptbahnhof",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-402589279",
-          "name": "Karlsruhe Hauptbahnhof",
-          "latitude": 48.9937234,
-          "longitude": 8.4018652,
-          "address": "Bahnhofplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/402589279",
-          "category": "railway",
-          "type": "stop",
-          "street": "Bahnhofplatz",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-402589288",
-          "name": "Karlsruhe Hauptbahnhof",
-          "latitude": 48.9932895,
-          "longitude": 8.4020941,
-          "address": "Hinterm Hauptbahnhof, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/402589288",
-          "category": "railway",
-          "type": "stop",
-          "street": "Hinterm Hauptbahnhof",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-0d85f8d63e038b2f",
-          "title": "Zur Seeweihnacht am Breitnauer See",
-          "date": "2026-12-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/zur_seeweihnacht_am_breitnauer_see"
         }
       ]
     },
@@ -29546,6 +29340,93 @@
           "title": "Resilienz der Energieversorgung",
           "date": "2026-12-07",
           "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/resilienz_der_energieversorgung"
+        }
+      ]
+    },
+    {
+      "key": "venue-b78bffd9affaea9a150a",
+      "location": "Stephanplatz",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-557072881",
+        "name": "Stephanplatz",
+        "latitude": 49.0085873,
+        "longitude": 8.3940855,
+        "address": "76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/557072881",
+        "category": "highway",
+        "type": "pedestrian",
+        "street": "",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-way-162539268",
+          "name": "Stephanplatz",
+          "latitude": 49.0084419,
+          "longitude": 8.3941593,
+          "address": "Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/162539268",
+          "category": "place",
+          "type": "square",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-557072881",
+          "name": "Stephanplatz",
+          "latitude": 49.0085873,
+          "longitude": 8.3940855,
+          "address": "76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/557072881",
+          "category": "highway",
+          "type": "pedestrian",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1749651556",
+          "name": "Stephanplatz",
+          "latitude": 49.0080986,
+          "longitude": 8.3927228,
+          "address": "Amalienstraße, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1749651556",
+          "category": "amenity",
+          "type": "parking",
+          "street": "Amalienstraße",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-9296f2b59f6b2129",
+          "title": "Wochenmarkt Stephanplatz",
+          "date": "2025-11-19",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/wochenmarkt_stephanplatz"
         }
       ]
     },
