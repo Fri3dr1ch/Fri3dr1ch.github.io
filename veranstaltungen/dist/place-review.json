@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:56:30+00:00",
+  "generatedAt": "2026-12-05T03:09:52+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 459,
+    "venues": 455,
     "venueStatuses": {
       "missing": 8,
       "review": 60,
-      "excluded": 10,
       "queued": 6,
+      "excluded": 10,
       "online": 2,
-      "resolved": 373
+      "resolved": 369
     },
-    "upcomingEvents": 1531,
+    "upcomingEvents": 1521,
     "eventStatuses": {
-      "resolved": 1297,
+      "resolved": 1286,
       "missing": 109,
       "review": 102,
       "excluded": 12,
-      "queued": 8,
+      "queued": 9,
       "online": 3
     }
   },
   "lookup": {
-    "requested": 2,
+    "requested": 0,
     "failures": []
   },
   "rows": [
@@ -481,6 +481,56 @@
       ]
     },
     {
+      "key": "venue-048569c1acc31d2db11f",
+      "location": "Kongresszentrum Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "queued",
+      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 3,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Festplatz 9",
+          "city": "Karlsruhe",
+          "postalCode": "76133",
+          "address": "Festplatz 9, 76133 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/die_welt_abba_show"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-bb049e9a67729ec5",
+          "title": "17. Knock-Out-Festival",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/17_knock_out_festival"
+        },
+        {
+          "id": "karlsruhe-7212e1a9b480c692",
+          "title": "Alexander Stevens & Jacqueline Belle 2026",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/alexander_stevens_jacqueline_belle2026n"
+        },
+        {
+          "id": "karlsruhe-b0028abeb36c5ba8",
+          "title": "Dschungelbuch - Das Musical",
+          "date": "2026-12-19",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/dschungelbuch_das_musical"
+        }
+      ]
+    },
+    {
       "key": "venue-902d7b4990d44b3350c8",
       "location": "Vereinsheim/Vereinsgelände",
       "scope": null,
@@ -821,50 +871,6 @@
           "title": "Tag des offenen Denkmals",
           "date": "2027-09-12",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3026"
-        }
-      ]
-    },
-    {
-      "key": "venue-048569c1acc31d2db11f",
-      "location": "Kongresszentrum Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Festplatz 9",
-          "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Festplatz 9, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/die_welt_abba_show"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-bb049e9a67729ec5",
-          "title": "17. Knock-Out-Festival",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/17_knock_out_festival"
-        },
-        {
-          "id": "karlsruhe-7212e1a9b480c692",
-          "title": "Alexander Stevens & Jacqueline Belle 2026",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/alexander_stevens_jacqueline_belle2026n"
         }
       ]
     },
@@ -3836,7 +3842,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 32,
+      "eventCount": 31,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -3848,12 +3854,6 @@
         "Evangelische Kirche Grötzingen"
       ],
       "examples": [
-        {
-          "id": "eki-groetzingen-1035635-2026-12-04-2000",
-          "title": "Posaunenchor",
-          "date": "2026-12-04",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035635-posaunenchor/?vt=1&cb-id=118282"
-        },
         {
           "id": "eki-groetzingen-1035636-2026-12-11-2000",
           "title": "Posaunenchor",
@@ -3871,6 +3871,12 @@
           "title": "Dienstagstreff: Adventsfeier",
           "date": "2026-12-15",
           "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1093037-dienstagstreff-adventsfeier/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1035637-2026-12-18-2000",
+          "title": "Posaunenchor",
+          "date": "2026-12-18",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035637-posaunenchor/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -4276,7 +4282,7 @@
         "district": "Wolfartsweier"
       },
       "candidates": [],
-      "eventCount": 20,
+      "eventCount": 19,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -4288,12 +4294,6 @@
         "Evangelische Gemeinde Bergdörfer"
       ],
       "examples": [
-        {
-          "id": "bergdoerfer-1123739",
-          "title": "Chorprobe Krippenspiel",
-          "date": "2026-12-04",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1123739-chorprobe-krippenspiel/?vt=1&cb-id=193413"
-        },
         {
           "id": "bergdoerfer-1032857",
           "title": "Gottesdienst",
@@ -4311,6 +4311,12 @@
           "title": "Advent im Turm: Stiftung Jakobskirche",
           "date": "2026-12-09",
           "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1114269-advent-im-turm-stiftung-jakobskirche/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-988949",
+          "title": "Taizégebet",
+          "date": "2026-12-11",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988949-taizegebet/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -4836,67 +4842,6 @@
       ]
     },
     {
-      "key": "venue-a11102c52347b1f3cedb",
-      "location": "Ökumenisches Gemeindezentrum Bergwald, Bergwald",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-288808336",
-        "name": "Ökumenisches Gemeindezentrum",
-        "latitude": 48.9719649,
-        "longitude": 8.4668017,
-        "address": "Elsa-Brändström-Straße 18, 76228 Karlsruhe-Bergwald",
-        "url": "https://www.openstreetmap.org/way/288808336",
-        "category": "amenity",
-        "type": "community_centre",
-        "street": "Elsa-Brändström-Straße",
-        "houseNumber": "18",
-        "city": "Karlsruhe",
-        "district": "Bergwald"
-      },
-      "candidates": [],
-      "eventCount": 15,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1070130",
-          "title": "Startpunkt Eltern-Café und Sprachtreff",
-          "date": "2026-12-04",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1070130-startpunkt-eltern-cafe-und-sprachtreff/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1070131",
-          "title": "Startpunkt Eltern-Café und Sprachtreff",
-          "date": "2026-12-11",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1070131-startpunkt-eltern-cafe-und-sprachtreff/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1094904",
-          "title": "KiFaZ-Kreativ-Workshop",
-          "date": "2026-12-11",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1094904-kifaz-kreativ-workshop/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1101001",
-          "title": "Ökumenischer Bibelgesprächskreis",
-          "date": "2026-12-17",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1101001-oekumenischer-bibelgespraechskreis/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
       "key": "venue-acaf10b1317313ec992a",
       "location": "Evang. Gemeindezentrum Wolfartsweier, Wolfartsweier",
       "scope": null,
@@ -5089,6 +5034,67 @@
           "title": "Öffentliche Gemeinderatssitzung / 2027 - 02",
           "date": "2027-02-18",
           "url": "https://www.remchingen.de/ratstermine/oeffentliche-gemeinderatssitzung-2027-02-id_3333/"
+        }
+      ]
+    },
+    {
+      "key": "venue-a11102c52347b1f3cedb",
+      "location": "Ökumenisches Gemeindezentrum Bergwald, Bergwald",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-288808336",
+        "name": "Ökumenisches Gemeindezentrum",
+        "latitude": 48.9719649,
+        "longitude": 8.4668017,
+        "address": "Elsa-Brändström-Straße 18, 76228 Karlsruhe-Bergwald",
+        "url": "https://www.openstreetmap.org/way/288808336",
+        "category": "amenity",
+        "type": "community_centre",
+        "street": "Elsa-Brändström-Straße",
+        "houseNumber": "18",
+        "city": "Karlsruhe",
+        "district": "Bergwald"
+      },
+      "candidates": [],
+      "eventCount": 14,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1070131",
+          "title": "Startpunkt Eltern-Café und Sprachtreff",
+          "date": "2026-12-11",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1070131-startpunkt-eltern-cafe-und-sprachtreff/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1094904",
+          "title": "KiFaZ-Kreativ-Workshop",
+          "date": "2026-12-11",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1094904-kifaz-kreativ-workshop/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1101001",
+          "title": "Ökumenischer Bibelgesprächskreis",
+          "date": "2026-12-17",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1101001-oekumenischer-bibelgespraechskreis/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1070132",
+          "title": "Startpunkt Eltern-Café und Sprachtreff",
+          "date": "2026-12-18",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1070132-startpunkt-eltern-cafe-und-sprachtreff/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -5890,7 +5896,7 @@
         "district": "Grünwettersbach"
       },
       "candidates": [],
-      "eventCount": 10,
+      "eventCount": 9,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -5902,12 +5908,6 @@
         "Evangelische Gemeinde Bergdörfer"
       ],
       "examples": [
-        {
-          "id": "bergdoerfer-1124115",
-          "title": "Familiengottesdienst",
-          "date": "2026-12-04",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1124115-familiengottesdienst/?vt=1&cb-id=193413"
-        },
         {
           "id": "bergdoerfer-910791",
           "title": "Gottesdienst mit Abendmahl",
@@ -5925,6 +5925,12 @@
           "title": "Christmette",
           "date": "2026-12-24",
           "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1106257-christmette/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075451",
+          "title": "Taufgottesdienst",
+          "date": "2027-01-09",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075451-taufgottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -10361,7 +10367,7 @@
           "id": "durlach-12031-2026-12-04-unknown",
           "title": "Weihnachtsmarkt im Rathaus (2. Adventswochenende)",
           "date": "2026-12-04",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12031&tx_events2_events%5Btimestamp%5D=1796338800&cHash=c59fafcd20958841c265d1cd3b158bbc"
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12031&tx_events2_events%5Btimestamp%5D=1796425200&cHash=52a000380a898cdaf2583eff719aa8aa"
         },
         {
           "id": "durlach-12157-2026-12-06-1300",
@@ -10561,67 +10567,6 @@
           "title": "Walzbachtaler Weihnachtsmarkt 2027 - Rund um den Speyerer Hof",
           "date": "2027-11-28",
           "url": "https://www.walzbachtal.de/veranstaltung/Walzbachtaler-Weihnachtsmarkt-2027-Rund-um-den-Speyerer-Hof-event-appointment6137"
-        }
-      ]
-    },
-    {
-      "key": "venue-ab75c87f7fdf5664b11b",
-      "location": "St. Margaretha Wolfartsweier, Karlsruhe-Wolfartsweier",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-104685112",
-        "name": "St. Margaretha Wolfartsweier",
-        "latitude": 48.9781316,
-        "longitude": 8.45398,
-        "address": "Hörgelstraße 13, 76228 Karlsruhe-Wolfartsweier",
-        "url": "https://www.openstreetmap.org/way/104685112",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Hörgelstraße",
-        "houseNumber": "13",
-        "city": "Karlsruhe",
-        "district": "Wolfartsweier"
-      },
-      "candidates": [],
-      "eventCount": 4,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1124113",
-          "title": "Ök. Friedensgebet",
-          "date": "2026-12-04",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1124113-oek-friedensgebet/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1120725",
-          "title": "Ök. Friedensgebet",
-          "date": "2027-01-22",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120725-oek-friedensgebet/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1120727",
-          "title": "Ök. Friedensgebet",
-          "date": "2027-02-05",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120727-oek-friedensgebet/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1120729",
-          "title": "Ök. Friedensgebet",
-          "date": "2027-02-19",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120729-oek-friedensgebet/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -12933,7 +12878,7 @@
           "id": "durlach-12164-2026-12-04-unknown",
           "title": "Abfahrten von Durlach (Ausstellung)",
           "date": "2026-12-04",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12164&tx_events2_events%5Btimestamp%5D=1796338800&cHash=259327dd4b09f9cda68842ba29872e78"
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12164&tx_events2_events%5Btimestamp%5D=1796425200&cHash=34e22abd56b03e42632eb4a046562e84"
         },
         {
           "id": "durlach-12165-2026-12-11-unknown",
@@ -13016,6 +12961,61 @@
           "title": "Blutspende in Jöhlingen",
           "date": "2027-08-13",
           "url": "https://www.walzbachtal.de/veranstaltung/Blutspende-in-Joehlingen-event-appointment5785"
+        }
+      ]
+    },
+    {
+      "key": "venue-ab75c87f7fdf5664b11b",
+      "location": "St. Margaretha Wolfartsweier, Karlsruhe-Wolfartsweier",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-104685112",
+        "name": "St. Margaretha Wolfartsweier",
+        "latitude": 48.9781316,
+        "longitude": 8.45398,
+        "address": "Hörgelstraße 13, 76228 Karlsruhe-Wolfartsweier",
+        "url": "https://www.openstreetmap.org/way/104685112",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Hörgelstraße",
+        "houseNumber": "13",
+        "city": "Karlsruhe",
+        "district": "Wolfartsweier"
+      },
+      "candidates": [],
+      "eventCount": 3,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1120725",
+          "title": "Ök. Friedensgebet",
+          "date": "2027-01-22",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120725-oek-friedensgebet/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1120727",
+          "title": "Ök. Friedensgebet",
+          "date": "2027-02-05",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120727-oek-friedensgebet/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1120729",
+          "title": "Ök. Friedensgebet",
+          "date": "2027-02-19",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120729-oek-friedensgebet/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -14082,55 +14082,6 @@
       ]
     },
     {
-      "key": "venue-c2a234fcd2f89f7ca4bf",
-      "location": "Familienzentrum Friedrichstal - Kult Café im Alten Rathaus",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-220722838",
-        "name": "Altes Rathaus Friedrichstal",
-        "latitude": 49.1072528,
-        "longitude": 8.4834924,
-        "address": "Rheinstraße Ost 14, 76297 Stutensee-Friedrichstal",
-        "url": "https://www.openstreetmap.org/way/220722838",
-        "category": "building",
-        "type": "government",
-        "street": "Rheinstraße Ost",
-        "houseNumber": "14",
-        "city": "Stutensee",
-        "district": "Friedrichstal"
-      },
-      "candidates": [],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "stutensee"
-      ],
-      "sources": [
-        "Stadt Stutensee · Veranstaltungskalender"
-      ],
-      "examples": [
-        {
-          "id": "stutensee-2902",
-          "title": "Trio Sonido - musikalische Souvenirs aus dem Süden",
-          "date": "2026-12-04",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2902"
-        },
-        {
-          "id": "stutensee-2349",
-          "title": "Reparatur-Treff",
-          "date": "2026-12-12",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2349"
-        }
-      ]
-    },
-    {
       "key": "venue-57ab50d7c735b0000bca",
       "location": "Festhalle Durlach Kanzlerstraße 13 76227 Karlsruhe",
       "scope": "durlach",
@@ -14920,69 +14871,6 @@
           "title": "PRIMA Abend SchlagArt",
           "date": "2026-12-09",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_schlagart"
-        }
-      ]
-    },
-    {
-      "key": "venue-2d8daad3ca143d0110e0",
-      "location": "Johannes-Brahms-Saal, Stadthalle Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-15526554",
-        "name": "Stadthalle",
-        "latitude": 49.0034181,
-        "longitude": 8.4012497,
-        "address": "Festplatz 4, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/15526554",
-        "category": "amenity",
-        "type": "exhibition_hall",
-        "street": "Festplatz",
-        "houseNumber": "4"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-15526554",
-          "name": "Stadthalle",
-          "latitude": 49.0034181,
-          "longitude": 8.4012497,
-          "address": "Festplatz 4, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/15526554",
-          "category": "amenity",
-          "type": "exhibition_hall",
-          "street": "Festplatz",
-          "houseNumber": "4",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-e97a932792f59713",
-          "title": "Die Welt-ABBA-Show",
-          "date": "2026-12-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/die_welt_abba_show"
-        },
-        {
-          "id": "karlsruhe-e7e560eb6fd08bdb",
-          "title": "The Dark Tenor XMAS",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/the_dark_tenor_xmas"
         }
       ]
     },
@@ -17837,95 +17725,6 @@
       ]
     },
     {
-      "key": "venue-a70e8c47ef36443874ef",
-      "location": "AN SIBIN Irish Pub",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-29990272",
-        "name": "An Sibin",
-        "latitude": 49.0091469,
-        "longitude": 8.3915269,
-        "address": "Amalienstraße 32a, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/29990272",
-        "category": "amenity",
-        "type": "pub",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-West",
-        "locality": "Innenstadt-West Westlicher Teil",
-        "street": "Amalienstraße",
-        "houseNumber": "32a"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-29990272",
-          "name": "An Sibin",
-          "latitude": 49.0091469,
-          "longitude": 8.3915269,
-          "address": "Amalienstraße 32a, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/29990272",
-          "category": "amenity",
-          "type": "pub",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Amalienstraße",
-          "houseNumber": "32a",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-109189195",
-          "name": "Amalienstraße 32a",
-          "latitude": 49.0092013,
-          "longitude": 8.3913482,
-          "address": "Amalienstraße 32a, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/109189195",
-          "category": "building",
-          "type": "apartments",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Amalienstraße",
-          "houseNumber": "32a",
-          "score": 0.167,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Amalienstraße 32A",
-          "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Amalienstraße 32A, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/queen_tribute_show"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-2fa8805d83d27732",
-          "title": "Queen Tribute Show",
-          "date": "2026-12-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/queen_tribute_show"
-        }
-      ]
-    },
-    {
       "key": "venue-7698020cabdd622a14b5",
       "location": "AktivioSport",
       "scope": "karlsruhe",
@@ -20084,6 +19883,49 @@
       ]
     },
     {
+      "key": "venue-c2a234fcd2f89f7ca4bf",
+      "location": "Familienzentrum Friedrichstal - Kult Café im Alten Rathaus",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-220722838",
+        "name": "Altes Rathaus Friedrichstal",
+        "latitude": 49.1072528,
+        "longitude": 8.4834924,
+        "address": "Rheinstraße Ost 14, 76297 Stutensee-Friedrichstal",
+        "url": "https://www.openstreetmap.org/way/220722838",
+        "category": "building",
+        "type": "government",
+        "street": "Rheinstraße Ost",
+        "houseNumber": "14",
+        "city": "Stutensee",
+        "district": "Friedrichstal"
+      },
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "stutensee"
+      ],
+      "sources": [
+        "Stadt Stutensee · Veranstaltungskalender"
+      ],
+      "examples": [
+        {
+          "id": "stutensee-2349",
+          "title": "Reparatur-Treff",
+          "date": "2026-12-12",
+          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2349"
+        }
+      ]
+    },
+    {
       "key": "venue-52887d5b8b5b35f6b8d0",
       "location": "Festplatz Weingarten (Baden)",
       "scope": "weingarten",
@@ -22143,6 +21985,63 @@
       ]
     },
     {
+      "key": "venue-2d8daad3ca143d0110e0",
+      "location": "Johannes-Brahms-Saal, Stadthalle Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-15526554",
+        "name": "Stadthalle",
+        "latitude": 49.0034181,
+        "longitude": 8.4012497,
+        "address": "Festplatz 4, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/15526554",
+        "category": "amenity",
+        "type": "exhibition_hall",
+        "street": "Festplatz",
+        "houseNumber": "4"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-15526554",
+          "name": "Stadthalle",
+          "latitude": 49.0034181,
+          "longitude": 8.4012497,
+          "address": "Festplatz 4, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/15526554",
+          "category": "amenity",
+          "type": "exhibition_hall",
+          "street": "Festplatz",
+          "houseNumber": "4",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-e7e560eb6fd08bdb",
+          "title": "The Dark Tenor XMAS",
+          "date": "2026-12-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/the_dark_tenor_xmas"
+        }
+      ]
+    },
+    {
       "key": "venue-c63c5309c4dbcc013b2b",
       "location": "JuZe Walzbachtal, Walzbachtal",
       "scope": "walzbachtal",
@@ -22686,45 +22585,6 @@
       ]
     },
     {
-      "key": "venue-095989e7fd519abec6f0",
-      "location": "Karl-Schöpfle-Platz, Langensteinbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-60134807",
-        "name": "Karl-Schöpfle-Platz",
-        "latitude": 48.913099,
-        "longitude": 8.5067519,
-        "address": "Karlsbad-Langensteinbach",
-        "url": "https://www.openstreetmap.org/way/60134807",
-        "category": "amenity",
-        "type": "parking"
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-887ade66-d9a6-31f6-919b-3cdec31ea65e",
-          "title": "Wochenmarkt Langensteinbach",
-          "date": "2026-12-04",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12623"
-        }
-      ]
-    },
-    {
       "key": "venue-af9db9d24766152a937d",
       "location": "Karlsburg",
       "scope": "durlach",
@@ -23119,7 +22979,7 @@
           "id": "durlach-12026-2026-11-25-unknown",
           "title": "Mittelalterlicher Weihnachtsmarkt",
           "date": "2026-11-25",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796380200&cHash=269b166afc9cd2c5ccdc72ad47973eec"
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796466600&cHash=6647a2d8edeed47273451de9a0e00719"
         }
       ]
     },
@@ -25639,45 +25499,6 @@
       ]
     },
     {
-      "key": "venue-1609f5a7089337e87104",
-      "location": "Marktplatz, Langensteinbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-248908453",
-        "name": "Marktplatz",
-        "latitude": 48.9146659,
-        "longitude": 8.5065798,
-        "address": "Karlsbad-Langensteinbach",
-        "url": "https://www.openstreetmap.org/way/248908453",
-        "category": "highway",
-        "type": "pedestrian"
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-110575ad-f4de-35ba-a456-16472c763596",
-          "title": "Weihnachtsmarkt",
-          "date": "2026-12-04",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12551"
-        }
-      ]
-    },
-    {
       "key": "venue-aba8c0e8af2583856ae2",
       "location": "Mehrgenerationenhaus Bürgerwerkstatt Stutensee e.V",
       "scope": null,
@@ -27699,75 +27520,6 @@
           "title": "Ortschaftsratssitzung",
           "date": "2026-12-09",
           "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11511&tx_events2_events%5Btimestamp%5D=1796832000&cHash=d11f47ce91d4d2d2a55357d333883bfa"
-        }
-      ]
-    },
-    {
-      "key": "venue-c98ffa10430fd384c990",
-      "location": "Rathaus Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-relation-1333212",
-        "name": "Rathaus am Marktplatz",
-        "latitude": 49.0086221,
-        "longitude": 8.4031875,
-        "address": "Karl-Friedrich-Straße 10, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/relation/1333212",
-        "category": "amenity",
-        "type": "townhall",
-        "street": "Karl-Friedrich-Straße",
-        "houseNumber": "10",
-        "city": "Karlsruhe"
-      },
-      "candidates": [
-        {
-          "id": "osm-relation-1333212",
-          "name": "Rathaus",
-          "latitude": 49.0085962,
-          "longitude": 8.4032425,
-          "address": "Karl-Friedrich-Straße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/1333212",
-          "category": "amenity",
-          "type": "townhall",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Karl-Friedrich-Straße",
-          "houseNumber": "10",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Karl-Friedrich-Str. 10",
-          "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Karl-Friedrich-Str. 10, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/karlsruher_engagement_campus"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-0ee598b31dbfb10b",
-          "title": "Karlsruher Engagement-Campus",
-          "date": "2026-12-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/karlsruher_engagement_campus"
         }
       ]
     },
