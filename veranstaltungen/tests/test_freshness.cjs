@@ -41,8 +41,10 @@ async function test(name,run){await run();checks++;console.log('OK',name);}
    const notice=r.d.getElementById('notice');
    assert.equal(notice.hidden,false);
    assert.ok(r.d.getElementById('ongoing-grid').compareDocumentPosition(notice) & r.dom.window.Node.DOCUMENT_POSITION_FOLLOWING);
-   assert.match(notice.textContent,/gespeicherte Datenstand/);
-   assert.match(notice.textContent,/Letzter erfolgreicher Abruf am 12.11./);
+   const warnings=[...notice.querySelectorAll('ul > li')].map(item=>item.textContent);
+   assert.ok(warnings.length>=2);
+   assert.match(warnings[0],/gespeicherte Datenstand/);
+   assert.ok(warnings.slice(1).some(text=>/Letzter erfolgreicher Abruf am 12.11./.test(text)));
    assert.equal(r.d.getElementById('source-count').textContent,`${old.events.length} Termine · ${old.sources.length} Quellen`);
   }finally{r.dom.window.close();}
  });
