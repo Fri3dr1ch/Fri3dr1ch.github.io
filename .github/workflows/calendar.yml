@@ -44,11 +44,26 @@ jobs:
           try:
               snapshot = json.loads(Path('veranstaltungen/dist/events.json').read_text(encoding='utf-8'))
               generated_at = datetime.fromisoformat(snapshot['generatedAt'])
-              age = datetime.now(timezone.utc) - generated_at
+              now = datetime.now(timezone.utc)
+              age = now - generated_at
               recent = timedelta(0) <= age < timedelta(hours=6)
-              failed_sources = any(source.get('retryableFailure') and source.get('status') == 'error'
-                                   for source in snapshot['sources'])
-              fresh = recent and not failed_sources
+
+              def needs_refresh(source):
+                  if source.get('retryableFailure') and source.get('status') == 'error':
+                      return True
+                  hours = source.get('refreshHours')
+                  if not hours:
+                      return False
+                  # A recent publication can still contain a source whose own
+                  # refresh interval has elapsed since the last full import.
+                  last = source.get('lastSuccessAt')
+                  if not last:
+                      return True
+                  elapsed = now - datetime.fromisoformat(last)
+                  return not timedelta(0) <= elapsed < timedelta(hours=float(hours))
+
+              sources = snapshot['sources']
+              fresh = recent and bool(sources) and not any(map(needs_refresh, sources))
           except (OSError, ValueError, KeyError, TypeError):
               print('Datenstand fehlt oder hat keinen gültigen Zeitstempel.')
           print('Datenstand ist aktuell und kein erneuter Abruf ist fällig.' if fresh else 'Ein Kalenderimport ist fällig.')

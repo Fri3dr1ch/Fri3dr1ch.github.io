@@ -438,6 +438,34 @@ class DeliveryTests(unittest.TestCase):
         deployment = next(step for step in workflow['jobs']['deploy']['steps'] if step.get('id') == 'deployment')
         self.assertEqual(deployment['with']['artifact_name'], '${{ needs.update.outputs.pages_artifact }}')
 
+    def test_fallback_checks_source_age_even_when_the_aggregate_is_fresh(self):
+        from datetime import datetime, timedelta, timezone
+        import yaml
+
+        workflow = yaml.load(workflow_path(ROOT).read_text(), Loader=yaml.BaseLoader)
+        step = next(s for s in workflow['jobs']['freshness']['steps'] if s.get('id') == 'snapshot')
+        script = step['run'].split("<<'PY'\n", 1)[1].rsplit('\nPY', 1)[0]
+        now = datetime.now(timezone.utc)
+        soon_due = {'refreshHours': 24, 'status': 'ok', 'lastSuccessAt': (now - timedelta(hours=23)).isoformat()}
+        for name, sources, snapshot_age, expected in (
+            ('all sources fresh', [soon_due], 2, 'true'),
+            ('individual source overdue', [{**soon_due, 'lastSuccessAt': (now - timedelta(hours=25)).isoformat()}], 2, 'false'),
+            ('recent retryable failure', [{**soon_due, 'status': 'error', 'retryableFailure': True}], 2, 'false'),
+            ('missing successful check', [{**soon_due, 'lastSuccessAt': None}], 2, 'false'),
+            ('historical source without automatic cadence', [{'status': 'ok'}], 2, 'true'),
+            ('aggregate overdue', [soon_due], 7, 'false'),
+        ):
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as folder:
+                root = Path(folder)
+                snapshot = root / 'veranstaltungen/dist/events.json'
+                snapshot.parent.mkdir(parents=True)
+                snapshot.write_text(json.dumps({'generatedAt': (now - timedelta(hours=snapshot_age)).isoformat(),
+                                                'sources': sources}))
+                output = root / 'output'
+                env = {**os.environ, 'GITHUB_OUTPUT': str(output)}
+                subprocess.run([sys.executable, '-c', script], cwd=root, env=env, check=True, capture_output=True)
+                self.assertEqual(output.read_text(), 'fresh=' + expected + '\n')
+
     def test_workflow_report_distinguishes_failed_checks_and_keeps_import_errors(self):
         import yaml
         workflow=yaml.load(workflow_path(ROOT).read_text(),Loader=yaml.BaseLoader)
