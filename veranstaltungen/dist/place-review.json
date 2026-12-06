@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T12:40:47+00:00",
+  "generatedAt": "2026-12-06T20:38:29+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 445,
+    "venues": 441,
     "venueStatuses": {
       "missing": 7,
       "review": 64,
       "queued": 6,
       "excluded": 10,
       "online": 2,
-      "resolved": 356
+      "resolved": 352
     },
-    "upcomingEvents": 1491,
+    "upcomingEvents": 1484,
     "eventStatuses": {
-      "resolved": 1253,
+      "resolved": 1246,
       "excluded": 12,
-      "review": 107,
-      "queued": 9,
+      "review": 108,
+      "queued": 8,
       "online": 3,
       "missing": 107
     }
   },
   "lookup": {
-    "requested": 4,
+    "requested": 5,
     "failures": []
   },
   "rows": [
@@ -687,6 +687,141 @@
       ]
     },
     {
+      "key": "venue-de69eaca801b95acd2a8",
+      "location": "Bernhard-Lichtenberg-Straße 46-48 (Eingang-vom Hinterhof) 76189 Karlsruhe Straßenbahn 4, Haltestelle - Oberreut Zentrum",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Mehrere gleich gut passende Kartenobjekte; Auswahl erforderlich.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-way-99627064",
+          "name": "Ökumenisches Gemeindezentrum Oberreut",
+          "latitude": 48.9856608,
+          "longitude": 8.3640244,
+          "address": "Bernhard-Lichtenberg-Straße 46 48, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/99627064",
+          "category": "building",
+          "type": "church",
+          "city": "Karlsruhe",
+          "district": "Oberreut",
+          "locality": "Feldlage",
+          "street": "Bernhard-Lichtenberg-Straße",
+          "houseNumber": "46 48",
+          "score": 0.308,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-10258031797",
+          "name": "Ökumenische Bücherei Oberreut",
+          "latitude": 48.9857627,
+          "longitude": 8.3641362,
+          "address": "Bernhard-Lichtenberg-Straße 46 48, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/10258031797",
+          "category": "amenity",
+          "type": "library",
+          "city": "Karlsruhe",
+          "district": "Oberreut",
+          "locality": "Feldlage",
+          "street": "Bernhard-Lichtenberg-Straße",
+          "houseNumber": "46 48",
+          "score": 0.207,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12900249217",
+          "name": "Katholisches Pfarrbüro St. Thomas Morus",
+          "latitude": 48.9856423,
+          "longitude": 8.363797,
+          "address": "Bernhard-Lichtenberg-Straße 46 48, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12900249217",
+          "category": "office",
+          "type": "religion",
+          "city": "Karlsruhe",
+          "district": "Oberreut",
+          "locality": "Feldlage",
+          "street": "Bernhard-Lichtenberg-Straße",
+          "houseNumber": "46 48",
+          "score": 0.194,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-28416662",
+          "name": "Ev. Versöhnungsgemeinde",
+          "latitude": 48.9857432,
+          "longitude": 8.3638417,
+          "address": "Bernhard-Lichtenberg-Straße 46 48, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/28416662",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "city": "Karlsruhe",
+          "district": "Oberreut",
+          "locality": "Feldlage",
+          "street": "Bernhard-Lichtenberg-Straße",
+          "houseNumber": "46 48",
+          "score": 0.125,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12122450919",
+          "name": "Evangelische Versöhnungsgemeinde",
+          "latitude": 48.985702,
+          "longitude": 8.3636535,
+          "address": "Bernhard-Lichtenberg-Straße 46 48, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12122450919",
+          "category": "office",
+          "type": "religion",
+          "city": "Karlsruhe",
+          "district": "Oberreut",
+          "locality": "Oberreut Feldlage",
+          "street": "Bernhard-Lichtenberg-Straße",
+          "houseNumber": "46 48",
+          "score": 0.116,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Bernhard-Lichtenberg-Straße 46-48",
+          "city": "Karlsruhe",
+          "postalCode": "76189",
+          "address": "Bernhard-Lichtenberg-Straße 46-48, 76189 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/sonntagstanz_fur_senioren-1"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-6df9ce892308cf9d",
+          "title": "Sonntagstanz für Senioren",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/sonntagstanz_fur_senioren-1"
+        },
+        {
+          "id": "karlsruhe-fd65179929148da0",
+          "title": "Sonntagstanz für Senioren",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/sonntagstanz_fur_senioren"
+        }
+      ]
+    },
+    {
       "key": "venue-d3f9b4c8ca2a300099da",
       "location": "Durlach (siehe Beschreibung)",
       "scope": "durlach",
@@ -719,50 +854,6 @@
           "title": "Altpapiersammlung",
           "date": "2026-12-12",
           "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11689&tx_events2_events%5Btimestamp%5D=1797058800&cHash=3327587c2d98e7aa3210f7a103e0cd4f"
-        }
-      ]
-    },
-    {
-      "key": "venue-053cc52f34eeb83e37ff",
-      "location": "Evang. Lutherkirche Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Durlacher Allee 23",
-          "city": "Karlsruhe-Oststadt",
-          "postalCode": "76131",
-          "address": "Durlacher Allee 23, 76131 Karlsruhe-Oststadt",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/winterkonzert_des_collegium_a_rhythmicum"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-eaf2ed2076eb4e4d",
-          "title": "Winterkonzert des Collegium a Rhythmicum",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/winterkonzert_des_collegium_a_rhythmicum"
-        },
-        {
-          "id": "karlsruhe-a1c8ae19b4650fc3",
-          "title": "ÁRSTÍÐIR Vetrarsól 2026 – Lutherkirche Karlsruhe",
-          "date": "2026-12-08",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/arstiir_vetrarsol_2026_lutherkirche_karlsruhe"
         }
       ]
     },
@@ -1760,6 +1851,44 @@
           "title": "Hähnchenfest",
           "date": "2027-05-01",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2981"
+        }
+      ]
+    },
+    {
+      "key": "venue-053cc52f34eeb83e37ff",
+      "location": "Evang. Lutherkirche Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "queued",
+      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Durlacher Allee 23",
+          "city": "Karlsruhe-Oststadt",
+          "postalCode": "76131",
+          "address": "Durlacher Allee 23, 76131 Karlsruhe-Oststadt",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/winterkonzert_des_collegium_a_rhythmicum"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-a1c8ae19b4650fc3",
+          "title": "ÁRSTÍÐIR Vetrarsól 2026 – Lutherkirche Karlsruhe",
+          "date": "2026-12-08",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/arstiir_vetrarsol_2026_lutherkirche_karlsruhe"
         }
       ]
     },
@@ -3140,113 +3269,6 @@
       ]
     },
     {
-      "key": "venue-3bc6e7b8592c415a462c",
-      "location": "Waldwiese hinter dem Waldklassenzimmer",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "review",
-      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-node-6396660259",
-          "name": "Waldklassenzimmer",
-          "latitude": 49.0282823,
-          "longitude": 8.4086356,
-          "address": "Kanalweg, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6396660259",
-          "category": "information",
-          "type": "map",
-          "street": "Kanalweg",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-135510435",
-          "name": "Waldklassenzimmer",
-          "latitude": 49.0286172,
-          "longitude": 8.4088693,
-          "address": "Kanalweg, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/135510435",
-          "category": "building",
-          "type": "yes",
-          "street": "Kanalweg",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-2624764127",
-          "name": "Marktfrau hinter der kleinen Kirche",
-          "latitude": 49.0089461,
-          "longitude": 8.4053875,
-          "address": "Kreuzstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/2624764127",
-          "category": "historic",
-          "type": "memorial",
-          "street": "Kreuzstraße",
-          "houseNumber": "",
-          "score": 0.493,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1447812835",
-          "name": "Liebesbrunnen vor dem Durlacher Rathaus",
-          "latitude": 48.9990799,
-          "longitude": 8.4715291,
-          "address": "Karlsruhe-Durlach",
-          "url": "https://www.openstreetmap.org/node/1447812835",
-          "category": "amenity",
-          "type": "fountain",
-          "score": 0.442,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13139732301",
-          "name": "Sternwarte Karlsruhe auf dem Max-Planck-Gymnasium",
-          "latitude": 48.9763189,
-          "longitude": 8.414519,
-          "address": "Krokusweg 49, 76199 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13139732301",
-          "category": "tourism",
-          "type": "viewpoint",
-          "city": "Karlsruhe",
-          "district": "Rüppurr",
-          "locality": "Gartenstadt",
-          "street": "Krokusweg",
-          "houseNumber": "49",
-          "score": 0.39,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "Die städtische Beschreibung führt über die Linkenheimer Allee und ab dem Kanalweg zu Fuß zur Waldwiese. Der vorhandene Vorschlag zeigt das Waldklassenzimmer.",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-53aca5b448ee47f3",
-          "title": "Waldweihnacht im Karlsruher Hardtwald",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/waldweihnacht_im_karlsruher_hardtwald-1"
-        }
-      ]
-    },
-    {
       "key": "venue-0cf513e953172736feca",
       "location": "Walzbachtal Wahlräume",
       "scope": "walzbachtal",
@@ -3952,28 +3974,28 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-72a2c312ea84ffe2",
-          "title": "Die Weihnachtsgeschichte",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-14"
-        },
-        {
-          "id": "karlsruhe-afb2f174a35a8779",
-          "title": "Der Stern von Bethlehem",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-11"
-        },
-        {
-          "id": "karlsruhe-3853b82534b74820",
-          "title": "Von der Erde zum Universum",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/von_der_erde_zum_universum-47"
-        },
-        {
           "id": "karlsruhe-aa3bedb37d58501f",
           "title": "Aliens: Ferne Welten - fremdes Leben?",
           "date": "2026-12-09",
           "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aliens_ferne_welten_fremdes_leben-19"
+        },
+        {
+          "id": "karlsruhe-d5af2e4ad12c881e",
+          "title": "Der Stern von Bethlehem",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-12"
+        },
+        {
+          "id": "karlsruhe-2f403691cefcf2b8",
+          "title": "Unser exotisches Universum - zum diesjährigen Physik-Nobelpreis!",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/unser_exotisches_universum_zum_diesjahrigen-1"
+        },
+        {
+          "id": "karlsruhe-25a3de2b6f546619",
+          "title": "Queen Heaven - das Original!",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/queen_heaven_das_original-26"
         }
       ]
     },
@@ -4305,7 +4327,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 22,
+      "eventCount": 23,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -4317,12 +4339,6 @@
         "Stadt Karlsruhe"
       ],
       "examples": [
-        {
-          "id": "karlsruhe-d2547081b97e5f98",
-          "title": "Die tote Stadt (Premiere)",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_tote_stadt_premiere"
-        },
         {
           "id": "karlsruhe-d8262bba4289b708",
           "title": "Der Zauberer von Oz",
@@ -4340,6 +4356,12 @@
           "title": "Der Zauberer von Oz",
           "date": "2026-12-08",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-8"
+        },
+        {
+          "id": "karlsruhe-9d34e056cc7b4520",
+          "title": "Der Zauberer von Oz",
+          "date": "2026-12-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-9"
         }
       ]
     },
@@ -4633,82 +4655,6 @@
       ]
     },
     {
-      "key": "venue-faf18dd329cc3c2bf6b6",
-      "location": "Jahnhalle Jöhlingen, Walzbachtal",
-      "scope": "joehlingen",
-      "scopeLabel": "Walzbachtal-Jöhlingen",
-      "status": "resolved",
-      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
-      "method": "publisher",
-      "place": {
-        "id": "walzbachtal-address-2787",
-        "name": "Jahnhalle Jöhlingen",
-        "address": "Jahnstraße 34, 75045 Walzbachtal",
-        "latitude": 49.0267938,
-        "longitude": 8.5820269,
-        "url": "https://www.walzbachtal.de/adresse/Jahnhalle-Joehlingen-address2787",
-        "eventUrl": "https://www.walzbachtal.de/veranstaltung/Line-Dance-Party-event-appointment4795",
-        "category": "publisher",
-        "type": "venue",
-        "provenance": "publisher",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "walzbachtal-address-2787",
-          "name": "Jahnhalle Jöhlingen",
-          "address": "Jahnstraße 34, 75045 Walzbachtal",
-          "latitude": 49.0267938,
-          "longitude": 8.5820269,
-          "url": "https://www.walzbachtal.de/adresse/Jahnhalle-Joehlingen-address2787",
-          "eventUrl": "https://www.walzbachtal.de/veranstaltung/Line-Dance-Party-event-appointment4795",
-          "category": "publisher",
-          "type": "venue",
-          "provenance": "publisher",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 16,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "walzbachtal"
-      ],
-      "sources": [
-        "Walzbachtal · Jöhlingen und Wössingen"
-      ],
-      "examples": [
-        {
-          "id": "walzbachtal-4582-2026-12-06-1430",
-          "title": "Weihnachtsfeier des TSV Jöhlingen",
-          "date": "2026-12-06",
-          "url": "https://www.walzbachtal.de/veranstaltung/Weihnachtsfeier-des-TSV-Joehlingen-event-appointment4582"
-        },
-        {
-          "id": "walzbachtal-6048-2027-01-10-1030",
-          "title": "Neujahrsempfang TSV Jöhlingen",
-          "date": "2027-01-10",
-          "url": "https://www.walzbachtal.de/veranstaltung/Neujahrsempfang-TSV-Joehlingen-event-appointment6048"
-        },
-        {
-          "id": "walzbachtal-6052-2027-01-29-2011",
-          "title": "Prunksitzung des TSV Jöhlingen",
-          "date": "2027-01-29",
-          "url": "https://www.walzbachtal.de/veranstaltung/Prunksitzung-des-TSV-Joehlingen-event-appointment6052"
-        },
-        {
-          "id": "walzbachtal-6053-2027-01-30-2011",
-          "title": "Prunksitzung des TSV Jöhlingen",
-          "date": "2027-01-30",
-          "url": "https://www.walzbachtal.de/veranstaltung/Prunksitzung-des-TSV-Joehlingen-event-appointment6053"
-        }
-      ]
-    },
-    {
       "key": "venue-a881ffcee73f90200662",
       "location": "Staatliches Museum für Naturkunde Karlsruhe",
       "scope": "karlsruhe",
@@ -4967,6 +4913,82 @@
           "title": "2. KlangÖffner am Vormittag – Kreideträume (Vorstellungsausfall)",
           "date": "2026-12-11",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/2_klangoffner_am_vormittag_kreidetraume-1"
+        }
+      ]
+    },
+    {
+      "key": "venue-faf18dd329cc3c2bf6b6",
+      "location": "Jahnhalle Jöhlingen, Walzbachtal",
+      "scope": "joehlingen",
+      "scopeLabel": "Walzbachtal-Jöhlingen",
+      "status": "resolved",
+      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
+      "method": "publisher",
+      "place": {
+        "id": "walzbachtal-address-2787",
+        "name": "Jahnhalle Jöhlingen",
+        "address": "Jahnstraße 34, 75045 Walzbachtal",
+        "latitude": 49.0267938,
+        "longitude": 8.5820269,
+        "url": "https://www.walzbachtal.de/adresse/Jahnhalle-Joehlingen-address2787",
+        "eventUrl": "https://www.walzbachtal.de/veranstaltung/Line-Dance-Party-event-appointment4795",
+        "category": "publisher",
+        "type": "venue",
+        "provenance": "publisher",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "walzbachtal-address-2787",
+          "name": "Jahnhalle Jöhlingen",
+          "address": "Jahnstraße 34, 75045 Walzbachtal",
+          "latitude": 49.0267938,
+          "longitude": 8.5820269,
+          "url": "https://www.walzbachtal.de/adresse/Jahnhalle-Joehlingen-address2787",
+          "eventUrl": "https://www.walzbachtal.de/veranstaltung/Line-Dance-Party-event-appointment4795",
+          "category": "publisher",
+          "type": "venue",
+          "provenance": "publisher",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 15,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "walzbachtal"
+      ],
+      "sources": [
+        "Walzbachtal · Jöhlingen und Wössingen"
+      ],
+      "examples": [
+        {
+          "id": "walzbachtal-6048-2027-01-10-1030",
+          "title": "Neujahrsempfang TSV Jöhlingen",
+          "date": "2027-01-10",
+          "url": "https://www.walzbachtal.de/veranstaltung/Neujahrsempfang-TSV-Joehlingen-event-appointment6048"
+        },
+        {
+          "id": "walzbachtal-6052-2027-01-29-2011",
+          "title": "Prunksitzung des TSV Jöhlingen",
+          "date": "2027-01-29",
+          "url": "https://www.walzbachtal.de/veranstaltung/Prunksitzung-des-TSV-Joehlingen-event-appointment6052"
+        },
+        {
+          "id": "walzbachtal-6053-2027-01-30-2011",
+          "title": "Prunksitzung des TSV Jöhlingen",
+          "date": "2027-01-30",
+          "url": "https://www.walzbachtal.de/veranstaltung/Prunksitzung-des-TSV-Joehlingen-event-appointment6053"
+        },
+        {
+          "id": "walzbachtal-6055-2027-02-07-1431",
+          "title": "Kinderfasching des TSV Jöhlingen",
+          "date": "2027-02-07",
+          "url": "https://www.walzbachtal.de/veranstaltung/Kinderfasching-des-TSV-Joehlingen-event-appointment6055"
         }
       ]
     },
@@ -5353,12 +5375,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-42a36d2540ce4a22",
-          "title": "Regenbogenhummel",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/regenbogenhummel"
-        },
-        {
           "id": "karlsruhe-45e707d4b579ee9b",
           "title": "Die Herrenkapelle",
           "date": "2026-12-09",
@@ -5375,6 +5391,12 @@
           "title": "La-La-Lametta",
           "date": "2026-12-11",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-4"
+        },
+        {
+          "id": "karlsruhe-15d6530ca9cb8399",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-75"
         }
       ]
     },
@@ -5489,12 +5511,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-b8e62554cf50912e",
-          "title": "Prima Facie (Staatstheater entspannt)",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/prima_facie_staatstheater_entspannt"
-        },
-        {
           "id": "karlsruhe-df555396d938170f",
           "title": "Die Wut, die bleibt (Im Rahmen der Orange Days)",
           "date": "2026-12-09",
@@ -5511,6 +5527,12 @@
           "title": "Geschichten aus dem Wiener Wald",
           "date": "2026-12-11",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/geschichten_aus_dem_wiener_wald-3"
+        },
+        {
+          "id": "karlsruhe-e4ab6f49ee67e62a",
+          "title": "Moskitos (Nur noch wenige Male)",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/moskitos_nur_noch_wenige_male-1"
         }
       ]
     },
@@ -5684,18 +5706,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-66b79d5cb78250c0",
-          "title": "Kinderwerkstatt „Tierisch lustig – Auf Safari mit Martin Parr“",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kinderwerkstatt_tierisch_lustig_auf"
-        },
-        {
-          "id": "karlsruhe-4520ec2df30852da",
-          "title": "Führung „Martin Parr. Parrathon“",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-3"
-        },
-        {
           "id": "karlsruhe-09235b267e2af20e",
           "title": "Kunsthäppchen „Global Warning – Martin Parrs Blick auf Konsum, Tourismus & Klimawandel“",
           "date": "2026-12-09",
@@ -5706,6 +5716,18 @@
           "title": "„Mit Kindern Ansehen“ Interkultureller Museumsnachmittag für Eltern und Kinder (3–12 Jahre)mit Eva Wittig",
           "date": "2026-12-11",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/mit_kindern_ansehen_interkultureller-33"
+        },
+        {
+          "id": "karlsruhe-32b01036c9c58a1c",
+          "title": "Führung „Martin Parr. Parrathon“",
+          "date": "2026-12-11",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-4"
+        },
+        {
+          "id": "karlsruhe-4d5f0315990c142c",
+          "title": "Everybody move now! Yoga im Museum",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/everybody_move_now_yoga_im_museum-1"
         }
       ]
     },
@@ -5825,12 +5847,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-a3cfbf99f5c1b5e3",
-          "title": "Stapeln",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/stapeln-5"
-        },
-        {
           "id": "karlsruhe-3bd7698a8029fe5f",
           "title": "Das kalte Herz",
           "date": "2026-12-08",
@@ -5847,6 +5863,12 @@
           "title": "Der satanarchäolügenialkohöllische Wunschpunsch",
           "date": "2026-12-11",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-12"
+        },
+        {
+          "id": "karlsruhe-c2ae55d7d5eaa6c2",
+          "title": "Der satanarchäolügenialkohöllische Wunschpunsch",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-13"
         }
       ]
     },
@@ -6408,6 +6430,132 @@
           "title": "Musikverein Erlebnistag",
           "date": "2027-06-12",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/967/musikverein-erlebnistag"
+        }
+      ]
+    },
+    {
+      "key": "venue-9e0eb9a3ce8fa80d91ef",
+      "location": "Kulturzentrum Tollhaus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-549437544",
+        "name": "Kulturzentrum Tollhaus",
+        "latitude": 49.0044252,
+        "longitude": 8.4317094,
+        "address": "Alter Schlachthof 35, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/549437544",
+        "category": "amenity",
+        "type": "arts_centre",
+        "city": "Karlsruhe",
+        "district": "Oststadt",
+        "locality": "Kreativpark Alter Schlachthof",
+        "street": "Alter Schlachthof",
+        "houseNumber": "35",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-549437544",
+          "name": "Kulturzentrum Tollhaus",
+          "latitude": 49.0044252,
+          "longitude": 8.4317094,
+          "address": "Alter Schlachthof 35, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/549437544",
+          "category": "amenity",
+          "type": "arts_centre",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Kreativpark Alter Schlachthof",
+          "street": "Alter Schlachthof",
+          "houseNumber": "35",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13163864381",
+          "name": "Bauernmarkt Karlsruhe",
+          "latitude": 49.0047014,
+          "longitude": 8.4317806,
+          "address": "Alter Schlachthof 35, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13163864381",
+          "category": "amenity",
+          "type": "marketplace",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Oststadt Südlicher Teil",
+          "street": "Alter Schlachthof",
+          "houseNumber": "35",
+          "score": 0.211,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-484396384",
+          "name": "Alter Schlachthof 35",
+          "latitude": 49.0045449,
+          "longitude": 8.4314329,
+          "address": "Alter Schlachthof 35, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/484396384",
+          "category": "building",
+          "type": "civic",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Oststadt Südlicher Teil",
+          "street": "Alter Schlachthof",
+          "houseNumber": "35",
+          "score": 0.143,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 8,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Alter Schlachthof 35",
+          "city": "Karlsruhe",
+          "postalCode": "76131",
+          "address": "Alter Schlachthof 35, 76131 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/wohnzimmerkonzert08n"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-ec9c3f90dbb373c0",
+          "title": "CIRCUS OPEN STAGE",
+          "date": "2026-12-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/circus_open_stage"
+        },
+        {
+          "id": "karlsruhe-d4eeb6db99c45ab6",
+          "title": "WUNDERTÜTE",
+          "date": "2026-12-11",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/wundertute"
+        },
+        {
+          "id": "karlsruhe-32d4b5b1d0f46bb4",
+          "title": "FLORIAN SCHROEDER",
+          "date": "2026-12-17",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/florian_schroeder"
+        },
+        {
+          "id": "karlsruhe-47490fbcb444eadd",
+          "title": "KATRIN BAUERFEIND",
+          "date": "2026-12-18",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/katrin_bauerfeind"
         }
       ]
     },
@@ -7095,132 +7243,6 @@
       ]
     },
     {
-      "key": "venue-9e0eb9a3ce8fa80d91ef",
-      "location": "Kulturzentrum Tollhaus",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-549437544",
-        "name": "Kulturzentrum Tollhaus",
-        "latitude": 49.0044252,
-        "longitude": 8.4317094,
-        "address": "Alter Schlachthof 35, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/549437544",
-        "category": "amenity",
-        "type": "arts_centre",
-        "city": "Karlsruhe",
-        "district": "Oststadt",
-        "locality": "Kreativpark Alter Schlachthof",
-        "street": "Alter Schlachthof",
-        "houseNumber": "35",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-549437544",
-          "name": "Kulturzentrum Tollhaus",
-          "latitude": 49.0044252,
-          "longitude": 8.4317094,
-          "address": "Alter Schlachthof 35, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/549437544",
-          "category": "amenity",
-          "type": "arts_centre",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Kreativpark Alter Schlachthof",
-          "street": "Alter Schlachthof",
-          "houseNumber": "35",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13163864381",
-          "name": "Bauernmarkt Karlsruhe",
-          "latitude": 49.0047014,
-          "longitude": 8.4317806,
-          "address": "Alter Schlachthof 35, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13163864381",
-          "category": "amenity",
-          "type": "marketplace",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Oststadt Südlicher Teil",
-          "street": "Alter Schlachthof",
-          "houseNumber": "35",
-          "score": 0.211,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-484396384",
-          "name": "Alter Schlachthof 35",
-          "latitude": 49.0045449,
-          "longitude": 8.4314329,
-          "address": "Alter Schlachthof 35, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/484396384",
-          "category": "building",
-          "type": "civic",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Oststadt Südlicher Teil",
-          "street": "Alter Schlachthof",
-          "houseNumber": "35",
-          "score": 0.143,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 7,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Alter Schlachthof 35",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Alter Schlachthof 35, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/wohnzimmerkonzert08n"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-71ffe2cbd296bb3f",
-          "title": "DAS VEREINSHEIM",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/das_vereinsheim"
-        },
-        {
-          "id": "karlsruhe-ec9c3f90dbb373c0",
-          "title": "CIRCUS OPEN STAGE",
-          "date": "2026-12-09",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/circus_open_stage"
-        },
-        {
-          "id": "karlsruhe-d4eeb6db99c45ab6",
-          "title": "WUNDERTÜTE",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/wundertute"
-        },
-        {
-          "id": "karlsruhe-32d4b5b1d0f46bb4",
-          "title": "FLORIAN SCHROEDER",
-          "date": "2026-12-17",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/florian_schroeder"
-        }
-      ]
-    },
-    {
       "key": "venue-0729ef1f81f2900db0ad",
       "location": "Stadtbibliothek Karlsruhe - Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
       "scope": "karlsruhe",
@@ -7553,283 +7575,6 @@
       ]
     },
     {
-      "key": "venue-bc9d31e0e0802b36296b",
-      "location": "Hemingway Lounge in Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-2062749519",
-        "name": "Hemingway Lounge",
-        "latitude": 49.0092744,
-        "longitude": 8.3747702,
-        "address": "Uhlandstraße 26, 76135 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/2062749519",
-        "category": "amenity",
-        "type": "pub",
-        "street": "Uhlandstraße",
-        "houseNumber": "26",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-2062749519",
-          "name": "Hemingway Lounge",
-          "latitude": 49.0092744,
-          "longitude": 8.3747702,
-          "address": "Uhlandstraße 26, 76135 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/2062749519",
-          "category": "amenity",
-          "type": "pub",
-          "street": "Uhlandstraße",
-          "houseNumber": "26",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13286241725",
-          "name": "Beauty Lounge",
-          "latitude": 49.0085467,
-          "longitude": 8.3925047,
-          "address": "Amalienstraße 39, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13286241725",
-          "category": "shop",
-          "type": "beauty",
-          "street": "Amalienstraße",
-          "houseNumber": "39",
-          "score": 0.625,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-910255965",
-          "name": "smoothie lounge",
-          "latitude": 49.0062721,
-          "longitude": 8.4027984,
-          "address": "Kriegsstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/910255965",
-          "category": "amenity",
-          "type": "fast_food",
-          "street": "Kriegsstraße",
-          "houseNumber": "",
-          "score": 0.529,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6700852650",
-          "name": "Gentlemen's Barber Lounge",
-          "latitude": 49.0102392,
-          "longitude": 8.3998344,
-          "address": "Herrenstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6700852650",
-          "category": "shop",
-          "type": "hairdresser",
-          "street": "Herrenstraße",
-          "houseNumber": "",
-          "score": 0.5,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-5641892654",
-          "name": "Karisma Cafe Lounge",
-          "latitude": 49.0087288,
-          "longitude": 8.3915105,
-          "address": "Hirschstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/5641892654",
-          "category": "amenity",
-          "type": "pub",
-          "street": "Hirschstraße",
-          "houseNumber": "",
-          "score": 0.421,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 6,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-d0d4ec2acd2050a4",
-          "title": "Christmas Jazz . Christoph Georgii Trio",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/christmas_jazz_christoph_georgii_trio"
-        },
-        {
-          "id": "karlsruhe-93f4ca84e7beac08",
-          "title": "10 Jahre opera on tap . Opernarien frisch gezapft",
-          "date": "2026-12-09",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/10_jahre_opera_on_tap_opernarien_frisch_gezapft"
-        },
-        {
-          "id": "karlsruhe-d31960c0c852c813",
-          "title": "christmas jazz",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/christmas_jazz"
-        },
-        {
-          "id": "karlsruhe-53d54e37d7207eb6",
-          "title": "„Around Astor“ . Abschlusskonzert der Deutsch Armenischen Jubiläumskonzertreihe 2026",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/around_astor_abschlusskonzert_der_deutsch-1"
-        }
-      ]
-    },
-    {
-      "key": "venue-199f1400be86a27d1f78",
-      "location": "Kabarett in der Orgelfabrik - die Spiegelfechter",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-12458900144",
-        "name": "Orgelfabrik",
-        "latitude": 48.9978755,
-        "longitude": 8.4716673,
-        "address": "Am Stadtgraben, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/12458900144",
-        "category": "amenity",
-        "type": "community_centre",
-        "street": "Am Stadtgraben",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-12458900135",
-          "name": "Orgelfabrik",
-          "latitude": 48.9978139,
-          "longitude": 8.4718127,
-          "address": "Weiherhof, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900135",
-          "category": "information",
-          "type": "board",
-          "street": "Weiherhof",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900143",
-          "name": "Die Spiegelfechter",
-          "latitude": 48.9977931,
-          "longitude": 8.4715332,
-          "address": "Amthausstraße 17-19, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900143",
-          "category": "club",
-          "type": "theatre",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Amthausstraße",
-          "houseNumber": "17-19",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900144",
-          "name": "Orgelfabrik",
-          "latitude": 48.9978755,
-          "longitude": 8.4716673,
-          "address": "Am Stadtgraben, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900144",
-          "category": "amenity",
-          "type": "community_centre",
-          "street": "Am Stadtgraben",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458903415",
-          "name": "Kulturzentrum Orgelfabrik",
-          "latitude": 48.9979313,
-          "longitude": 8.47122,
-          "address": "Amthausstraße, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458903415",
-          "category": "information",
-          "type": "board",
-          "street": "Amthausstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900138",
-          "name": "Theater in der Orgelfabrik",
-          "latitude": 48.9978917,
-          "longitude": 8.4717746,
-          "address": "Amthausstraße 19, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900138",
-          "category": "amenity",
-          "type": "theatre",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Amthausstraße",
-          "houseNumber": "19",
-          "score": 0.583,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 6,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-4257834dff03fad2",
-          "title": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-2"
-        },
-        {
-          "id": "karlsruhe-63bf5e93c9155940",
-          "title": "Glühwein zum Frühstück - In 24 Schlückchen zur Besinnlichkeit",
-          "date": "2026-12-10",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/gluhwein_zum_fruhstuck_in_24_schluckchen-3"
-        },
-        {
-          "id": "karlsruhe-31dd13246fdb9b85",
-          "title": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-3"
-        },
-        {
-          "id": "karlsruhe-81ed13f2b1cd74bf",
-          "title": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-4"
-        }
-      ]
-    },
-    {
       "key": "venue-7cc2adb6eb6ca2a2730c",
       "location": "Rathausplatz, Walzbachtal",
       "scope": "walzbachtal",
@@ -7902,6 +7647,73 @@
           "title": "Genussmarkt Wössingen",
           "date": "2027-04-05",
           "url": "https://www.walzbachtal.de/veranstaltung/Genussmarkt-Woessingen-event-appointment5716"
+        }
+      ]
+    },
+    {
+      "key": "venue-93377e950b585fc47dbd",
+      "location": "Substage Karlsruhe e.V.",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-115564781",
+        "name": "Substage",
+        "latitude": 49.0052774,
+        "longitude": 8.429731,
+        "address": "Alter Schlachthof 19, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/115564781",
+        "category": "amenity",
+        "type": "nightclub",
+        "street": "Alter Schlachthof",
+        "houseNumber": "19"
+      },
+      "candidates": [],
+      "eventCount": 6,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Durlacher Allee 62",
+          "city": "Karlsruhe",
+          "postalCode": "76131",
+          "address": "Durlacher Allee 62, 76131 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/the_last_internationale"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-f914b368b95eb69f",
+          "title": "EVERGREY",
+          "date": "2026-12-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/evergrey"
+        },
+        {
+          "id": "karlsruhe-dad48fd0269bbc37",
+          "title": "SELF DECEPTION // ANKOR",
+          "date": "2026-12-11",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/self_deception_ankor"
+        },
+        {
+          "id": "karlsruhe-57cb1098143bd160",
+          "title": "SMOKE BLOW",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/smoke_blow"
+        },
+        {
+          "id": "karlsruhe-629d7d48228cd9f2",
+          "title": "DENNIS & JESKO BAND",
+          "date": "2026-12-18",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/dennis_jesko_band"
         }
       ]
     },
@@ -8502,6 +8314,142 @@
       ]
     },
     {
+      "key": "venue-bc9d31e0e0802b36296b",
+      "location": "Hemingway Lounge in Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-2062749519",
+        "name": "Hemingway Lounge",
+        "latitude": 49.0092744,
+        "longitude": 8.3747702,
+        "address": "Uhlandstraße 26, 76135 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/2062749519",
+        "category": "amenity",
+        "type": "pub",
+        "street": "Uhlandstraße",
+        "houseNumber": "26",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-2062749519",
+          "name": "Hemingway Lounge",
+          "latitude": 49.0092744,
+          "longitude": 8.3747702,
+          "address": "Uhlandstraße 26, 76135 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/2062749519",
+          "category": "amenity",
+          "type": "pub",
+          "street": "Uhlandstraße",
+          "houseNumber": "26",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13286241725",
+          "name": "Beauty Lounge",
+          "latitude": 49.0085467,
+          "longitude": 8.3925047,
+          "address": "Amalienstraße 39, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13286241725",
+          "category": "shop",
+          "type": "beauty",
+          "street": "Amalienstraße",
+          "houseNumber": "39",
+          "score": 0.625,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-910255965",
+          "name": "smoothie lounge",
+          "latitude": 49.0062721,
+          "longitude": 8.4027984,
+          "address": "Kriegsstraße, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/910255965",
+          "category": "amenity",
+          "type": "fast_food",
+          "street": "Kriegsstraße",
+          "houseNumber": "",
+          "score": 0.529,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-6700852650",
+          "name": "Gentlemen's Barber Lounge",
+          "latitude": 49.0102392,
+          "longitude": 8.3998344,
+          "address": "Herrenstraße, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6700852650",
+          "category": "shop",
+          "type": "hairdresser",
+          "street": "Herrenstraße",
+          "houseNumber": "",
+          "score": 0.5,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-5641892654",
+          "name": "Karisma Cafe Lounge",
+          "latitude": 49.0087288,
+          "longitude": 8.3915105,
+          "address": "Hirschstraße, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/5641892654",
+          "category": "amenity",
+          "type": "pub",
+          "street": "Hirschstraße",
+          "houseNumber": "",
+          "score": 0.421,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 5,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-93f4ca84e7beac08",
+          "title": "10 Jahre opera on tap . Opernarien frisch gezapft",
+          "date": "2026-12-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/10_jahre_opera_on_tap_opernarien_frisch_gezapft"
+        },
+        {
+          "id": "karlsruhe-d31960c0c852c813",
+          "title": "christmas jazz",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/christmas_jazz"
+        },
+        {
+          "id": "karlsruhe-53d54e37d7207eb6",
+          "title": "„Around Astor“ . Abschlusskonzert der Deutsch Armenischen Jubiläumskonzertreihe 2026",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/around_astor_abschlusskonzert_der_deutsch-1"
+        },
+        {
+          "id": "karlsruhe-86f5556118fc0a79",
+          "title": "Jazz Session",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/jazz_session-9"
+        }
+      ]
+    },
+    {
       "key": "venue-81d2389d84b46a5b820f",
       "location": "Hochschule für Musik, Genuit-Saal",
       "scope": "karlsruhe",
@@ -8637,6 +8585,147 @@
           "title": "PRIMA Abend Flöte",
           "date": "2026-12-18",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_flote"
+        }
+      ]
+    },
+    {
+      "key": "venue-199f1400be86a27d1f78",
+      "location": "Kabarett in der Orgelfabrik - die Spiegelfechter",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-12458900144",
+        "name": "Orgelfabrik",
+        "latitude": 48.9978755,
+        "longitude": 8.4716673,
+        "address": "Am Stadtgraben, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/12458900144",
+        "category": "amenity",
+        "type": "community_centre",
+        "street": "Am Stadtgraben",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-node-12458900135",
+          "name": "Orgelfabrik",
+          "latitude": 48.9978139,
+          "longitude": 8.4718127,
+          "address": "Weiherhof, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458900135",
+          "category": "information",
+          "type": "board",
+          "street": "Weiherhof",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12458900143",
+          "name": "Die Spiegelfechter",
+          "latitude": 48.9977931,
+          "longitude": 8.4715332,
+          "address": "Amthausstraße 17-19, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458900143",
+          "category": "club",
+          "type": "theatre",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Amthausstraße",
+          "houseNumber": "17-19",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12458900144",
+          "name": "Orgelfabrik",
+          "latitude": 48.9978755,
+          "longitude": 8.4716673,
+          "address": "Am Stadtgraben, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458900144",
+          "category": "amenity",
+          "type": "community_centre",
+          "street": "Am Stadtgraben",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12458903415",
+          "name": "Kulturzentrum Orgelfabrik",
+          "latitude": 48.9979313,
+          "longitude": 8.47122,
+          "address": "Amthausstraße, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458903415",
+          "category": "information",
+          "type": "board",
+          "street": "Amthausstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12458900138",
+          "name": "Theater in der Orgelfabrik",
+          "latitude": 48.9978917,
+          "longitude": 8.4717746,
+          "address": "Amthausstraße 19, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458900138",
+          "category": "amenity",
+          "type": "theatre",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Amthausstraße",
+          "houseNumber": "19",
+          "score": 0.583,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 5,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-63bf5e93c9155940",
+          "title": "Glühwein zum Frühstück - In 24 Schlückchen zur Besinnlichkeit",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/gluhwein_zum_fruhstuck_in_24_schluckchen-3"
+        },
+        {
+          "id": "karlsruhe-31dd13246fdb9b85",
+          "title": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
+          "date": "2026-12-11",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-3"
+        },
+        {
+          "id": "karlsruhe-81ed13f2b1cd74bf",
+          "title": "Die Spiegelfechter — Ole Hoffmann “Alles ohne Netz”",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_spiegelfechter_ole_hoffmann_alles_ohne_netz-4"
+        },
+        {
+          "id": "karlsruhe-948a420a7802f281",
+          "title": "Frank Sauer - Süßer der Sauer nie klingelt",
+          "date": "2026-12-18",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/frank_sauer_suer_der_sauer_nie_klingelt"
         }
       ]
     },
@@ -8884,73 +8973,6 @@
           "title": "Christmette mit Kantorei",
           "date": "2026-12-24",
           "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11643&tx_events2_events%5Btimestamp%5D=1798149600&cHash=19dae06eb5f6d7d297998d989a181a3c"
-        }
-      ]
-    },
-    {
-      "key": "venue-93377e950b585fc47dbd",
-      "location": "Substage Karlsruhe e.V.",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-115564781",
-        "name": "Substage",
-        "latitude": 49.0052774,
-        "longitude": 8.429731,
-        "address": "Alter Schlachthof 19, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/115564781",
-        "category": "amenity",
-        "type": "nightclub",
-        "street": "Alter Schlachthof",
-        "houseNumber": "19"
-      },
-      "candidates": [],
-      "eventCount": 5,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Durlacher Allee 62",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Durlacher Allee 62, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/the_last_internationale"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-f914b368b95eb69f",
-          "title": "EVERGREY",
-          "date": "2026-12-09",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/evergrey"
-        },
-        {
-          "id": "karlsruhe-dad48fd0269bbc37",
-          "title": "SELF DECEPTION // ANKOR",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/self_deception_ankor"
-        },
-        {
-          "id": "karlsruhe-57cb1098143bd160",
-          "title": "SMOKE BLOW",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/smoke_blow"
-        },
-        {
-          "id": "karlsruhe-629d7d48228cd9f2",
-          "title": "DENNIS & JESKO BAND",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/dennis_jesko_band"
         }
       ]
     },
@@ -9564,129 +9586,6 @@
       ]
     },
     {
-      "key": "venue-62498e357120d0409d3a",
-      "location": "Filmtheater Schauburg, Marienstraße 16, 76137 Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-4063334889",
-        "name": "Schauburg",
-        "latitude": 49.0032355,
-        "longitude": 8.4078117,
-        "address": "Marienstraße 16, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/4063334889",
-        "category": "amenity",
-        "type": "cinema",
-        "street": "Marienstraße",
-        "houseNumber": "16"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-4063334889",
-          "name": "Schauburg",
-          "latitude": 49.0032355,
-          "longitude": 8.4078117,
-          "address": "Marienstraße 16, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4063334889",
-          "category": "amenity",
-          "type": "cinema",
-          "street": "Marienstraße",
-          "houseNumber": "16",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-100138388",
-          "name": "Marienstraße 16",
-          "latitude": 49.0032303,
-          "longitude": 8.407825,
-          "address": "Marienstraße 16, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/100138388",
-          "category": "building",
-          "type": "apartments",
-          "street": "Marienstraße",
-          "houseNumber": "16",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-128212937",
-          "name": "Martinstraße 16",
-          "latitude": 48.9899339,
-          "longitude": 8.381134,
-          "address": "Martinstraße 16, 76135 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/128212937",
-          "category": "building",
-          "type": "yes",
-          "street": "Martinstraße",
-          "houseNumber": "16",
-          "score": 0.5,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-99161356",
-          "name": "Marienstraße 12",
-          "latitude": 49.0034363,
-          "longitude": 8.4078124,
-          "address": "Marienstraße 12, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/99161356",
-          "category": "building",
-          "type": "apartments",
-          "city": "Karlsruhe",
-          "district": "Südstadt",
-          "locality": "Südstadt Nördlicher Teil",
-          "street": "Marienstraße",
-          "houseNumber": "12",
-          "score": 0.5,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 4,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-19480d9893df118f",
-          "title": "European Outdoor Film Tour 26/27 - EOFT",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-3"
-        },
-        {
-          "id": "karlsruhe-d7f1bdf07b5840e0",
-          "title": "European Outdoor Film Tour 26/27 - EOFT",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-4"
-        },
-        {
-          "id": "karlsruhe-5debc66ed3d765c1",
-          "title": "European Outdoor Film Tour 26/27 - EOFT",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-5"
-        },
-        {
-          "id": "karlsruhe-c73bbb874fa3105f",
-          "title": "European Outdoor Film Tour 26/27 - EOFT",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-6"
-        }
-      ]
-    },
-    {
       "key": "venue-db9b137b31ce7ffb6c50",
       "location": "Gemeinde Walzbachtal - Rathaus, Walzbachtal",
       "scope": "walzbachtal",
@@ -10108,153 +10007,6 @@
           "title": "Genussmarkt Jöhlingen",
           "date": "2027-11-08",
           "url": "https://www.walzbachtal.de/veranstaltung/Genussmarkt-Joehlingen-event-appointment5722"
-        }
-      ]
-    },
-    {
-      "key": "venue-4bd258186ab6fe7a1fcd",
-      "location": "Pfinzgaumuseum Karlsburg Durlach",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-4799734265",
-        "name": "Pfinzgaumuseum",
-        "latitude": 48.9984162,
-        "longitude": 8.4738459,
-        "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/4799734265",
-        "category": "tourism",
-        "type": "museum",
-        "street": "Pfinztalstraße",
-        "houseNumber": "9"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-4799734265",
-          "name": "Pfinzgaumuseum",
-          "latitude": 48.9984162,
-          "longitude": 8.4738459,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4799734265",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-5782635777",
-          "name": "Karlsburg",
-          "latitude": 48.998607,
-          "longitude": 8.4744796,
-          "address": "Karlsburgstraße, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/5782635777",
-          "category": "highway",
-          "type": "bus_stop",
-          "street": "Karlsburgstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-764051158",
-          "name": "Karlsburg",
-          "latitude": 48.9988286,
-          "longitude": 8.4740299,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/764051158",
-          "category": "amenity",
-          "type": "toilets",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-23229362",
-          "name": "Karlsburg",
-          "latitude": 48.998476,
-          "longitude": 8.4738226,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/23229362",
-          "category": "building",
-          "type": "public",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-10294884305",
-          "name": "Trausaal Karlsburg Standesamt Durlach",
-          "latitude": 48.9988361,
-          "longitude": 8.4739368,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/10294884305",
-          "category": "office",
-          "type": "government",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.491,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 4,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-403c5e55ed46041f",
-          "title": "Durlacher Duos. Kunstwerke im Dialog",
-          "date": "2026-11-21",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog"
-        },
-        {
-          "id": "karlsruhe-ae2b5d55972efbe6",
-          "title": "Achtung Zugdurchfahrt!",
-          "date": "2026-11-28",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/achtung_zugdurchfahrt"
-        },
-        {
-          "id": "karlsruhe-b8112bad2a3d4cbc",
-          "title": "Nikolaus-Special im Pfinzgaumuseum",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/nikolaus_special_im_pfinzgaumuseum"
-        },
-        {
-          "id": "karlsruhe-f248405323047c1a",
-          "title": "Durlacher Duos. Kunstwerke im Dialog",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog-2"
         }
       ]
     },
@@ -11190,12 +10942,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-8fa1d45cd7938f86",
-          "title": "Klangräume – mit Schlagzeug zum Advent",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/klangraume_mit_schlagzeug_zum_advent"
-        },
-        {
           "id": "karlsruhe-d25c3b241fb26bd2",
           "title": "Johann Sebastian Bach: Weihnachtsoratorium für Kinder",
           "date": "2026-12-12",
@@ -11206,6 +10952,12 @@
           "title": "Johann Sebastian Bach: Weihnachtsoratorium Teile 1–6",
           "date": "2026-12-13",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/johann_sebastian_bach_weihnachtsoratorium_teile16n"
+        },
+        {
+          "id": "karlsruhe-c4c331b96803e631",
+          "title": "Klänge der Hoffnung – Lichterzeit mit Harfe und Klarinette",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/klange_der_hoffnung_lichterzeit_mit"
         }
       ]
     },
@@ -11631,12 +11383,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-cc7bc3ccc4581a7d",
-          "title": "Adventskalender",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/adventskalender-1"
-        },
-        {
           "id": "karlsruhe-0556b024d14ff1fb",
           "title": "Adventskalender - HIstorische Kalender und Bräuche",
           "date": "2026-12-08",
@@ -11647,6 +11393,12 @@
           "title": "Adventskalender - Historische Kalender und Bräuche",
           "date": "2026-12-13",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/adventskalender_historische_kalender_und_brauche-2"
+        },
+        {
+          "id": "karlsruhe-23038a7eb089e5c7",
+          "title": "Adventskalender",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/adventskalender-2"
         }
       ]
     },
@@ -12103,78 +11855,6 @@
       ]
     },
     {
-      "key": "venue-56be5238e0fab4042c02",
-      "location": "Kulturzentrum Tempel / Scenario Halle",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-119792090",
-        "name": "Kulturzentrum Tempel",
-        "latitude": 49.013903,
-        "longitude": 8.3578352,
-        "address": "Hardtstraße 37a, 76185 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/119792090",
-        "category": "amenity",
-        "type": "arts_centre",
-        "street": "Hardtstraße",
-        "houseNumber": "37a"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-119792090",
-          "name": "Kulturzentrum Tempel",
-          "latitude": 49.013903,
-          "longitude": 8.3578352,
-          "address": "Hardtstraße 37a, 76185 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119792090",
-          "category": "amenity",
-          "type": "arts_centre",
-          "city": "Karlsruhe",
-          "district": "Mühlburg",
-          "locality": "Alt-Mühlburg",
-          "street": "Hardtstraße",
-          "houseNumber": "37a",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-52c3904d519c2e28",
-          "title": "Anders - Wir schenken uns nix",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/anders_wir_schenken_uns_nix"
-        },
-        {
-          "id": "karlsruhe-32bc9b7ab6ff418a",
-          "title": "pajazzo",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/pajazzo"
-        },
-        {
-          "id": "karlsruhe-ab3de2fd44d6774c",
-          "title": "pajazzo goes funk!",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/pajazzo_goes_funk"
-        }
-      ]
-    },
-    {
       "key": "venue-1f83c837aa89ab87fec5",
       "location": "Lammsaal Jöhlingen , Walzbachtal",
       "scope": "joehlingen",
@@ -12554,6 +12234,147 @@
           "title": "Abfahrten von Durlach (Ausstellung)",
           "date": "2026-12-18",
           "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12166&tx_events2_events%5Btimestamp%5D=1797606000&cHash=266f59c94adaf89c753b960bd7b541fb"
+        }
+      ]
+    },
+    {
+      "key": "venue-4bd258186ab6fe7a1fcd",
+      "location": "Pfinzgaumuseum Karlsburg Durlach",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-4799734265",
+        "name": "Pfinzgaumuseum",
+        "latitude": 48.9984162,
+        "longitude": 8.4738459,
+        "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/4799734265",
+        "category": "tourism",
+        "type": "museum",
+        "street": "Pfinztalstraße",
+        "houseNumber": "9"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-4799734265",
+          "name": "Pfinzgaumuseum",
+          "latitude": 48.9984162,
+          "longitude": 8.4738459,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4799734265",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-5782635777",
+          "name": "Karlsburg",
+          "latitude": 48.998607,
+          "longitude": 8.4744796,
+          "address": "Karlsburgstraße, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/5782635777",
+          "category": "highway",
+          "type": "bus_stop",
+          "street": "Karlsburgstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-764051158",
+          "name": "Karlsburg",
+          "latitude": 48.9988286,
+          "longitude": 8.4740299,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/764051158",
+          "category": "amenity",
+          "type": "toilets",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-23229362",
+          "name": "Karlsburg",
+          "latitude": 48.998476,
+          "longitude": 8.4738226,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/23229362",
+          "category": "building",
+          "type": "public",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-10294884305",
+          "name": "Trausaal Karlsburg Standesamt Durlach",
+          "latitude": 48.9988361,
+          "longitude": 8.4739368,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/10294884305",
+          "category": "office",
+          "type": "government",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.491,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 3,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-403c5e55ed46041f",
+          "title": "Durlacher Duos. Kunstwerke im Dialog",
+          "date": "2026-11-21",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog"
+        },
+        {
+          "id": "karlsruhe-ae2b5d55972efbe6",
+          "title": "Achtung Zugdurchfahrt!",
+          "date": "2026-11-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/achtung_zugdurchfahrt"
+        },
+        {
+          "id": "karlsruhe-f248405323047c1a",
+          "title": "Durlacher Duos. Kunstwerke im Dialog",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog-2"
         }
       ]
     },
@@ -14063,6 +13884,117 @@
       ]
     },
     {
+      "key": "venue-62498e357120d0409d3a",
+      "location": "Filmtheater Schauburg, Marienstraße 16, 76137 Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-4063334889",
+        "name": "Schauburg",
+        "latitude": 49.0032355,
+        "longitude": 8.4078117,
+        "address": "Marienstraße 16, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/4063334889",
+        "category": "amenity",
+        "type": "cinema",
+        "street": "Marienstraße",
+        "houseNumber": "16"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-4063334889",
+          "name": "Schauburg",
+          "latitude": 49.0032355,
+          "longitude": 8.4078117,
+          "address": "Marienstraße 16, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4063334889",
+          "category": "amenity",
+          "type": "cinema",
+          "street": "Marienstraße",
+          "houseNumber": "16",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-100138388",
+          "name": "Marienstraße 16",
+          "latitude": 49.0032303,
+          "longitude": 8.407825,
+          "address": "Marienstraße 16, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/100138388",
+          "category": "building",
+          "type": "apartments",
+          "street": "Marienstraße",
+          "houseNumber": "16",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-128212937",
+          "name": "Martinstraße 16",
+          "latitude": 48.9899339,
+          "longitude": 8.381134,
+          "address": "Martinstraße 16, 76135 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/128212937",
+          "category": "building",
+          "type": "yes",
+          "street": "Martinstraße",
+          "houseNumber": "16",
+          "score": 0.5,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-99161356",
+          "name": "Marienstraße 12",
+          "latitude": 49.0034363,
+          "longitude": 8.4078124,
+          "address": "Marienstraße 12, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/99161356",
+          "category": "building",
+          "type": "apartments",
+          "city": "Karlsruhe",
+          "district": "Südstadt",
+          "locality": "Südstadt Nördlicher Teil",
+          "street": "Marienstraße",
+          "houseNumber": "12",
+          "score": 0.5,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-5debc66ed3d765c1",
+          "title": "European Outdoor Film Tour 26/27 - EOFT",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-5"
+        },
+        {
+          "id": "karlsruhe-c73bbb874fa3105f",
+          "title": "European Outdoor Film Tour 26/27 - EOFT",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/european_outdoor_film_tour_2627_eoft-6"
+        }
+      ]
+    },
+    {
       "key": "venue-48ee24995cb3fea145dc",
       "location": "Friedhof",
       "scope": "berghausen",
@@ -14137,84 +14069,6 @@
           "title": "Totenehrung",
           "date": "2027-01-31",
           "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=3"
-        }
-      ]
-    },
-    {
-      "key": "venue-585f027bb3d8a481f488",
-      "location": "Galerie Kunstfachwerk N6",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-151345444",
-        "name": "Kunstfachwerk N6",
-        "latitude": 49.0073195,
-        "longitude": 8.4956039,
-        "address": "Niddastraße 6, 76229 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/151345444",
-        "category": "amenity",
-        "type": "arts_centre",
-        "city": "Karlsruhe",
-        "district": "Grötzingen",
-        "locality": "Nördlich der Pfinz",
-        "street": "Niddastraße",
-        "houseNumber": "6",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-151345444",
-          "name": "Kunstfachwerk N6",
-          "latitude": 49.0073195,
-          "longitude": 8.4956039,
-          "address": "Niddastraße 6, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151345444",
-          "category": "amenity",
-          "type": "arts_centre",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Niddastraße",
-          "houseNumber": "6",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Niddastraße 6",
-          "city": "Karlsruhe",
-          "postalCode": "76229",
-          "address": "Niddastraße 6, 76229 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wolfgang_rempfer-3"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-9a497c042680ed2b",
-          "title": "Wolfgang Rempfer",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wolfgang_rempfer-5"
-        },
-        {
-          "id": "karlsruhe-0786166cc53edfd7",
-          "title": "Wolfgang Rempfer",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wolfgang_rempfer-6"
         }
       ]
     },
@@ -14647,6 +14501,69 @@
           "title": "PRIMA Abend SchlagArt",
           "date": "2026-12-09",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_schlagart"
+        }
+      ]
+    },
+    {
+      "key": "venue-e7a3850ff29267d4e751",
+      "location": "Jakobus-Theater im Theaterhaus Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-656404292",
+        "name": "Jakobus-Theater",
+        "latitude": 49.0096707,
+        "longitude": 8.3840859,
+        "address": "Kaiserallee, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/656404292",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Kaiserallee",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-node-656404292",
+          "name": "Jakobus-Theater",
+          "latitude": 49.0096707,
+          "longitude": 8.3840859,
+          "address": "Kaiserallee, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/656404292",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Kaiserallee",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-175384fb9b9c46a4",
+          "title": "Der rote Fächer",
+          "date": "2026-12-19",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_rote_facher"
+        },
+        {
+          "id": "karlsruhe-7a18246e3808f0d0",
+          "title": "Der rote Fächer",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_rote_facher-1"
         }
       ]
     },
@@ -15596,6 +15513,72 @@
       ]
     },
     {
+      "key": "venue-56be5238e0fab4042c02",
+      "location": "Kulturzentrum Tempel / Scenario Halle",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-119792090",
+        "name": "Kulturzentrum Tempel",
+        "latitude": 49.013903,
+        "longitude": 8.3578352,
+        "address": "Hardtstraße 37a, 76185 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/119792090",
+        "category": "amenity",
+        "type": "arts_centre",
+        "street": "Hardtstraße",
+        "houseNumber": "37a"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-119792090",
+          "name": "Kulturzentrum Tempel",
+          "latitude": 49.013903,
+          "longitude": 8.3578352,
+          "address": "Hardtstraße 37a, 76185 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119792090",
+          "category": "amenity",
+          "type": "arts_centre",
+          "city": "Karlsruhe",
+          "district": "Mühlburg",
+          "locality": "Alt-Mühlburg",
+          "street": "Hardtstraße",
+          "houseNumber": "37a",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-32bc9b7ab6ff418a",
+          "title": "pajazzo",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/pajazzo"
+        },
+        {
+          "id": "karlsruhe-ab3de2fd44d6774c",
+          "title": "pajazzo goes funk!",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/pajazzo_goes_funk"
+        }
+      ]
+    },
+    {
       "key": "venue-27a7fbbaeab9fcc43658",
       "location": "Naturfreunde-Haus Königsbach",
       "scope": null,
@@ -15841,6 +15824,78 @@
           "title": "Lesung und Workshop: Jana Kreisl: \"Geht’s eigentlich nur mir so?\"",
           "date": "2026-12-13",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lesung_und_workshop_jana_kreisl_gehts"
+        }
+      ]
+    },
+    {
+      "key": "venue-c65d1627b77d241cc6cd",
+      "location": "Orgelfabrik Halle",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-12458900144",
+        "name": "Orgelfabrik Durlach",
+        "latitude": 48.9978755,
+        "longitude": 8.4716673,
+        "address": "Karlsruhe-Durlach",
+        "url": "https://www.openstreetmap.org/node/12458900144",
+        "category": "amenity",
+        "type": "community_centre"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-97135212",
+          "name": "Amthausstraße 17",
+          "latitude": 48.9979953,
+          "longitude": 8.471372,
+          "address": "Amthausstraße 17, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/97135212",
+          "category": "building",
+          "type": "apartments",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Amthausstraße",
+          "houseNumber": "17",
+          "score": 0.235,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Amthausstraße 17",
+          "city": "Karlsruhe",
+          "postalCode": "76227",
+          "address": "Amthausstraße 17, 76227 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/artvent24_im_jahr2026n"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-184337716d158d0c",
+          "title": "Abfahrten von Durlach",
+          "date": "2026-12-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/abfahrten_von_durlach"
+        },
+        {
+          "id": "karlsruhe-915471a8183466c5",
+          "title": "Are Women People?",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/are_women_people"
         }
       ]
     },
@@ -17137,6 +17192,84 @@
       ]
     },
     {
+      "key": "venue-48dbd1ab7f8503a54ca8",
+      "location": "Werkraum Karlsruhe e.V.",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-7728635798",
+        "name": "Werkraum Karlsruhe e.V.",
+        "latitude": 49.0061346,
+        "longitude": 8.4293608,
+        "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/7728635798",
+        "category": "amenity",
+        "type": "theatre",
+        "city": "Karlsruhe",
+        "district": "Oststadt",
+        "locality": "Kreativpark Alter Schlachthof",
+        "street": "Alter Schlachthof",
+        "houseNumber": "1a",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-7728635798",
+          "name": "Werkraum Karlsruhe e.V.",
+          "latitude": 49.0061346,
+          "longitude": 8.4293608,
+          "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7728635798",
+          "category": "amenity",
+          "type": "theatre",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Kreativpark Alter Schlachthof",
+          "street": "Alter Schlachthof",
+          "houseNumber": "1a",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Alter Schlachthof 1a",
+          "city": "Karlsruhe",
+          "postalCode": "76131",
+          "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-9019fa6fff01a78f",
+          "title": "WIE DAS KUSCHELN ERFUNDEN WURDE",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde"
+        },
+        {
+          "id": "karlsruhe-9ece3998d31dc1fc",
+          "title": "WIE DAS KUSCHELN ERFUNDEN WURDE",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde-1"
+        }
+      ]
+    },
+    {
       "key": "venue-4a0c54dbbb3f10c538bf",
       "location": "ZeSIA - Zentrum für sexuelle Gesundheit, Identität und Aufklärung Karlsruhe",
       "scope": "karlsruhe",
@@ -17308,65 +17441,6 @@
           "title": "Mein Land. Meine Geschichte: Von der Ukraine nach Karlsruhe - mit Mariia König",
           "date": "2026-12-15",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/mein_land_meine_geschichte_von_der_ukraine"
-        }
-      ]
-    },
-    {
-      "key": "venue-becf76c2fff6b84b2a41",
-      "location": "vor dem Ex-Reisezentrum/Hbf-Halle",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-2889922863",
-        "name": "Hauptbahnhof Karlsruhe, Eingang zur Bahnhofshalle",
-        "address": "Bahnhofplatz 1a, 76137 Karlsruhe",
-        "latitude": 48.9942104,
-        "longitude": 8.4003785,
-        "url": "https://www.openstreetmap.org/node/2889922863",
-        "category": "railway",
-        "type": "train_station_entrance"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-1447812835",
-          "name": "Liebesbrunnen vor dem Durlacher Rathaus",
-          "latitude": 48.9990799,
-          "longitude": 8.4715291,
-          "address": "Karlsruhe-Durlach",
-          "url": "https://www.openstreetmap.org/node/1447812835",
-          "category": "amenity",
-          "type": "fountain",
-          "score": 0.389,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-be4adb5e7655a83e",
-          "title": "Adventsfahrt mit der Straßenbahn (mit Glühwein, Punsch und Lebkuchen)",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/adventsfahrt_mit_der_straenbahn_mit"
-        },
-        {
-          "id": "karlsruhe-762bbcad65177a13",
-          "title": "Adventsfahrt mit der Straßenbahn (mit Glühwein, Punsch und Lebkuchen)",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/adventsfahrt_mit_der_straenbahn_mit-1"
         }
       ]
     },
@@ -17658,45 +17732,45 @@
       ]
     },
     {
-      "key": "venue-e64043d3b94fb3835d60",
-      "location": "Anne-Frank-Haus",
+      "key": "venue-de1f7e8c186f9fc0679c",
+      "location": "Auferstehungskirche Rüppurr",
       "scope": "karlsruhe",
       "scopeLabel": "Karlsruhe und Umgebung",
       "status": "resolved",
       "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
       "method": "automatic",
       "place": {
-        "id": "osm-way-28246232",
-        "name": "Anne-Frank-Haus",
-        "latitude": 49.0150757,
-        "longitude": 8.3930126,
-        "address": "Moltkestraße 20, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/28246232",
+        "id": "osm-way-126129605",
+        "name": "Auferstehungskirche",
+        "latitude": 48.9710285,
+        "longitude": 8.4010198,
+        "address": "Lange Straße 28, 76199 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/126129605",
         "category": "amenity",
-        "type": "community_centre",
+        "type": "place_of_worship",
         "city": "Karlsruhe",
-        "district": "Innenstadt-West",
-        "locality": "Innenstadt-West Westlicher Teil",
-        "street": "Moltkestraße",
-        "houseNumber": "20",
+        "district": "Rüppurr",
+        "locality": "Alt-Rüppurr",
+        "street": "Lange Straße",
+        "houseNumber": "28",
         "outsideContext": false
       },
       "candidates": [
         {
-          "id": "osm-way-28246232",
-          "name": "Anne-Frank-Haus",
-          "latitude": 49.0150757,
-          "longitude": 8.3930126,
-          "address": "Moltkestraße 20, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/28246232",
+          "id": "osm-way-126129605",
+          "name": "Auferstehungskirche",
+          "latitude": 48.9710285,
+          "longitude": 8.4010198,
+          "address": "Lange Straße 28, 76199 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/126129605",
           "category": "amenity",
-          "type": "community_centre",
+          "type": "place_of_worship",
           "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Moltkestraße",
-          "houseNumber": "20",
-          "score": 1.0,
+          "district": "Rüppurr",
+          "locality": "Alt-Rüppurr",
+          "street": "Lange Straße",
+          "houseNumber": "28",
+          "score": 0.93,
           "exact": true,
           "outsideContext": false
         }
@@ -17705,11 +17779,11 @@
       "reviewNote": "",
       "sourceAddresses": [
         {
-          "street": "Moltkestrasse 20",
+          "street": "Lange Straße 28",
           "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Moltkestrasse 20, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/freies_tanzen_karlsruhe-140"
+          "postalCode": "76199",
+          "address": "Lange Straße 28, 76199 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/kirchenkonzert"
         }
       ],
       "organizer": "",
@@ -17722,10 +17796,10 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-6c0780f0885da942",
-          "title": "Freies Tanzen Karlsruhe",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/freies_tanzen_karlsruhe-142"
+          "id": "karlsruhe-26c2aafd1e5e4a33",
+          "title": "Kirchenkonzert",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/kirchenkonzert"
         }
       ]
     },
@@ -20569,45 +20643,45 @@
       ]
     },
     {
-      "key": "venue-e5f1a712fff7cc90e94f",
-      "location": "Galerie YVONNE HOHNER CONTEMPORARY",
+      "key": "venue-585f027bb3d8a481f488",
+      "location": "Galerie Kunstfachwerk N6",
       "scope": "karlsruhe",
       "scopeLabel": "Karlsruhe und Umgebung",
       "status": "resolved",
       "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
       "method": "automatic",
       "place": {
-        "id": "osm-way-99161356",
-        "name": "Marienstraße 12",
-        "latitude": 49.0034363,
-        "longitude": 8.4078124,
-        "address": "Marienstraße 12, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/99161356",
-        "category": "building",
-        "type": "apartments",
+        "id": "osm-way-151345444",
+        "name": "Kunstfachwerk N6",
+        "latitude": 49.0073195,
+        "longitude": 8.4956039,
+        "address": "Niddastraße 6, 76229 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/151345444",
+        "category": "amenity",
+        "type": "arts_centre",
         "city": "Karlsruhe",
-        "district": "Südstadt",
-        "locality": "Südstadt Nördlicher Teil",
-        "street": "Marienstraße",
-        "houseNumber": "12",
+        "district": "Grötzingen",
+        "locality": "Nördlich der Pfinz",
+        "street": "Niddastraße",
+        "houseNumber": "6",
         "outsideContext": false
       },
       "candidates": [
         {
-          "id": "osm-way-99161356",
-          "name": "Marienstraße 12",
-          "latitude": 49.0034363,
-          "longitude": 8.4078124,
-          "address": "Marienstraße 12, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/99161356",
-          "category": "building",
-          "type": "apartments",
+          "id": "osm-way-151345444",
+          "name": "Kunstfachwerk N6",
+          "latitude": 49.0073195,
+          "longitude": 8.4956039,
+          "address": "Niddastraße 6, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151345444",
+          "category": "amenity",
+          "type": "arts_centre",
           "city": "Karlsruhe",
-          "district": "Südstadt",
-          "locality": "Südstadt Nördlicher Teil",
-          "street": "Marienstraße",
-          "houseNumber": "12",
-          "score": 0.143,
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Niddastraße",
+          "houseNumber": "6",
+          "score": 1.0,
           "exact": true,
           "outsideContext": false
         }
@@ -20616,11 +20690,11 @@
       "reviewNote": "",
       "sourceAddresses": [
         {
-          "street": "Marienstr. 12",
+          "street": "Niddastraße 6",
           "city": "Karlsruhe",
-          "postalCode": "76137",
-          "address": "Marienstr. 12, 76137 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/finissage_der_ausstellung_lotus_von_valentina_jaffe"
+          "postalCode": "76229",
+          "address": "Niddastraße 6, 76229 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wolfgang_rempfer-3"
         }
       ],
       "organizer": "",
@@ -20633,10 +20707,10 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-ede0f468a7580cc6",
-          "title": "Finissage der Ausstellung LOTUS von Valentina Jaffé",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/finissage_der_ausstellung_lotus_von_valentina_jaffe"
+          "id": "karlsruhe-0786166cc53edfd7",
+          "title": "Wolfgang Rempfer",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/wolfgang_rempfer-6"
         }
       ]
     },
@@ -21338,63 +21412,6 @@
       ]
     },
     {
-      "key": "venue-be8ca4a03799437ce375",
-      "location": "Heimatstube im Pfarrhaus, Kreuzstraße 2, 75045 Walzbachtal",
-      "scope": "walzbachtal",
-      "scopeLabel": "Walzbachtal",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-549008225",
-        "name": "Heimatstube im Pfarrhaus",
-        "latitude": 49.0318214,
-        "longitude": 8.5733777,
-        "address": "Kreuzstraße 2, 75045 Walzbachtal-Jöhlingen",
-        "url": "https://www.openstreetmap.org/way/549008225",
-        "category": "building",
-        "type": "yes",
-        "street": "Kreuzstraße",
-        "houseNumber": "2"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-549008225",
-          "name": "Heimatstube im Pfarrhaus",
-          "latitude": 49.0318214,
-          "longitude": 8.5733777,
-          "address": "Kreuzstraße 2, 75045 Walzbachtal-Jöhlingen",
-          "url": "https://www.openstreetmap.org/way/549008225",
-          "category": "building",
-          "type": "yes",
-          "street": "Kreuzstraße",
-          "houseNumber": "2",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "walzbachtal"
-      ],
-      "sources": [
-        "Walzbachtal · Jöhlingen und Wössingen"
-      ],
-      "examples": [
-        {
-          "id": "walzbachtal-4459-2026-12-06-1500",
-          "title": "Adventslesung",
-          "date": "2026-12-06",
-          "url": "https://www.walzbachtal.de/veranstaltung/Adventslesung-event-appointment4459"
-        }
-      ]
-    },
-    {
       "key": "venue-647175621f60cb9cff9c",
       "location": "Hochschule Karlsruhe Geb. LI, Hörsaal",
       "scope": "karlsruhe",
@@ -21769,63 +21786,6 @@
           "title": "MUEL @ im Jazzclub Karlsruhe e.V. am 18.12.",
           "date": "2026-12-18",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/muel_im_jazzclub_karlsruhe_ev_am1812n"
-        }
-      ]
-    },
-    {
-      "key": "venue-e7a3850ff29267d4e751",
-      "location": "Jakobus-Theater im Theaterhaus Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-656404292",
-        "name": "Jakobus-Theater",
-        "latitude": 49.0096707,
-        "longitude": 8.3840859,
-        "address": "Kaiserallee, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/656404292",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Kaiserallee",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-656404292",
-          "name": "Jakobus-Theater",
-          "latitude": 49.0096707,
-          "longitude": 8.3840859,
-          "address": "Kaiserallee, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/656404292",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Kaiserallee",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-175384fb9b9c46a4",
-          "title": "Der rote Fächer",
-          "date": "2026-12-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_rote_facher"
         }
       ]
     },
@@ -23201,55 +23161,6 @@
       ]
     },
     {
-      "key": "venue-5b4a97fdf711b6b3a619",
-      "location": "Katholische Stadtkirche St. Stephan Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-4058964",
-        "name": "St. Stephan",
-        "latitude": 49.0086624,
-        "longitude": 8.3993797,
-        "address": "Erbprinzenstraße 16, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4058964",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Erbprinzenstraße",
-        "houseNumber": "16"
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Erbprinzenstr. 14",
-          "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Erbprinzenstr. 14, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/adventliche_orgelmusik-2"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-e68028fe98c51eae",
-          "title": "Adventliche Orgelmusik",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/adventliche_orgelmusik-2"
-        }
-      ]
-    },
-    {
       "key": "venue-bb78379dfba45a30b9fc",
       "location": "Katholisches Gemeindezentrum Spöck",
       "scope": null,
@@ -24458,141 +24369,6 @@
           "title": "Altpapiersammlung",
           "date": "2027-01-16",
           "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=3"
-        }
-      ]
-    },
-    {
-      "key": "venue-06937a045eabacdecfae",
-      "location": "Lammstraße / Ecke Kaiserstraße",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-5383104969",
-        "name": "Marktplatz (Kaiserstraße)",
-        "latitude": 49.0093046,
-        "longitude": 8.4024805,
-        "address": "Lammstraße, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/5383104969",
-        "category": "railway",
-        "type": "subway_entrance",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-West",
-        "locality": "Innenstadt-West Östlicher Teil",
-        "street": "Lammstraße",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-5383104969",
-          "name": "Marktplatz (Kaiserstraße)",
-          "latitude": 49.0093046,
-          "longitude": 8.4024805,
-          "address": "Lammstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/5383104969",
-          "category": "railway",
-          "type": "subway_entrance",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Lammstraße",
-          "houseNumber": "",
-          "score": 0.63,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-9458813700",
-          "name": "Marktplatz (Kaiserstraße)",
-          "latitude": 49.0096917,
-          "longitude": 8.4031452,
-          "address": "Kaiserstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/9458813700",
-          "category": "railway",
-          "type": "subway_entrance",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "",
-          "score": 0.63,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3234308884",
-          "name": "Marktplatz (Kaiserstraße U)",
-          "latitude": 49.00966,
-          "longitude": 8.4022596,
-          "address": "Kaiserstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3234308884",
-          "category": "railway",
-          "type": "tram_stop",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "",
-          "score": 0.607,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3234308913",
-          "name": "Marktplatz (Kaiserstraße U)",
-          "latitude": 49.0096898,
-          "longitude": 8.4020536,
-          "address": "Kaiserstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3234308913",
-          "category": "railway",
-          "type": "stop",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "",
-          "score": 0.607,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-9332104960",
-          "name": "Marktplatz (Kaiserstraße U)",
-          "latitude": 49.0096047,
-          "longitude": 8.4030972,
-          "address": "Kaiserstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/9332104960",
-          "category": "railway",
-          "type": "stop",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "",
-          "score": 0.607,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-f792b1d0982e144a",
-          "title": "Science in the Box",
-          "date": "2026-12-02",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/science_in_the_box"
         }
       ]
     },
@@ -26481,22 +26257,28 @@
       ]
     },
     {
-      "key": "venue-c65d1627b77d241cc6cd",
-      "location": "Orgelfabrik Halle",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
+      "key": "venue-c7796d9551bd6b59b0ab",
+      "location": "Orgelfabrik Durlach",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
       "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
       "place": {
-        "id": "osm-node-12458900144",
-        "name": "Orgelfabrik Durlach",
-        "latitude": 48.9978755,
-        "longitude": 8.4716673,
-        "address": "Karlsruhe-Durlach",
-        "url": "https://www.openstreetmap.org/node/12458900144",
-        "category": "amenity",
-        "type": "community_centre"
+        "id": "osm-way-97135212",
+        "name": "Amthausstraße 17",
+        "latitude": 48.9979953,
+        "longitude": 8.471372,
+        "address": "Amthausstraße 17, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/97135212",
+        "category": "building",
+        "type": "apartments",
+        "city": "Karlsruhe",
+        "district": "Durlach",
+        "locality": "Alt-Durlach",
+        "street": "Amthausstraße",
+        "houseNumber": "17",
+        "outsideContext": false
       },
       "candidates": [
         {
@@ -26513,7 +26295,7 @@
           "locality": "Alt-Durlach",
           "street": "Amthausstraße",
           "houseNumber": "17",
-          "score": 0.235,
+          "score": 0.143,
           "exact": true,
           "outsideContext": false
         }
@@ -26526,7 +26308,7 @@
           "city": "Karlsruhe",
           "postalCode": "76227",
           "address": "Amthausstraße 17, 76227 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/artvent24_im_jahr2026n"
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/are_women_people-1"
         }
       ],
       "organizer": "",
@@ -26539,10 +26321,10 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-184337716d158d0c",
-          "title": "Abfahrten von Durlach",
-          "date": "2026-12-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/abfahrten_von_durlach"
+          "id": "karlsruhe-ff00766a5459dbdf",
+          "title": "Are Women People?",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/are_women_people-1"
         }
       ]
     },
@@ -30955,78 +30737,6 @@
       ]
     },
     {
-      "key": "venue-48dbd1ab7f8503a54ca8",
-      "location": "Werkraum Karlsruhe e.V.",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-7728635798",
-        "name": "Werkraum Karlsruhe e.V.",
-        "latitude": 49.0061346,
-        "longitude": 8.4293608,
-        "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/7728635798",
-        "category": "amenity",
-        "type": "theatre",
-        "city": "Karlsruhe",
-        "district": "Oststadt",
-        "locality": "Kreativpark Alter Schlachthof",
-        "street": "Alter Schlachthof",
-        "houseNumber": "1a",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-7728635798",
-          "name": "Werkraum Karlsruhe e.V.",
-          "latitude": 49.0061346,
-          "longitude": 8.4293608,
-          "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7728635798",
-          "category": "amenity",
-          "type": "theatre",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Kreativpark Alter Schlachthof",
-          "street": "Alter Schlachthof",
-          "houseNumber": "1a",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Alter Schlachthof 1a",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-9019fa6fff01a78f",
-          "title": "WIE DAS KUSCHELN ERFUNDEN WURDE",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde"
-        }
-      ]
-    },
-    {
       "key": "venue-7f9f0ed479744ab6ded4",
       "location": "Wochenmarkt Rüppurr",
       "scope": "karlsruhe",
@@ -31406,78 +31116,6 @@
           "title": "Singer Club Feierabendchor",
           "date": "2026-12-07",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/singer_club_feierabendchor-30"
-        }
-      ]
-    },
-    {
-      "key": "venue-a49a2c313364d4be2ccb",
-      "location": "Zoologischer Stadtgarten",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-relation-3253169",
-        "name": "Nancyhalle",
-        "latitude": 49.0017172,
-        "longitude": 8.4000128,
-        "address": "Festplatz 7, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/relation/3253169",
-        "category": "building",
-        "type": "civic",
-        "city": "Karlsruhe",
-        "district": "Südweststadt",
-        "locality": "Südweststadt Östlicher Teil",
-        "street": "Festplatz",
-        "houseNumber": "7",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-relation-3253169",
-          "name": "Nancyhalle",
-          "latitude": 49.0017172,
-          "longitude": 8.4000128,
-          "address": "Festplatz 7, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/3253169",
-          "category": "building",
-          "type": "civic",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Südweststadt Östlicher Teil",
-          "street": "Festplatz",
-          "houseNumber": "7",
-          "score": 0.118,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Festplatz 7",
-          "city": "Karlsruhe",
-          "postalCode": "76137",
-          "address": "Festplatz 7, 76137 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/karlsruhe_mit_anderen_augen_entdecken-1"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-d9cb39f173858c76",
-          "title": "Karlsruhe mit anderen Augen entdecken: Unterwegs mit Juliana Molnar",
-          "date": "2026-12-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/karlsruhe_mit_anderen_augen_entdecken-1"
         }
       ]
     },
@@ -31952,6 +31590,59 @@
           "title": "Adventskonzert",
           "date": "2026-12-12",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/"
+        }
+      ]
+    },
+    {
+      "key": "venue-becf76c2fff6b84b2a41",
+      "location": "vor dem Ex-Reisezentrum/Hbf-Halle",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-2889922863",
+        "name": "Hauptbahnhof Karlsruhe, Eingang zur Bahnhofshalle",
+        "address": "Bahnhofplatz 1a, 76137 Karlsruhe",
+        "latitude": 48.9942104,
+        "longitude": 8.4003785,
+        "url": "https://www.openstreetmap.org/node/2889922863",
+        "category": "railway",
+        "type": "train_station_entrance"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-1447812835",
+          "name": "Liebesbrunnen vor dem Durlacher Rathaus",
+          "latitude": 48.9990799,
+          "longitude": 8.4715291,
+          "address": "Karlsruhe-Durlach",
+          "url": "https://www.openstreetmap.org/node/1447812835",
+          "category": "amenity",
+          "type": "fountain",
+          "score": 0.389,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-762bbcad65177a13",
+          "title": "Adventsfahrt mit der Straßenbahn (mit Glühwein, Punsch und Lebkuchen)",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/adventsfahrt_mit_der_straenbahn_mit-1"
         }
       ]
     },
