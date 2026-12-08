@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:16:32+00:00",
+  "generatedAt": "2026-12-08T02:09:57+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 440,
+    "venues": 434,
     "venueStatuses": {
       "missing": 7,
-      "review": 67,
+      "review": 66,
       "queued": 7,
       "online": 2,
-      "excluded": 10,
-      "resolved": 347
+      "excluded": 9,
+      "resolved": 343
     },
-    "upcomingEvents": 1488,
+    "upcomingEvents": 1476,
     "eventStatuses": {
-      "resolved": 1235,
+      "resolved": 1225,
       "queued": 15,
-      "review": 112,
-      "excluded": 11,
+      "excluded": 10,
       "online": 3,
-      "missing": 112
+      "missing": 112,
+      "review": 111
     }
   },
   "lookup": {
-    "requested": 2,
+    "requested": 0,
     "failures": []
   },
   "rows": [
@@ -3591,55 +3591,6 @@
       ]
     },
     {
-      "key": "venue-190ecad7f29bf5f49d77",
-      "location": "Weingarten, Turmbergschule, Küche",
-      "scope": "weingarten",
-      "scopeLabel": "Weingarten (Baden)",
-      "status": "review",
-      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-way-180619874",
-          "name": "Turmbergschule",
-          "latitude": 49.0507645,
-          "longitude": 8.530305,
-          "address": "Friedrich-Wilhelm-Straße, 76356 Weingarten",
-          "url": "https://www.openstreetmap.org/way/180619874",
-          "category": "amenity",
-          "type": "school",
-          "city": "Weingarten",
-          "district": "Waldbrücke",
-          "locality": "",
-          "street": "Friedrich-Wilhelm-Straße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "vhs-karlsruhe-land-weingarten"
-      ],
-      "sources": [
-        "vhs Karlsruhe Land · Außenstelle Weingarten"
-      ],
-      "examples": [
-        {
-          "id": "vhs-karlsruhe-land-weingarten-M305H665WN",
-          "title": "Die syrische KücheZauber des Orients",
-          "date": "2026-12-07",
-          "url": "https://www.vhs-karlsruhe-land.de/programm/gesundheit-ernaehrung/kw/bereich/kursdetails/kurs/M305H665WN/kursname/Die syrische Kueche - Zauber des Orients/kategorie-id/7"
-        }
-      ]
-    },
-    {
       "key": "venue-8d9d1734dde46c14b120",
       "location": "ZKM Pavillon",
       "scope": "karlsruhe",
@@ -3674,36 +3625,6 @@
           "title": "Gurbet Tracks",
           "date": "2026-12-18",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/gurbet_tracks"
-        }
-      ]
-    },
-    {
-      "key": "venue-4839128fd7854e5fa686",
-      "location": "Zu Hause",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "excluded",
-      "reason": "Das ökumenische Hausgebet wird zu Hause gefeiert.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "eki-groetzingen"
-      ],
-      "sources": [
-        "Evangelische Kirche Grötzingen"
-      ],
-      "examples": [
-        {
-          "id": "eki-groetzingen-1101430-2026-12-07-1930",
-          "title": "Ökumenisches Hausgebet",
-          "date": "2026-12-07",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101430-oekumenisches-hausgebet/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -6666,68 +6587,102 @@
       ]
     },
     {
-      "key": "venue-315f6dd2ee828bd892f8",
-      "location": "Bürgersaal Rathaus Weingarten (Baden)",
-      "scope": "weingarten",
-      "scopeLabel": "Weingarten (Baden)",
+      "key": "venue-7044b3df855d408a4393",
+      "location": "Hochschule für Musik, Velte-Saal",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
       "status": "resolved",
       "reason": "Einmalig bestätigte Zuordnung.",
       "method": "reviewed",
       "place": {
-        "id": "osm-node-1908928695",
-        "name": "Rathaus Weingarten",
-        "latitude": 49.0519026,
-        "longitude": 8.5315551,
-        "address": "Marktplatz 2, 76356 Weingarten",
-        "url": "https://www.openstreetmap.org/node/1908928695",
+        "id": "osm-way-258679943",
+        "name": "Hochschule für Musik Karlsruhe",
+        "latitude": 49.0045681,
+        "longitude": 8.4265554,
+        "address": "Schlachthausstraße, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/258679943",
         "category": "amenity",
-        "type": "townhall",
-        "street": "Marktplatz",
-        "houseNumber": "2"
+        "type": "university",
+        "street": "Schlachthausstraße",
+        "houseNumber": "",
+        "outsideContext": false
       },
       "candidates": [
         {
-          "id": "osm-node-12784321055",
-          "name": "Weingarten Rathaus",
-          "latitude": 49.0526814,
-          "longitude": 8.5312093,
-          "address": "Bruchsaler Straße, 76356 Weingarten",
-          "url": "https://www.openstreetmap.org/node/12784321055",
-          "category": "highway",
-          "type": "bus_stop",
-          "street": "Bruchsaler Straße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1908928695",
-          "name": "Rathaus Weingarten",
-          "latitude": 49.0519026,
-          "longitude": 8.5315551,
-          "address": "Marktplatz 2, 76356 Weingarten",
-          "url": "https://www.openstreetmap.org/node/1908928695",
+          "id": "osm-way-258679943",
+          "name": "Hochschule für Musik Karlsruhe",
+          "latitude": 49.0045681,
+          "longitude": 8.4265554,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/258679943",
           "category": "amenity",
-          "type": "townhall",
-          "street": "Marktplatz",
-          "houseNumber": "2",
+          "type": "university",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-relation-7011483",
+          "name": "Hochschule Karlsruhe",
+          "latitude": 49.0164075,
+          "longitude": 8.3908688,
+          "address": "Moltkestraße 30, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/relation/7011483",
+          "category": "amenity",
+          "type": "school",
+          "city": "Karlsruhe",
+          "district": "Weststadt",
+          "locality": "Weststadt Mittlerer Teil",
+          "street": "Moltkestraße",
+          "houseNumber": "30",
           "score": 0.93,
           "exact": false,
           "outsideContext": false
         },
         {
-          "id": "osm-node-4365847884",
-          "name": "DLRG Wache OG Weingarten (Baden)",
-          "latitude": 49.0712223,
-          "longitude": 8.524831,
-          "address": "Am Baggersee, 76356 Weingarten",
-          "url": "https://www.openstreetmap.org/node/4365847884",
-          "category": "emergency",
-          "type": "lifeguard",
-          "street": "Am Baggersee",
+          "id": "osm-node-1828938324",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.0036286,
+          "longitude": 8.4278537,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1828938324",
+          "category": "railway",
+          "type": "stop",
+          "street": "Schlachthausstraße",
           "houseNumber": "",
-          "score": 0.465,
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1828938325",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.003645,
+          "longitude": 8.4268782,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1828938325",
+          "category": "railway",
+          "type": "stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3111073167",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.0036387,
+          "longitude": 8.4274462,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3111073167",
+          "category": "railway",
+          "type": "tram_stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
           "exact": false,
           "outsideContext": false
         }
@@ -6738,35 +6693,35 @@
       "organizer": "",
       "sourceContext": null,
       "sourceIds": [
-        "weingarten"
+        "karlsruhe"
       ],
       "sources": [
-        "Gemeinde Weingarten (Baden)"
+        "Stadt Karlsruhe"
       ],
       "examples": [
         {
-          "id": "weingarten-750-2026-12-07-1830",
-          "title": "Öffentliche Sitzung: Technischer Ausschuss",
-          "date": "2026-12-07",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/750/oeffentliche-sitzung-technischer-ausschuss"
+          "id": "karlsruhe-b1f5cea965ee6855",
+          "title": "PRIMA Abend Klavier",
+          "date": "2026-12-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_klavier-6"
         },
         {
-          "id": "weingarten-751-2026-12-08-1830",
-          "title": "Öffentliche Sitzung: Verwaltungsausschuss",
-          "date": "2026-12-08",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/751/oeffentliche-sitzung-verwaltungsausschuss"
+          "id": "karlsruhe-fc5da63110d41e96",
+          "title": "PRIMA Abend Bläserkammermusik",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_blaserkammermusik"
         },
         {
-          "id": "weingarten-752-2026-12-14-1800",
-          "title": "Öffentliche Sitzung: Gemeinderat",
+          "id": "karlsruhe-9e56a108f0ca0c16",
+          "title": "PRIMA Abend Gesang",
+          "date": "2026-12-11",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_gesang"
+        },
+        {
+          "id": "karlsruhe-d5e6fb676638f691",
+          "title": "PRIMA Abend Kontrabass",
           "date": "2026-12-14",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/752/oeffentliche-sitzung-gemeinderat"
-        },
-        {
-          "id": "weingarten-753-2026-12-15-1830",
-          "title": "Öffentliche Sitzung: Gemeinderat",
-          "date": "2026-12-15",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/753/oeffentliche-sitzung-gemeinderat"
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_kontrabass"
         }
       ]
     },
@@ -7049,178 +7004,68 @@
       ]
     },
     {
-      "key": "venue-afd2712fc8173d394c08",
-      "location": "Wössinger Hof, Walzbachtal",
-      "scope": "walzbachtal",
-      "scopeLabel": "Walzbachtal",
-      "status": "resolved",
-      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
-      "method": "publisher",
-      "place": {
-        "id": "walzbachtal-address-990",
-        "name": "Wössinger Hof",
-        "address": "Wössinger Straße  27, 75045 Walzbachtal",
-        "latitude": 49.010641252336,
-        "longitude": 8.6109745502472,
-        "url": "https://www.walzbachtal.de/adresse/Woessinger-Hof-address990",
-        "eventUrl": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment5675",
-        "category": "publisher",
-        "type": "venue",
-        "provenance": "publisher",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "walzbachtal-address-990",
-          "name": "Wössinger Hof",
-          "address": "Wössinger Straße  27, 75045 Walzbachtal",
-          "latitude": 49.010641252336,
-          "longitude": 8.6109745502472,
-          "url": "https://www.walzbachtal.de/adresse/Woessinger-Hof-address990",
-          "eventUrl": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment5675",
-          "category": "publisher",
-          "type": "venue",
-          "provenance": "publisher",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 8,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "walzbachtal"
-      ],
-      "sources": [
-        "Walzbachtal · Jöhlingen und Wössingen"
-      ],
-      "examples": [
-        {
-          "id": "walzbachtal-6189-2026-12-07-1530",
-          "title": "3. Wössinger Adventsmarkt",
-          "date": "2026-12-07",
-          "url": "https://www.walzbachtal.de/veranstaltung/3-Woessinger-Adventsmarkt-event-appointment6189"
-        },
-        {
-          "id": "walzbachtal-6212-2027-01-20-1500",
-          "title": "Café-International",
-          "date": "2027-01-20",
-          "url": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment6212"
-        },
-        {
-          "id": "walzbachtal-6171-2027-02-16-1900",
-          "title": "Informationsabend Asiatische Hornisse",
-          "date": "2027-02-16",
-          "url": "https://www.walzbachtal.de/veranstaltung/Informationsabend-Asiatische-Hornisse-event-appointment6171"
-        },
-        {
-          "id": "walzbachtal-6213-2027-02-17-1500",
-          "title": "Café-International",
-          "date": "2027-02-17",
-          "url": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment6213"
-        }
-      ]
-    },
-    {
-      "key": "venue-7044b3df855d408a4393",
-      "location": "Hochschule für Musik, Velte-Saal",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
+      "key": "venue-315f6dd2ee828bd892f8",
+      "location": "Bürgersaal Rathaus Weingarten (Baden)",
+      "scope": "weingarten",
+      "scopeLabel": "Weingarten (Baden)",
       "status": "resolved",
       "reason": "Einmalig bestätigte Zuordnung.",
       "method": "reviewed",
       "place": {
-        "id": "osm-way-258679943",
-        "name": "Hochschule für Musik Karlsruhe",
-        "latitude": 49.0045681,
-        "longitude": 8.4265554,
-        "address": "Schlachthausstraße, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/258679943",
+        "id": "osm-node-1908928695",
+        "name": "Rathaus Weingarten",
+        "latitude": 49.0519026,
+        "longitude": 8.5315551,
+        "address": "Marktplatz 2, 76356 Weingarten",
+        "url": "https://www.openstreetmap.org/node/1908928695",
         "category": "amenity",
-        "type": "university",
-        "street": "Schlachthausstraße",
-        "houseNumber": "",
-        "outsideContext": false
+        "type": "townhall",
+        "street": "Marktplatz",
+        "houseNumber": "2"
       },
       "candidates": [
         {
-          "id": "osm-way-258679943",
-          "name": "Hochschule für Musik Karlsruhe",
-          "latitude": 49.0045681,
-          "longitude": 8.4265554,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/258679943",
-          "category": "amenity",
-          "type": "university",
-          "street": "Schlachthausstraße",
+          "id": "osm-node-12784321055",
+          "name": "Weingarten Rathaus",
+          "latitude": 49.0526814,
+          "longitude": 8.5312093,
+          "address": "Bruchsaler Straße, 76356 Weingarten",
+          "url": "https://www.openstreetmap.org/node/12784321055",
+          "category": "highway",
+          "type": "bus_stop",
+          "street": "Bruchsaler Straße",
           "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-relation-7011483",
-          "name": "Hochschule Karlsruhe",
-          "latitude": 49.0164075,
-          "longitude": 8.3908688,
-          "address": "Moltkestraße 30, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/7011483",
-          "category": "amenity",
-          "type": "school",
-          "city": "Karlsruhe",
-          "district": "Weststadt",
-          "locality": "Weststadt Mittlerer Teil",
-          "street": "Moltkestraße",
-          "houseNumber": "30",
           "score": 0.93,
           "exact": false,
           "outsideContext": false
         },
         {
-          "id": "osm-node-1828938324",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.0036286,
-          "longitude": 8.4278537,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1828938324",
-          "category": "railway",
-          "type": "stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
+          "id": "osm-node-1908928695",
+          "name": "Rathaus Weingarten",
+          "latitude": 49.0519026,
+          "longitude": 8.5315551,
+          "address": "Marktplatz 2, 76356 Weingarten",
+          "url": "https://www.openstreetmap.org/node/1908928695",
+          "category": "amenity",
+          "type": "townhall",
+          "street": "Marktplatz",
+          "houseNumber": "2",
+          "score": 0.93,
           "exact": false,
           "outsideContext": false
         },
         {
-          "id": "osm-node-1828938325",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.003645,
-          "longitude": 8.4268782,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1828938325",
-          "category": "railway",
-          "type": "stop",
-          "street": "Schlachthausstraße",
+          "id": "osm-node-4365847884",
+          "name": "DLRG Wache OG Weingarten (Baden)",
+          "latitude": 49.0712223,
+          "longitude": 8.524831,
+          "address": "Am Baggersee, 76356 Weingarten",
+          "url": "https://www.openstreetmap.org/node/4365847884",
+          "category": "emergency",
+          "type": "lifeguard",
+          "street": "Am Baggersee",
           "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3111073167",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.0036387,
-          "longitude": 8.4274462,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3111073167",
-          "category": "railway",
-          "type": "tram_stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
+          "score": 0.465,
           "exact": false,
           "outsideContext": false
         }
@@ -7231,35 +7076,35 @@
       "organizer": "",
       "sourceContext": null,
       "sourceIds": [
-        "karlsruhe"
+        "weingarten"
       ],
       "sources": [
-        "Stadt Karlsruhe"
+        "Gemeinde Weingarten (Baden)"
       ],
       "examples": [
         {
-          "id": "karlsruhe-b1f5cea965ee6855",
-          "title": "PRIMA Abend Klavier",
-          "date": "2026-12-09",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_klavier-6"
+          "id": "weingarten-751-2026-12-08-1830",
+          "title": "Öffentliche Sitzung: Verwaltungsausschuss",
+          "date": "2026-12-08",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/751/oeffentliche-sitzung-verwaltungsausschuss"
         },
         {
-          "id": "karlsruhe-fc5da63110d41e96",
-          "title": "PRIMA Abend Bläserkammermusik",
-          "date": "2026-12-10",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_blaserkammermusik"
-        },
-        {
-          "id": "karlsruhe-9e56a108f0ca0c16",
-          "title": "PRIMA Abend Gesang",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_gesang"
-        },
-        {
-          "id": "karlsruhe-d5e6fb676638f691",
-          "title": "PRIMA Abend Kontrabass",
+          "id": "weingarten-752-2026-12-14-1800",
+          "title": "Öffentliche Sitzung: Gemeinderat",
           "date": "2026-12-14",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_kontrabass"
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/752/oeffentliche-sitzung-gemeinderat"
+        },
+        {
+          "id": "weingarten-753-2026-12-15-1830",
+          "title": "Öffentliche Sitzung: Gemeinderat",
+          "date": "2026-12-15",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/753/oeffentliche-sitzung-gemeinderat"
+        },
+        {
+          "id": "weingarten-1052-2027-01-18-1830",
+          "title": "Öffentliche Sitzung: Technischer Ausschuss",
+          "date": "2027-01-18",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1052/oeffentliche-sitzung-technischer-ausschuss"
         }
       ]
     },
@@ -7336,141 +7181,6 @@
           "title": "Feier der Tauferneuerung",
           "date": "2027-04-10",
           "url": "https://www.walzbachtal.de/veranstaltung/Feier-der-Tauferneuerung-event-appointment5872"
-        }
-      ]
-    },
-    {
-      "key": "venue-8dcf0ab914d42046300a",
-      "location": "Konzerthaus / Kongresszentrum Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-15526557",
-        "name": "Konzerthaus",
-        "latitude": 49.0025569,
-        "longitude": 8.3999343,
-        "address": "Festplatz 9, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/15526557",
-        "category": "amenity",
-        "type": "concert_hall",
-        "street": "Festplatz",
-        "houseNumber": "9"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-1589010441",
-          "name": "Konzerthaus",
-          "latitude": 49.0033628,
-          "longitude": 8.399427,
-          "address": "Beiertheimer Allee, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1589010441",
-          "category": "railway",
-          "type": "stop",
-          "street": "Beiertheimer Allee",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1589010447",
-          "name": "Konzerthaus",
-          "latitude": 49.0037707,
-          "longitude": 8.39994,
-          "address": "Beiertheimer Allee, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1589010447",
-          "category": "railway",
-          "type": "stop",
-          "street": "Beiertheimer Allee",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1743183719",
-          "name": "Kongresszentrum",
-          "latitude": 49.0038047,
-          "longitude": 8.4040211,
-          "address": "Baumeisterstraße, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1743183719",
-          "category": "railway",
-          "type": "stop",
-          "street": "Baumeisterstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1743183720",
-          "name": "Kongresszentrum",
-          "latitude": 49.0038388,
-          "longitude": 8.4038511,
-          "address": "Baumeisterstraße, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1743183720",
-          "category": "railway",
-          "type": "stop",
-          "street": "Baumeisterstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-147603975",
-          "name": "Konzerthaus",
-          "latitude": 49.00351,
-          "longitude": 8.3997798,
-          "address": "76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/147603975",
-          "category": "highway",
-          "type": "path",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 7,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-3669b76449063618",
-          "title": "Kinderballett \"Nussknacker\"",
-          "date": "2026-12-08",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/kinderballett_nussknacker"
-        },
-        {
-          "id": "karlsruhe-28a358e9708d1ed0",
-          "title": "Kinderballett – Der Nussknacker",
-          "date": "2026-12-08",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/kinderballett_der_nussknacker"
-        },
-        {
-          "id": "karlsruhe-30d25d6a0ae75cc4",
-          "title": "Hommage an Ludovico Einaudi",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/hommage_an_ludovico_einaudi"
-        },
-        {
-          "id": "karlsruhe-b271816d2666c811",
-          "title": "Karlsruhe Konzerte 3. Konzert",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/karlsruhe_konzerte_3_konzert"
         }
       ]
     },
@@ -7615,6 +7325,82 @@
           "title": "Hörspiel Workshop mit der Kollektiven Kinder-Kassette",
           "date": "2026-12-12",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/horspiel_workshop_mit_der_kollektiven_kinder_kassette"
+        }
+      ]
+    },
+    {
+      "key": "venue-afd2712fc8173d394c08",
+      "location": "Wössinger Hof, Walzbachtal",
+      "scope": "walzbachtal",
+      "scopeLabel": "Walzbachtal",
+      "status": "resolved",
+      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
+      "method": "publisher",
+      "place": {
+        "id": "walzbachtal-address-990",
+        "name": "Wössinger Hof",
+        "address": "Wössinger Straße  27, 75045 Walzbachtal",
+        "latitude": 49.010641252336,
+        "longitude": 8.6109745502472,
+        "url": "https://www.walzbachtal.de/adresse/Woessinger-Hof-address990",
+        "eventUrl": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment5675",
+        "category": "publisher",
+        "type": "venue",
+        "provenance": "publisher",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "walzbachtal-address-990",
+          "name": "Wössinger Hof",
+          "address": "Wössinger Straße  27, 75045 Walzbachtal",
+          "latitude": 49.010641252336,
+          "longitude": 8.6109745502472,
+          "url": "https://www.walzbachtal.de/adresse/Woessinger-Hof-address990",
+          "eventUrl": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment5675",
+          "category": "publisher",
+          "type": "venue",
+          "provenance": "publisher",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 7,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "walzbachtal"
+      ],
+      "sources": [
+        "Walzbachtal · Jöhlingen und Wössingen"
+      ],
+      "examples": [
+        {
+          "id": "walzbachtal-6212-2027-01-20-1500",
+          "title": "Café-International",
+          "date": "2027-01-20",
+          "url": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment6212"
+        },
+        {
+          "id": "walzbachtal-6171-2027-02-16-1900",
+          "title": "Informationsabend Asiatische Hornisse",
+          "date": "2027-02-16",
+          "url": "https://www.walzbachtal.de/veranstaltung/Informationsabend-Asiatische-Hornisse-event-appointment6171"
+        },
+        {
+          "id": "walzbachtal-6213-2027-02-17-1500",
+          "title": "Café-International",
+          "date": "2027-02-17",
+          "url": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment6213"
+        },
+        {
+          "id": "walzbachtal-6214-2027-03-24-1500",
+          "title": "Café-International",
+          "date": "2027-03-24",
+          "url": "https://www.walzbachtal.de/veranstaltung/Cafe-International-event-appointment6214"
         }
       ]
     },
@@ -7897,40 +7683,99 @@
       ]
     },
     {
-      "key": "venue-7cc2adb6eb6ca2a2730c",
-      "location": "Rathausplatz, Walzbachtal",
-      "scope": "walzbachtal",
-      "scopeLabel": "Walzbachtal",
+      "key": "venue-8dcf0ab914d42046300a",
+      "location": "Konzerthaus / Kongresszentrum Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
       "status": "resolved",
-      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
-      "method": "publisher",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
       "place": {
-        "id": "walzbachtal-address-2831",
-        "name": "Rathausplatz",
-        "address": "Wössinger Str. 26-28, 75045 Walzbachtal",
-        "latitude": 49.01130355,
-        "longitude": 8.6116123192603,
-        "url": "https://www.walzbachtal.de/adresse/Rathausplatz-address2831",
-        "eventUrl": "https://www.walzbachtal.de/veranstaltung/Nikolaus-Lichterfahrt-2026-event-appointment4531",
-        "category": "publisher",
-        "type": "venue",
-        "provenance": "publisher",
-        "outsideContext": false
+        "id": "osm-way-15526557",
+        "name": "Konzerthaus",
+        "latitude": 49.0025569,
+        "longitude": 8.3999343,
+        "address": "Festplatz 9, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/15526557",
+        "category": "amenity",
+        "type": "concert_hall",
+        "street": "Festplatz",
+        "houseNumber": "9"
       },
       "candidates": [
         {
-          "id": "walzbachtal-address-2831",
-          "name": "Rathausplatz",
-          "address": "Wössinger Str. 26-28, 75045 Walzbachtal",
-          "latitude": 49.01130355,
-          "longitude": 8.6116123192603,
-          "url": "https://www.walzbachtal.de/adresse/Rathausplatz-address2831",
-          "eventUrl": "https://www.walzbachtal.de/veranstaltung/Nikolaus-Lichterfahrt-2026-event-appointment4531",
-          "category": "publisher",
-          "type": "venue",
-          "provenance": "publisher",
-          "score": 1.0,
-          "exact": true,
+          "id": "osm-node-1589010441",
+          "name": "Konzerthaus",
+          "latitude": 49.0033628,
+          "longitude": 8.399427,
+          "address": "Beiertheimer Allee, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1589010441",
+          "category": "railway",
+          "type": "stop",
+          "street": "Beiertheimer Allee",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1589010447",
+          "name": "Konzerthaus",
+          "latitude": 49.0037707,
+          "longitude": 8.39994,
+          "address": "Beiertheimer Allee, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1589010447",
+          "category": "railway",
+          "type": "stop",
+          "street": "Beiertheimer Allee",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1743183719",
+          "name": "Kongresszentrum",
+          "latitude": 49.0038047,
+          "longitude": 8.4040211,
+          "address": "Baumeisterstraße, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1743183719",
+          "category": "railway",
+          "type": "stop",
+          "street": "Baumeisterstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1743183720",
+          "name": "Kongresszentrum",
+          "latitude": 49.0038388,
+          "longitude": 8.4038511,
+          "address": "Baumeisterstraße, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1743183720",
+          "category": "railway",
+          "type": "stop",
+          "street": "Baumeisterstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-147603975",
+          "name": "Konzerthaus",
+          "latitude": 49.00351,
+          "longitude": 8.3997798,
+          "address": "76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/147603975",
+          "category": "highway",
+          "type": "path",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
           "outsideContext": false
         }
       ],
@@ -7940,35 +7785,35 @@
       "organizer": "",
       "sourceContext": null,
       "sourceIds": [
-        "walzbachtal"
+        "karlsruhe"
       ],
       "sources": [
-        "Walzbachtal · Jöhlingen und Wössingen"
+        "Stadt Karlsruhe"
       ],
       "examples": [
         {
-          "id": "walzbachtal-4568-2026-12-07-1530",
-          "title": "Genussmarkt Wössingen",
-          "date": "2026-12-07",
-          "url": "https://www.walzbachtal.de/veranstaltung/Genussmarkt-Woessingen-event-appointment4568"
+          "id": "karlsruhe-3669b76449063618",
+          "title": "Kinderballett \"Nussknacker\"",
+          "date": "2026-12-08",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/kinderballett_nussknacker"
         },
         {
-          "id": "walzbachtal-5890-2027-01-09-1411",
-          "title": "Narrenbaumstellen",
-          "date": "2027-01-09",
-          "url": "https://www.walzbachtal.de/veranstaltung/Narrenbaumstellen-event-appointment5890"
+          "id": "karlsruhe-30d25d6a0ae75cc4",
+          "title": "Hommage an Ludovico Einaudi",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/hommage_an_ludovico_einaudi"
         },
         {
-          "id": "walzbachtal-3487-2027-01-24-1130",
-          "title": "Glühweinfest OGV Wössingen in Kooperation mit der Gemeinde",
-          "date": "2027-01-24",
-          "url": "https://www.walzbachtal.de/veranstaltung/Gluehweinfest-OGV-Woessingen-in-Kooperation-mit-der-Gemeinde-event-appointment3487"
+          "id": "karlsruhe-b271816d2666c811",
+          "title": "Karlsruhe Konzerte 3. Konzert",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/karlsruhe_konzerte_3_konzert"
         },
         {
-          "id": "walzbachtal-5716-2027-04-05-1530",
-          "title": "Genussmarkt Wössingen",
-          "date": "2027-04-05",
-          "url": "https://www.walzbachtal.de/veranstaltung/Genussmarkt-Woessingen-event-appointment5716"
+          "id": "karlsruhe-df2e5f3cf0926a02",
+          "title": "Salut Salon Klassik Mix 2026",
+          "date": "2026-12-15",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/salut_salon_klassik_mix2026n"
         }
       ]
     },
@@ -8682,145 +8527,6 @@
       ]
     },
     {
-      "key": "venue-81d2389d84b46a5b820f",
-      "location": "Hochschule für Musik, Genuit-Saal",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Bestätigtes Veranstaltungsgebäude; Kartenpunkt gilt für das Gebäude, nicht den einzelnen Saal.",
-      "method": "building",
-      "place": {
-        "id": "osm-way-258679943",
-        "name": "Hochschule für Musik Karlsruhe",
-        "latitude": 49.0045681,
-        "longitude": 8.4265554,
-        "address": "Schlachthausstraße, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/258679943",
-        "category": "amenity",
-        "type": "university",
-        "street": "Schlachthausstraße",
-        "houseNumber": "",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-258679943",
-          "name": "Hochschule für Musik Karlsruhe",
-          "latitude": 49.0045681,
-          "longitude": 8.4265554,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/258679943",
-          "category": "amenity",
-          "type": "university",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-relation-7011483",
-          "name": "Hochschule Karlsruhe",
-          "latitude": 49.0164075,
-          "longitude": 8.3908688,
-          "address": "Moltkestraße 30, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/7011483",
-          "category": "amenity",
-          "type": "school",
-          "city": "Karlsruhe",
-          "district": "Weststadt",
-          "locality": "Weststadt Mittlerer Teil",
-          "street": "Moltkestraße",
-          "houseNumber": "30",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1828938324",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.0036286,
-          "longitude": 8.4278537,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1828938324",
-          "category": "railway",
-          "type": "stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1828938325",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.003645,
-          "longitude": 8.4268782,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1828938325",
-          "category": "railway",
-          "type": "stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3111073167",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.0036387,
-          "longitude": 8.4274462,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3111073167",
-          "category": "railway",
-          "type": "tram_stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 5,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-f34bff429862765f",
-          "title": "PRIMA Abend Klavier",
-          "date": "2026-12-07",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_klavier-5"
-        },
-        {
-          "id": "karlsruhe-72bccc3321048a2d",
-          "title": "PRIMA Abend Bach und die zeitgenössische Musik",
-          "date": "2026-12-08",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_bach_und_die_zeitgenossische_musik"
-        },
-        {
-          "id": "karlsruhe-5243940f27d4faf1",
-          "title": "PRIMA Abend Harfe",
-          "date": "2026-12-14",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_harfe"
-        },
-        {
-          "id": "karlsruhe-3f59499c6a7b891c",
-          "title": "PRIMA Abend Flöte",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_flote"
-        }
-      ]
-    },
-    {
       "key": "venue-199f1400be86a27d1f78",
       "location": "Kabarett in der Orgelfabrik - die Spiegelfechter",
       "scope": "karlsruhe",
@@ -8962,141 +8668,78 @@
       ]
     },
     {
-      "key": "venue-78defb2823c4adeb7f63",
-      "location": "Marktplatz Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
+      "key": "venue-7cc2adb6eb6ca2a2730c",
+      "location": "Rathausplatz, Walzbachtal",
+      "scope": "walzbachtal",
+      "scopeLabel": "Walzbachtal",
       "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
+      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
+      "method": "publisher",
       "place": {
-        "id": "osm-way-743665089",
-        "name": "Marktplatz",
-        "latitude": 49.0089484,
-        "longitude": 8.4038789,
-        "address": "Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/743665089",
-        "category": "place",
-        "type": "square",
-        "street": "",
-        "houseNumber": ""
+        "id": "walzbachtal-address-2831",
+        "name": "Rathausplatz",
+        "address": "Wössinger Str. 26-28, 75045 Walzbachtal",
+        "latitude": 49.01130355,
+        "longitude": 8.6116123192603,
+        "url": "https://www.walzbachtal.de/adresse/Rathausplatz-address2831",
+        "eventUrl": "https://www.walzbachtal.de/veranstaltung/Nikolaus-Lichterfahrt-2026-event-appointment4531",
+        "category": "publisher",
+        "type": "venue",
+        "provenance": "publisher",
+        "outsideContext": false
       },
       "candidates": [
         {
-          "id": "osm-way-103361548",
-          "name": "Marktplatz",
-          "latitude": 48.9989945,
-          "longitude": 8.4714667,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/103361548",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
+          "id": "walzbachtal-address-2831",
+          "name": "Rathausplatz",
+          "address": "Wössinger Str. 26-28, 75045 Walzbachtal",
+          "latitude": 49.01130355,
+          "longitude": 8.6116123192603,
+          "url": "https://www.walzbachtal.de/adresse/Rathausplatz-address2831",
+          "eventUrl": "https://www.walzbachtal.de/veranstaltung/Nikolaus-Lichterfahrt-2026-event-appointment4531",
+          "category": "publisher",
+          "type": "venue",
+          "provenance": "publisher",
           "score": 1.0,
           "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-131567352",
-          "name": "Marktplatz",
-          "latitude": 48.9990209,
-          "longitude": 8.4714949,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/131567352",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-743665089",
-          "name": "Marktplatz",
-          "latitude": 49.0089484,
-          "longitude": 8.4038789,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/743665089",
-          "category": "place",
-          "type": "square",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "",
-          "street": "",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-248908453",
-          "name": "Marktplatz",
-          "latitude": 48.9146659,
-          "longitude": 8.5065798,
-          "address": "Karlsbad-Langensteinbach",
-          "url": "https://www.openstreetmap.org/way/248908453",
-          "category": "highway",
-          "type": "pedestrian",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        },
-        {
-          "id": "osm-node-11570863329",
-          "name": "Marktplatz (Pyramide)",
-          "latitude": 49.0091102,
-          "longitude": 8.4038425,
-          "address": "Zähringerstraße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/11570863329",
-          "category": "highway",
-          "type": "elevator",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Zähringerstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
           "outsideContext": false
         }
       ],
       "eventCount": 5,
-      "reviewNote": "Originalquelle nennt Marktplatz, 76133 Karlsruhe. Noch keinen eindeutigen passenden Kartenpunkt bestätigt. Beleg: https://kalender.karlsruhe.de/db/termine/stadtleben/karlsruher_christkindlesmarkt",
+      "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
       "sourceContext": null,
       "sourceIds": [
-        "karlsruhe"
+        "walzbachtal"
       ],
       "sources": [
-        "Stadt Karlsruhe"
+        "Walzbachtal · Jöhlingen und Wössingen"
       ],
       "examples": [
         {
-          "id": "karlsruhe-d384daea82fa982b",
-          "title": "Blumenmarkt",
-          "date": "2025-11-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/blumenmarkt"
+          "id": "walzbachtal-5890-2027-01-09-1411",
+          "title": "Narrenbaumstellen",
+          "date": "2027-01-09",
+          "url": "https://www.walzbachtal.de/veranstaltung/Narrenbaumstellen-event-appointment5890"
         },
         {
-          "id": "karlsruhe-77ae02033b85a4ab",
-          "title": "Pyramidenmarkt",
-          "date": "2025-11-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/pyramidenmarkt"
+          "id": "walzbachtal-3487-2027-01-24-1130",
+          "title": "Glühweinfest OGV Wössingen in Kooperation mit der Gemeinde",
+          "date": "2027-01-24",
+          "url": "https://www.walzbachtal.de/veranstaltung/Gluehweinfest-OGV-Woessingen-in-Kooperation-mit-der-Gemeinde-event-appointment3487"
         },
         {
-          "id": "karlsruhe-710e49a57e3810bf",
-          "title": "Karlsruher Christkindlesmarkt",
-          "date": "2026-11-23",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/karlsruher_christkindlesmarkt"
+          "id": "walzbachtal-5716-2027-04-05-1530",
+          "title": "Genussmarkt Wössingen",
+          "date": "2027-04-05",
+          "url": "https://www.walzbachtal.de/veranstaltung/Genussmarkt-Woessingen-event-appointment5716"
         },
         {
-          "id": "karlsruhe-21fc1e79257a7b50",
-          "title": "Stadtrundfahrt mit der Tram von Karlsruhe nach Durlach",
-          "date": "2026-12-01",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/stadtrundfahrt_mit_der_tram_von_karlsruhe_nach_durlach"
+          "id": "walzbachtal-5717-2027-06-07-1530",
+          "title": "Genussmarkt Wössingen",
+          "date": "2027-06-07",
+          "url": "https://www.walzbachtal.de/veranstaltung/Genussmarkt-Woessingen-event-appointment5717"
         }
       ]
     },
@@ -9894,6 +9537,145 @@
       ]
     },
     {
+      "key": "venue-81d2389d84b46a5b820f",
+      "location": "Hochschule für Musik, Genuit-Saal",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Bestätigtes Veranstaltungsgebäude; Kartenpunkt gilt für das Gebäude, nicht den einzelnen Saal.",
+      "method": "building",
+      "place": {
+        "id": "osm-way-258679943",
+        "name": "Hochschule für Musik Karlsruhe",
+        "latitude": 49.0045681,
+        "longitude": 8.4265554,
+        "address": "Schlachthausstraße, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/258679943",
+        "category": "amenity",
+        "type": "university",
+        "street": "Schlachthausstraße",
+        "houseNumber": "",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-258679943",
+          "name": "Hochschule für Musik Karlsruhe",
+          "latitude": 49.0045681,
+          "longitude": 8.4265554,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/258679943",
+          "category": "amenity",
+          "type": "university",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-relation-7011483",
+          "name": "Hochschule Karlsruhe",
+          "latitude": 49.0164075,
+          "longitude": 8.3908688,
+          "address": "Moltkestraße 30, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/relation/7011483",
+          "category": "amenity",
+          "type": "school",
+          "city": "Karlsruhe",
+          "district": "Weststadt",
+          "locality": "Weststadt Mittlerer Teil",
+          "street": "Moltkestraße",
+          "houseNumber": "30",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1828938324",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.0036286,
+          "longitude": 8.4278537,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1828938324",
+          "category": "railway",
+          "type": "stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1828938325",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.003645,
+          "longitude": 8.4268782,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1828938325",
+          "category": "railway",
+          "type": "stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3111073167",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.0036387,
+          "longitude": 8.4274462,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3111073167",
+          "category": "railway",
+          "type": "tram_stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 4,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-72bccc3321048a2d",
+          "title": "PRIMA Abend Bach und die zeitgenössische Musik",
+          "date": "2026-12-08",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_bach_und_die_zeitgenossische_musik"
+        },
+        {
+          "id": "karlsruhe-5243940f27d4faf1",
+          "title": "PRIMA Abend Harfe",
+          "date": "2026-12-14",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_harfe"
+        },
+        {
+          "id": "karlsruhe-3f59499c6a7b891c",
+          "title": "PRIMA Abend Flöte",
+          "date": "2026-12-18",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_flote"
+        },
+        {
+          "id": "karlsruhe-47f066cad41381a9",
+          "title": "PRIMA Matinee Violine",
+          "date": "2026-12-19",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_matinee_violine"
+        }
+      ]
+    },
+    {
       "key": "venue-e7b233fed91e6d980181",
       "location": "Kaiserstraße 47, Kulturküche",
       "scope": "karlsruhe",
@@ -10092,6 +9874,145 @@
           "title": "Genussmarkt Jöhlingen",
           "date": "2027-11-08",
           "url": "https://www.walzbachtal.de/veranstaltung/Genussmarkt-Joehlingen-event-appointment5722"
+        }
+      ]
+    },
+    {
+      "key": "venue-78defb2823c4adeb7f63",
+      "location": "Marktplatz Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-743665089",
+        "name": "Marktplatz",
+        "latitude": 49.0089484,
+        "longitude": 8.4038789,
+        "address": "Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/743665089",
+        "category": "place",
+        "type": "square",
+        "street": "",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-way-103361548",
+          "name": "Marktplatz",
+          "latitude": 48.9989945,
+          "longitude": 8.4714667,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/103361548",
+          "category": "highway",
+          "type": "pedestrian",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-131567352",
+          "name": "Marktplatz",
+          "latitude": 48.9990209,
+          "longitude": 8.4714949,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/131567352",
+          "category": "highway",
+          "type": "pedestrian",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-743665089",
+          "name": "Marktplatz",
+          "latitude": 49.0089484,
+          "longitude": 8.4038789,
+          "address": "Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/743665089",
+          "category": "place",
+          "type": "square",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-248908453",
+          "name": "Marktplatz",
+          "latitude": 48.9146659,
+          "longitude": 8.5065798,
+          "address": "Karlsbad-Langensteinbach",
+          "url": "https://www.openstreetmap.org/way/248908453",
+          "category": "highway",
+          "type": "pedestrian",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        },
+        {
+          "id": "osm-node-11570863329",
+          "name": "Marktplatz (Pyramide)",
+          "latitude": 49.0091102,
+          "longitude": 8.4038425,
+          "address": "Zähringerstraße, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/11570863329",
+          "category": "highway",
+          "type": "elevator",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Zähringerstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 4,
+      "reviewNote": "Originalquelle nennt Marktplatz, 76133 Karlsruhe. Noch keinen eindeutigen passenden Kartenpunkt bestätigt. Beleg: https://kalender.karlsruhe.de/db/termine/stadtleben/karlsruher_christkindlesmarkt",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-d384daea82fa982b",
+          "title": "Blumenmarkt",
+          "date": "2025-11-19",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/blumenmarkt"
+        },
+        {
+          "id": "karlsruhe-77ae02033b85a4ab",
+          "title": "Pyramidenmarkt",
+          "date": "2025-11-19",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/pyramidenmarkt"
+        },
+        {
+          "id": "karlsruhe-710e49a57e3810bf",
+          "title": "Karlsruher Christkindlesmarkt",
+          "date": "2026-11-23",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/karlsruher_christkindlesmarkt"
+        },
+        {
+          "id": "karlsruhe-21fc1e79257a7b50",
+          "title": "Stadtrundfahrt mit der Tram von Karlsruhe nach Durlach",
+          "date": "2026-12-01",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/stadtrundfahrt_mit_der_tram_von_karlsruhe_nach_durlach"
         }
       ]
     },
@@ -11524,126 +11445,6 @@
           "title": "Musikalische Sternstunde für Klein und Groß",
           "date": "2026-12-19",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/musikalische_sternstunde_fur_klein_und_gro-1"
-        }
-      ]
-    },
-    {
-      "key": "venue-bf18ccf97052a4e3def7",
-      "location": "Kulturküche Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-674759821",
-        "name": "Kulturküche",
-        "latitude": 49.009085,
-        "longitude": 8.4124929,
-        "address": "Kaiserstraße 47, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/674759821",
-        "category": "amenity",
-        "type": "restaurant",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-Ost",
-        "locality": "Innenstadt-Ost Südwestlicher Teil",
-        "street": "Kaiserstraße",
-        "houseNumber": "47",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-674759821",
-          "name": "Kulturküche",
-          "latitude": 49.009085,
-          "longitude": 8.4124929,
-          "address": "Kaiserstraße 47, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/674759821",
-          "category": "amenity",
-          "type": "restaurant",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "47",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-105026253",
-          "name": "Seilerhäuschen",
-          "latitude": 49.0090696,
-          "longitude": 8.412492,
-          "address": "Kaiserstraße 47, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/105026253",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "47",
-          "score": 0.32,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-286408685",
-          "name": "Kaiserstraße 47",
-          "latitude": 49.0089809,
-          "longitude": 8.4124431,
-          "address": "Kaiserstraße 47, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/286408685",
-          "category": "building",
-          "type": "retail",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "47",
-          "score": 0.296,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Kaiserstraße 47",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Kaiserstraße 47, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/jam_session-17"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-54227e8ddbb98085",
-          "title": "Die Lebensweisen - eine Generation steuert auf die Rente zu",
-          "date": "2026-12-07",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_lebensweisen_eine_generation_steuert-4"
-        },
-        {
-          "id": "karlsruhe-9685db9353470b44",
-          "title": "Mitsingen",
-          "date": "2026-12-10",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/mitsingen-9"
-        },
-        {
-          "id": "karlsruhe-e335e1e9c1a58da7",
-          "title": "Jam-Session",
-          "date": "2026-12-17",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/jam_session-18"
         }
       ]
     },
@@ -14204,133 +14005,6 @@
       ]
     },
     {
-      "key": "venue-f7df6339befee406bdca",
-      "location": "Hochschule für Musik Karlsruhe, CampusOne, Wolfgang-Rihm-Forum",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-258679943",
-        "name": "Hochschule für Musik Karlsruhe",
-        "latitude": 49.0045681,
-        "longitude": 8.4265554,
-        "address": "Schlachthausstraße, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/258679943",
-        "category": "amenity",
-        "type": "university",
-        "street": "Schlachthausstraße",
-        "houseNumber": "",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-258679943",
-          "name": "Hochschule für Musik Karlsruhe",
-          "latitude": 49.0045681,
-          "longitude": 8.4265554,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/258679943",
-          "category": "amenity",
-          "type": "university",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-relation-7011483",
-          "name": "Hochschule Karlsruhe",
-          "latitude": 49.0164075,
-          "longitude": 8.3908688,
-          "address": "Moltkestraße 30, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/7011483",
-          "category": "amenity",
-          "type": "school",
-          "city": "Karlsruhe",
-          "district": "Weststadt",
-          "locality": "Weststadt Mittlerer Teil",
-          "street": "Moltkestraße",
-          "houseNumber": "30",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1828938324",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.0036286,
-          "longitude": 8.4278537,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1828938324",
-          "category": "railway",
-          "type": "stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1828938325",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.003645,
-          "longitude": 8.4268782,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1828938325",
-          "category": "railway",
-          "type": "stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3111073167",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.0036387,
-          "longitude": 8.4274462,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3111073167",
-          "category": "railway",
-          "type": "tram_stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-70a71ec693d92289",
-          "title": "7. Alumni Konzert",
-          "date": "2026-12-07",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/7_alumni_konzert"
-        },
-        {
-          "id": "karlsruhe-a90e1a07db4e206d",
-          "title": "PRIMA Abend SchlagArt",
-          "date": "2026-12-09",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_schlagart"
-        }
-      ]
-    },
-    {
       "key": "venue-e7a3850ff29267d4e751",
       "location": "Jakobus-Theater im Theaterhaus Karlsruhe",
       "scope": "karlsruhe",
@@ -15470,6 +15144,120 @@
           "title": "DER ZERBROCHNE KRUG - Lustspiel von Heinrich von Kleist",
           "date": "2027-03-10",
           "url": "https://www.kulturhalle-remchingen.de/events/kh-va/der-zerbrochne-krug"
+        }
+      ]
+    },
+    {
+      "key": "venue-bf18ccf97052a4e3def7",
+      "location": "Kulturküche Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-674759821",
+        "name": "Kulturküche",
+        "latitude": 49.009085,
+        "longitude": 8.4124929,
+        "address": "Kaiserstraße 47, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/674759821",
+        "category": "amenity",
+        "type": "restaurant",
+        "city": "Karlsruhe",
+        "district": "Innenstadt-Ost",
+        "locality": "Innenstadt-Ost Südwestlicher Teil",
+        "street": "Kaiserstraße",
+        "houseNumber": "47",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-674759821",
+          "name": "Kulturküche",
+          "latitude": 49.009085,
+          "longitude": 8.4124929,
+          "address": "Kaiserstraße 47, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/674759821",
+          "category": "amenity",
+          "type": "restaurant",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kaiserstraße",
+          "houseNumber": "47",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-105026253",
+          "name": "Seilerhäuschen",
+          "latitude": 49.0090696,
+          "longitude": 8.412492,
+          "address": "Kaiserstraße 47, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/105026253",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kaiserstraße",
+          "houseNumber": "47",
+          "score": 0.32,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-286408685",
+          "name": "Kaiserstraße 47",
+          "latitude": 49.0089809,
+          "longitude": 8.4124431,
+          "address": "Kaiserstraße 47, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/286408685",
+          "category": "building",
+          "type": "retail",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kaiserstraße",
+          "houseNumber": "47",
+          "score": 0.296,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Kaiserstraße 47",
+          "city": "Karlsruhe",
+          "postalCode": "76131",
+          "address": "Kaiserstraße 47, 76131 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/jam_session-17"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-9685db9353470b44",
+          "title": "Mitsingen",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/mitsingen-9"
+        },
+        {
+          "id": "karlsruhe-e335e1e9c1a58da7",
+          "title": "Jam-Session",
+          "date": "2026-12-17",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/jam_session-18"
         }
       ]
     },
@@ -16827,6 +16615,156 @@
           "title": "Frau Grashalm kommt: „Leuchtende Zuckerschlösser“",
           "date": "2026-12-14",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/frau_grashalm_kommt_leuchtende_zuckerschlosser"
+        }
+      ]
+    },
+    {
+      "key": "venue-13819f83120215f60478",
+      "location": "Stadtbibliothek Karlsruhe - Stadtteilbibliothek Waldstadt",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-375689534",
+        "name": "Stadtteilbibliothek Waldstadt",
+        "latitude": 49.0353847,
+        "longitude": 8.4441307,
+        "address": "Neisser Straße 12, 76139 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/375689534",
+        "category": "amenity",
+        "type": "library",
+        "city": "Karlsruhe",
+        "district": "Waldstadt",
+        "locality": "Waldstadt Feldlage",
+        "street": "Neisser Straße",
+        "houseNumber": "12",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-375689534",
+          "name": "Stadtteilbibliothek Waldstadt",
+          "latitude": 49.0353847,
+          "longitude": 8.4441307,
+          "address": "Neisser Straße 12, 76139 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/375689534",
+          "category": "amenity",
+          "type": "library",
+          "city": "Karlsruhe",
+          "district": "Waldstadt",
+          "locality": "Waldstadt Feldlage",
+          "street": "Neisser Straße",
+          "houseNumber": "12",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1865967223",
+          "name": "Reiseland",
+          "latitude": 49.0350626,
+          "longitude": 8.4445264,
+          "address": "Neisser Straße 12, 76139 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1865967223",
+          "category": "shop",
+          "type": "travel_agency",
+          "city": "Karlsruhe",
+          "district": "Waldstadt",
+          "locality": "Waldstadt Feldlage",
+          "street": "Neisser Straße",
+          "houseNumber": "12",
+          "score": 0.263,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1865969491",
+          "name": "Friseur Brädle",
+          "latitude": 49.0352096,
+          "longitude": 8.444357,
+          "address": "Neisser Straße 12, 76139 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1865969491",
+          "category": "shop",
+          "type": "hairdresser",
+          "city": "Karlsruhe",
+          "district": "Waldstadt",
+          "locality": "Waldstadt Feldlage",
+          "street": "Neisser Straße",
+          "houseNumber": "12",
+          "score": 0.186,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-832309206",
+          "name": "Volksbank Karlsruhe",
+          "latitude": 49.0352117,
+          "longitude": 8.4448189,
+          "address": "Neisser Straße 12, 76139 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/832309206",
+          "category": "amenity",
+          "type": "bank",
+          "city": "Karlsruhe",
+          "district": "Waldstadt",
+          "locality": "Waldstadt Feldlage",
+          "street": "Neisser Straße",
+          "houseNumber": "12",
+          "score": 0.158,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-832309205",
+          "name": "BBBank",
+          "latitude": 49.0352598,
+          "longitude": 8.4442504,
+          "address": "Neisser Straße 12, 76139 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/832309205",
+          "category": "amenity",
+          "type": "bank",
+          "city": "Karlsruhe",
+          "district": "Waldstadt",
+          "locality": "Waldstadt Feldlage",
+          "street": "Neisser Straße",
+          "houseNumber": "12",
+          "score": 0.114,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Neisser Straße 12",
+          "city": "Karlsruhe",
+          "postalCode": "76139",
+          "address": "Neisser Straße 12, 76139 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_waldstadt-24"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-c264650db88d5775",
+          "title": "VORLESEZEIT in der Waldstadt",
+          "date": "2026-12-14",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_waldstadt-25"
+        },
+        {
+          "id": "karlsruhe-2bda0997f41f4a02",
+          "title": "VORLESEZEIT in der Waldstadt -- ENTFÄLLT --",
+          "date": "2026-12-21",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_waldstadt_entfallt_-3"
         }
       ]
     },
@@ -20131,48 +20069,6 @@
       ]
     },
     {
-      "key": "venue-f6e7970c3c8295c07252",
-      "location": "Feuerwehrhaus, Auerbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-1327035920",
-        "name": "Freiwillige Feuerwehr Karlsbad - Abteilung Auerbach",
-        "latitude": 48.9110367,
-        "longitude": 8.5321094,
-        "address": "Klembachweg 26, 76307 Karlsbad-Auerbach",
-        "url": "https://www.openstreetmap.org/way/1327035920",
-        "category": "amenity",
-        "type": "fire_station",
-        "street": "Klembachweg",
-        "houseNumber": "26",
-        "city": "Karlsbad"
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-973264db-955d-32be-9698-dc0527f0138e",
-          "title": "Nikolausaktion Jugend",
-          "date": "2026-12-07",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12558"
-        }
-      ]
-    },
-    {
       "key": "venue-451f7ce78bb082b28379",
       "location": "Finanzamt Karlsruhe-Durlach",
       "scope": "durlach",
@@ -21573,6 +21469,127 @@
       ]
     },
     {
+      "key": "venue-f7df6339befee406bdca",
+      "location": "Hochschule für Musik Karlsruhe, CampusOne, Wolfgang-Rihm-Forum",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-258679943",
+        "name": "Hochschule für Musik Karlsruhe",
+        "latitude": 49.0045681,
+        "longitude": 8.4265554,
+        "address": "Schlachthausstraße, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/258679943",
+        "category": "amenity",
+        "type": "university",
+        "street": "Schlachthausstraße",
+        "houseNumber": "",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-258679943",
+          "name": "Hochschule für Musik Karlsruhe",
+          "latitude": 49.0045681,
+          "longitude": 8.4265554,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/258679943",
+          "category": "amenity",
+          "type": "university",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-relation-7011483",
+          "name": "Hochschule Karlsruhe",
+          "latitude": 49.0164075,
+          "longitude": 8.3908688,
+          "address": "Moltkestraße 30, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/relation/7011483",
+          "category": "amenity",
+          "type": "school",
+          "city": "Karlsruhe",
+          "district": "Weststadt",
+          "locality": "Weststadt Mittlerer Teil",
+          "street": "Moltkestraße",
+          "houseNumber": "30",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1828938324",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.0036286,
+          "longitude": 8.4278537,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1828938324",
+          "category": "railway",
+          "type": "stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1828938325",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.003645,
+          "longitude": 8.4268782,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1828938325",
+          "category": "railway",
+          "type": "stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3111073167",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.0036387,
+          "longitude": 8.4274462,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3111073167",
+          "category": "railway",
+          "type": "tram_stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-a90e1a07db4e206d",
+          "title": "PRIMA Abend SchlagArt",
+          "date": "2026-12-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/prima_abend_schlagart"
+        }
+      ]
+    },
+    {
       "key": "venue-f771350a0e9b98aecb6c",
       "location": "Hotel-Restaurant \"Zum Lamm\", Nebensaal, Jöhlingen",
       "scope": "joehlingen",
@@ -22763,7 +22780,7 @@
           "id": "durlach-12026-2026-11-25-unknown",
           "title": "Mittelalterlicher Weihnachtsmarkt",
           "date": "2026-11-25",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796639400&cHash=1de185a554b736b920245bf02cd3727a"
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796725800&cHash=68f91795be73c894a82d9bcb029251b2"
         }
       ]
     },
@@ -28451,150 +28468,6 @@
       ]
     },
     {
-      "key": "venue-13819f83120215f60478",
-      "location": "Stadtbibliothek Karlsruhe - Stadtteilbibliothek Waldstadt",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-375689534",
-        "name": "Stadtteilbibliothek Waldstadt",
-        "latitude": 49.0353847,
-        "longitude": 8.4441307,
-        "address": "Neisser Straße 12, 76139 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/375689534",
-        "category": "amenity",
-        "type": "library",
-        "city": "Karlsruhe",
-        "district": "Waldstadt",
-        "locality": "Waldstadt Feldlage",
-        "street": "Neisser Straße",
-        "houseNumber": "12",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-375689534",
-          "name": "Stadtteilbibliothek Waldstadt",
-          "latitude": 49.0353847,
-          "longitude": 8.4441307,
-          "address": "Neisser Straße 12, 76139 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/375689534",
-          "category": "amenity",
-          "type": "library",
-          "city": "Karlsruhe",
-          "district": "Waldstadt",
-          "locality": "Waldstadt Feldlage",
-          "street": "Neisser Straße",
-          "houseNumber": "12",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1865967223",
-          "name": "Reiseland",
-          "latitude": 49.0350626,
-          "longitude": 8.4445264,
-          "address": "Neisser Straße 12, 76139 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1865967223",
-          "category": "shop",
-          "type": "travel_agency",
-          "city": "Karlsruhe",
-          "district": "Waldstadt",
-          "locality": "Waldstadt Feldlage",
-          "street": "Neisser Straße",
-          "houseNumber": "12",
-          "score": 0.263,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1865969491",
-          "name": "Friseur Brädle",
-          "latitude": 49.0352096,
-          "longitude": 8.444357,
-          "address": "Neisser Straße 12, 76139 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1865969491",
-          "category": "shop",
-          "type": "hairdresser",
-          "city": "Karlsruhe",
-          "district": "Waldstadt",
-          "locality": "Waldstadt Feldlage",
-          "street": "Neisser Straße",
-          "houseNumber": "12",
-          "score": 0.186,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-832309206",
-          "name": "Volksbank Karlsruhe",
-          "latitude": 49.0352117,
-          "longitude": 8.4448189,
-          "address": "Neisser Straße 12, 76139 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/832309206",
-          "category": "amenity",
-          "type": "bank",
-          "city": "Karlsruhe",
-          "district": "Waldstadt",
-          "locality": "Waldstadt Feldlage",
-          "street": "Neisser Straße",
-          "houseNumber": "12",
-          "score": 0.158,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-832309205",
-          "name": "BBBank",
-          "latitude": 49.0352598,
-          "longitude": 8.4442504,
-          "address": "Neisser Straße 12, 76139 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/832309205",
-          "category": "amenity",
-          "type": "bank",
-          "city": "Karlsruhe",
-          "district": "Waldstadt",
-          "locality": "Waldstadt Feldlage",
-          "street": "Neisser Straße",
-          "houseNumber": "12",
-          "score": 0.114,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Neisser Straße 12",
-          "city": "Karlsruhe",
-          "postalCode": "76139",
-          "address": "Neisser Straße 12, 76139 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_waldstadt-24"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-c264650db88d5775",
-          "title": "VORLESEZEIT in der Waldstadt",
-          "date": "2026-12-14",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_waldstadt-25"
-        }
-      ]
-    },
-    {
       "key": "venue-c41713fa170d8335f8ff",
       "location": "Stadtmuseum im Prinz-Max-Palais",
       "scope": "karlsruhe",
@@ -28705,78 +28578,6 @@
           "title": "Lost Places in Karlsruhe. Fotografien von Harald Wacker",
           "date": "2026-07-04",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker"
-        }
-      ]
-    },
-    {
-      "key": "venue-61a231266c96c21feca1",
-      "location": "Stadtwerke Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-relation-1688556",
-        "name": "Stadtwerke Karlsruhe",
-        "latitude": 49.0078526,
-        "longitude": 8.3426416,
-        "address": "Daxlander Straße 72, 76185 Karlsruhe",
-        "url": "https://www.openstreetmap.org/relation/1688556",
-        "category": "building",
-        "type": "office",
-        "city": "Karlsruhe",
-        "district": "Mühlburg",
-        "locality": "Rheinhafen",
-        "street": "Daxlander Straße",
-        "houseNumber": "72",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-relation-1688556",
-          "name": "Stadtwerke Karlsruhe",
-          "latitude": 49.0078526,
-          "longitude": 8.3426416,
-          "address": "Daxlander Straße 72, 76185 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/1688556",
-          "category": "building",
-          "type": "office",
-          "city": "Karlsruhe",
-          "district": "Mühlburg",
-          "locality": "Rheinhafen",
-          "street": "Daxlander Straße",
-          "houseNumber": "72",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Daxlander Str. 72",
-          "city": "Karlsruhe",
-          "postalCode": "76185",
-          "address": "Daxlander Str. 72, 76185 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/resilienz_der_energieversorgung"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-ee4522ad4cb7fe76",
-          "title": "Resilienz der Energieversorgung",
-          "date": "2026-12-07",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/resilienz_der_energieversorgung"
         }
       ]
     },
@@ -30954,95 +30755,6 @@
       ]
     },
     {
-      "key": "venue-e616b55a6b9af33c7d8f",
-      "location": "Ziegler Saal Restaurant Akropolis",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-3708646405",
-        "name": "Akropolis",
-        "latitude": 49.0038686,
-        "longitude": 8.4064461,
-        "address": "Baumeisterstraße 18, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/3708646405",
-        "category": "amenity",
-        "type": "restaurant",
-        "city": "Karlsruhe",
-        "district": "Südstadt",
-        "locality": "Südstadt Nördlicher Teil",
-        "street": "Baumeisterstraße",
-        "houseNumber": "18"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-3708646405",
-          "name": "Akropolis",
-          "latitude": 49.0038686,
-          "longitude": 8.4064461,
-          "address": "Baumeisterstraße 18, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3708646405",
-          "category": "amenity",
-          "type": "restaurant",
-          "city": "Karlsruhe",
-          "district": "Südstadt",
-          "locality": "Südstadt Nördlicher Teil",
-          "street": "Baumeisterstraße",
-          "houseNumber": "18",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-99161369",
-          "name": "Baumeisterstraße 18",
-          "latitude": 49.0038793,
-          "longitude": 8.4064414,
-          "address": "Baumeisterstraße 18, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/99161369",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Südstadt",
-          "locality": "Südstadt Nördlicher Teil",
-          "street": "Baumeisterstraße",
-          "houseNumber": "18",
-          "score": 0.302,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Baumeisterstraße 18",
-          "city": "Karlsruhe",
-          "postalCode": "76137",
-          "address": "Baumeisterstraße 18, 76137 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/singer_club_feierabendchor-30"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-13ec66d55bda39c5",
-          "title": "Singer Club Feierabendchor",
-          "date": "2026-12-07",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/singer_club_feierabendchor-30"
-        }
-      ]
-    },
-    {
       "key": "venue-21a666475ff3720af7b8",
       "location": "Zündhütle (Spielplatz) Am Zündhütle 76228 Karlsruhe",
       "scope": "durlach",
@@ -31279,144 +30991,6 @@
           "title": "Bei jedem Wetter: Tag der offenen Tür des Schützenvereins am Vatertag",
           "date": "2027-05-06",
           "url": "https://www.walzbachtal.de/veranstaltung/Bei-jedem-Wetter-Tag-der-offenen-Tuer-des-Schuetzenvereins-am-Vatertag-event-appointment5915"
-        }
-      ]
-    },
-    {
-      "key": "venue-138e45b1a1d14a83025d",
-      "location": "dm dialogicum",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-relation-8012942",
-        "name": "dm-dialogicum",
-        "latitude": 49.0028443,
-        "longitude": 8.4567725,
-        "address": "Am dm-Platz 1, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/relation/8012942",
-        "category": "building",
-        "type": "office",
-        "street": "Am dm-Platz",
-        "houseNumber": "1",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-relation-8012942",
-          "name": "dm-dialogicum",
-          "latitude": 49.0028443,
-          "longitude": 8.4567725,
-          "address": "Am dm-Platz 1, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/8012942",
-          "category": "building",
-          "type": "office",
-          "street": "Am dm-Platz",
-          "houseNumber": "1",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6848347046",
-          "name": "dmTECH GmbH",
-          "latitude": 49.0028311,
-          "longitude": 8.4568922,
-          "address": "Am dm-Platz 1, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6848347046",
-          "category": "office",
-          "type": "company",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "dm-Campus",
-          "street": "Am dm-Platz",
-          "houseNumber": "1",
-          "score": 0.417,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6597207390",
-          "name": "dm-drogerie markt GmbH + Co. KG",
-          "latitude": 49.0030044,
-          "longitude": 8.4556794,
-          "address": "Am dm-Platz 1, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6597207390",
-          "category": "office",
-          "type": "company",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "dm-Campus",
-          "street": "Am dm-Platz",
-          "houseNumber": "1",
-          "score": 0.39,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6848347047",
-          "name": "dm-drogerie markt Verwaltungs-GmbH",
-          "latitude": 49.0029466,
-          "longitude": 8.4560837,
-          "address": "Am dm-Platz 1, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6848347047",
-          "category": "office",
-          "type": "company",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "dm-Campus",
-          "street": "Am dm-Platz",
-          "houseNumber": "1",
-          "score": 0.383,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6848347044",
-          "name": "dm-Vermögensverwaltungsgesellschaft mbH",
-          "latitude": 49.0028889,
-          "longitude": 8.4564879,
-          "address": "Am dm-Platz 1, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6848347044",
-          "category": "office",
-          "type": "company",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "dm-Campus",
-          "street": "Am dm-Platz",
-          "houseNumber": "1",
-          "score": 0.308,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Am dm-Platz 1",
-          "city": "Karlsruhe",
-          "postalCode": "76227",
-          "address": "Am dm-Platz 1, 76227 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/stark_von_innen_selbstbewusstsein_und_selbstfursorge"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-ff78d2c6d859c676",
-          "title": "Nicht privat - Häusliche Gewalt geht uns alle an",
-          "date": "2026-12-07",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/nicht_privat_hausliche_gewalt_geht_uns_alle_an"
         }
       ]
     },
