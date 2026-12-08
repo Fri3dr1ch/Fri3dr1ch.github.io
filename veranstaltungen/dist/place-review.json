@@ -1,36 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:38:13+00:00",
+  "generatedAt": "2026-12-08T21:38:00+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 436,
+    "venues": 435,
     "venueStatuses": {
       "missing": 7,
-      "review": 66,
-      "queued": 10,
+      "review": 67,
+      "queued": 8,
       "online": 2,
       "excluded": 9,
       "resolved": 342
     },
-    "upcomingEvents": 1471,
+    "upcomingEvents": 1470,
     "eventStatuses": {
       "resolved": 1214,
-      "queued": 21,
+      "queued": 19,
       "excluded": 10,
       "online": 3,
       "missing": 112,
-      "review": 111
+      "review": 112
     }
   },
   "lookup": {
-    "requested": 3,
-    "failures": [
-      "TimeoutError: The read operation timed out",
-      "TimeoutError: The read operation timed out"
-    ]
+    "requested": 2,
+    "failures": []
   },
   "rows": [
     {
@@ -1006,16 +1003,16 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-6df9ce892308cf9d",
-          "title": "Sonntagstanz für Senioren",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/sonntagstanz_fur_senioren-1"
-        },
-        {
           "id": "karlsruhe-fd65179929148da0",
           "title": "Sonntagstanz für Senioren",
           "date": "2026-12-20",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/sonntagstanz_fur_senioren"
+        },
+        {
+          "id": "karlsruhe-6df9ce892308cf9d",
+          "title": "Sonntagstanz für Senioren",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/sonntagstanz_fur_senioren-1"
         }
       ]
     },
@@ -1922,33 +1919,77 @@
       "location": "DIFK-Geschäftsstelle, Landratsamt Karlsruhe",
       "scope": "karlsruhe",
       "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Mehrere gleich gut passende Kartenobjekte; Auswahl erforderlich.",
       "method": null,
       "place": null,
       "candidates": [
         {
-          "id": "osm-node-3073822098",
-          "name": "Geschäftsstelle Karlsruher SC",
-          "latitude": 49.0196238,
-          "longitude": 8.4123481,
-          "address": "Adenauerring 17, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3073822098",
-          "category": "office",
-          "type": "club",
+          "id": "osm-way-107108968",
+          "name": "Postgiroamt",
+          "latitude": 49.006037,
+          "longitude": 8.4054197,
+          "address": "Kriegsstraße 100, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/107108968",
+          "category": "building",
+          "type": "office",
           "city": "Karlsruhe",
           "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Nordöstlicher Teil",
-          "street": "Adenauerring",
-          "houseNumber": "17",
-          "score": 0.623,
-          "exact": false,
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kriegsstraße",
+          "houseNumber": "100",
+          "score": 0.279,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1866924740",
+          "name": "alfatraining Bildungszentrum",
+          "latitude": 49.0057752,
+          "longitude": 8.4051039,
+          "address": "Kriegsstraße 100, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1866924740",
+          "category": "office",
+          "type": "company",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kriegsstraße",
+          "houseNumber": "100",
+          "score": 0.233,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3635025293",
+          "name": "Fernuniversität Hagen Campus Karlsruhe",
+          "latitude": 49.0058819,
+          "longitude": 8.4052196,
+          "address": "Kriegsstraße 100, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3635025293",
+          "category": "amenity",
+          "type": "college",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kriegsstraße",
+          "houseNumber": "100",
+          "score": 0.233,
+          "exact": true,
           "outsideContext": false
         }
       ],
       "eventCount": 1,
       "reviewNote": "",
-      "sourceAddresses": [],
+      "sourceAddresses": [
+        {
+          "street": "Kriegsstraße 100",
+          "city": "Karlsruhe",
+          "postalCode": "76133",
+          "address": "Kriegsstraße 100, 76133 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/weihnukka_mit_tatjana_davis_und_alexander_estis"
+        }
+      ],
       "organizer": "",
       "sourceContext": null,
       "sourceIds": [
@@ -2144,44 +2185,6 @@
           "title": "Hähnchenfest",
           "date": "2027-05-01",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2981"
-        }
-      ]
-    },
-    {
-      "key": "venue-053cc52f34eeb83e37ff",
-      "location": "Evang. Lutherkirche Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Durlacher Allee 23",
-          "city": "Karlsruhe-Oststadt",
-          "postalCode": "76131",
-          "address": "Durlacher Allee 23, 76131 Karlsruhe-Oststadt",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/winterkonzert_des_collegium_a_rhythmicum"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-a1c8ae19b4650fc3",
-          "title": "ÁRSTÍÐIR Vetrarsól 2026 – Lutherkirche Karlsruhe",
-          "date": "2026-12-08",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/arstiir_vetrarsol_2026_lutherkirche_karlsruhe"
         }
       ]
     },
@@ -4227,7 +4230,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 39,
+      "eventCount": 38,
       "reviewNote": "Nachprüfung: Kein belastbarer Gebäudepunkt im passenden Veranstaltungsort gefunden. Namensähnliche Treffer an anderen Orten oder für andere Einrichtungen wurden nicht übernommen.",
       "sourceAddresses": [],
       "organizer": "",
@@ -4239,12 +4242,6 @@
         "Evangelische Kirche Grötzingen"
       ],
       "examples": [
-        {
-          "id": "eki-groetzingen-1064318-2026-12-08-2000",
-          "title": "Regenbogenchor",
-          "date": "2026-12-08",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1064318-regenbogenchor/?vt=1&cb-id=118282"
-        },
         {
           "id": "eki-groetzingen-974051-2026-12-10-2000",
           "title": "Kirchenchor",
@@ -4262,6 +4259,12 @@
           "title": "Kirchenchor",
           "date": "2026-12-17",
           "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/974052-kirchenchor/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1064320-2026-12-22-2000",
+          "title": "Regenbogenchor",
+          "date": "2026-12-22",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1064320-regenbogenchor/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -4968,6 +4971,142 @@
       ]
     },
     {
+      "key": "venue-b8364865d038229704ba",
+      "location": "Staatstheater, siehe Beschreibung",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-4058925",
+        "name": "Badisches Staatstheater",
+        "latitude": 49.004712,
+        "longitude": 8.406662,
+        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/4058925",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Hermann-Levi-Platz",
+        "houseNumber": "1",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.807,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3605775457",
+          "name": "Tages- & Abokasse Badisches Staatstheater",
+          "latitude": 49.0051947,
+          "longitude": 8.4042783,
+          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3605775457",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Ettlinger-Tor-Platz",
+          "houseNumber": "1a",
+          "score": 0.708,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 17,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-d7ff931a166412b1",
+          "title": "Das neue Staatstheater – Baustellenführung durch Modul 1",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-1"
+        },
+        {
+          "id": "karlsruhe-5b40ed2958f9baa5",
+          "title": "Karneval der Tiere",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-4"
+        },
+        {
+          "id": "karlsruhe-cec8259f9e87349b",
+          "title": "Karneval der Tiere",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-5"
+        },
+        {
+          "id": "karlsruhe-bf4715238dbb721a",
+          "title": "2. KlangÖffner am Vormittag – Kreideträume (Vorstellungsausfall)",
+          "date": "2026-12-11",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/2_klangoffner_am_vormittag_kreidetraume-1"
+        }
+      ]
+    },
+    {
       "key": "venue-a11102c52347b1f3cedb",
       "location": "Ökumenisches Gemeindezentrum Bergwald, Bergwald",
       "scope": null,
@@ -5086,142 +5225,6 @@
           "title": "Trauercafé",
           "date": "2026-12-17",
           "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/962243-trauercafe/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
-      "key": "venue-b8364865d038229704ba",
-      "location": "Staatstheater, siehe Beschreibung",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-4058925",
-        "name": "Badisches Staatstheater",
-        "latitude": 49.004712,
-        "longitude": 8.406662,
-        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4058925",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Hermann-Levi-Platz",
-        "houseNumber": "1",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.807,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3605775457",
-          "name": "Tages- & Abokasse Badisches Staatstheater",
-          "latitude": 49.0051947,
-          "longitude": 8.4042783,
-          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3605775457",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Ettlinger-Tor-Platz",
-          "houseNumber": "1a",
-          "score": 0.708,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 16,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-d7ff931a166412b1",
-          "title": "Das neue Staatstheater – Baustellenführung durch Modul 1",
-          "date": "2026-12-10",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/das_neue_staatstheater_baustellenfuhrung_durch_modul1n-1"
-        },
-        {
-          "id": "karlsruhe-5b40ed2958f9baa5",
-          "title": "Karneval der Tiere",
-          "date": "2026-12-10",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-4"
-        },
-        {
-          "id": "karlsruhe-cec8259f9e87349b",
-          "title": "Karneval der Tiere",
-          "date": "2026-12-10",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/karneval_der_tiere-5"
-        },
-        {
-          "id": "karlsruhe-bf4715238dbb721a",
-          "title": "2. KlangÖffner am Vormittag – Kreideträume (Vorstellungsausfall)",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/2_klangoffner_am_vormittag_kreidetraume-1"
         }
       ]
     },
