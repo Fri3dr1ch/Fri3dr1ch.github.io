@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:11:30+00:00",
+  "generatedAt": "2026-12-10T00:25:37+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 443,
+    "venues": 439,
     "venueStatuses": {
       "missing": 7,
-      "review": 82,
+      "review": 81,
       "queued": 6,
       "online": 1,
       "excluded": 8,
-      "resolved": 339
+      "resolved": 336
     },
-    "upcomingEvents": 1465,
+    "upcomingEvents": 1456,
     "eventStatuses": {
-      "resolved": 1193,
+      "resolved": 1186,
       "queued": 14,
-      "missing": 112,
-      "review": 135,
+      "review": 134,
       "excluded": 9,
+      "missing": 111,
       "online": 2
     }
   },
   "lookup": {
-    "requested": 6,
+    "requested": 1,
     "failures": []
   },
   "rows": [
@@ -127,54 +127,6 @@
       ]
     },
     {
-      "key": "venue-86c9256b3fc01bc65cf3",
-      "location": "",
-      "scope": "soellingen",
-      "scopeLabel": "Pfinztal-Söllingen",
-      "status": "missing",
-      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 12,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "naturfreunde-soellingen"
-      ],
-      "sources": [
-        "NaturFreunde Söllingen"
-      ],
-      "examples": [
-        {
-          "id": "naturfreunde-soellingen-d9a690cc188dd73f5e93bf2a-2026-12-09-1400",
-          "title": "Wander- und Rentnertreff",
-          "date": "2026-12-09",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        },
-        {
-          "id": "naturfreunde-soellingen-a8c0f7014a8bac66c14c68ee-2027-01-13-1400",
-          "title": "Rentner- und Wandertreff",
-          "date": "2027-01-13",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        },
-        {
-          "id": "naturfreunde-soellingen-6253b4d4c3ba43289c088b7b-2027-02-10-1400",
-          "title": "Rentner- und Wandertreff",
-          "date": "2027-02-10",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        },
-        {
-          "id": "naturfreunde-soellingen-3896bee29e7a7f1f21d0b5c6-2027-03-10-1400",
-          "title": "Rentner- und Wandertreff",
-          "date": "2027-03-10",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        }
-      ]
-    },
-    {
       "key": "venue-8180125d6f1c8e20272d",
       "location": "Ev. Gemeindehaus Spöck",
       "scope": null,
@@ -219,6 +171,54 @@
           "title": "Seniorennachmittag",
           "date": "2027-03-04",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2937"
+        }
+      ]
+    },
+    {
+      "key": "venue-86c9256b3fc01bc65cf3",
+      "location": "",
+      "scope": "soellingen",
+      "scopeLabel": "Pfinztal-Söllingen",
+      "status": "missing",
+      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 11,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "naturfreunde-soellingen"
+      ],
+      "sources": [
+        "NaturFreunde Söllingen"
+      ],
+      "examples": [
+        {
+          "id": "naturfreunde-soellingen-a8c0f7014a8bac66c14c68ee-2027-01-13-1400",
+          "title": "Rentner- und Wandertreff",
+          "date": "2027-01-13",
+          "url": "https://www.naturfreunde-soellingen.de/kalender/"
+        },
+        {
+          "id": "naturfreunde-soellingen-6253b4d4c3ba43289c088b7b-2027-02-10-1400",
+          "title": "Rentner- und Wandertreff",
+          "date": "2027-02-10",
+          "url": "https://www.naturfreunde-soellingen.de/kalender/"
+        },
+        {
+          "id": "naturfreunde-soellingen-3896bee29e7a7f1f21d0b5c6-2027-03-10-1400",
+          "title": "Rentner- und Wandertreff",
+          "date": "2027-03-10",
+          "url": "https://www.naturfreunde-soellingen.de/kalender/"
+        },
+        {
+          "id": "naturfreunde-soellingen-ac89c2ff94677f0d01c55d92-2027-03-12-1900",
+          "title": "OWGV JHV",
+          "date": "2027-03-12",
+          "url": "https://www.naturfreunde-soellingen.de/kalender/"
         }
       ]
     },
@@ -4261,36 +4261,6 @@
       ]
     },
     {
-      "key": "venue-2bd37813c83e1a7859ca",
-      "location": "siehe Beschreibung",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "review",
-      "reason": "Mehrere mögliche Orte oder Verweis auf eine Beschreibung; Treffpunkt prüfen.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "Die zur Veranstaltung gehörende Anzeige nennt den Gasthof Tannweg, Balinger Straße 2, 76228 Karlsruhe-Grünwettersbach. https://www.durlacher.de/wirtschaft/anzeige-bild/2026/november/26/ka-pf-veranstaltung-geschwindigkeit-schlaegt-perfektion",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-12152-2026-12-09-1830",
-          "title": "KA-PF Kompetenz-Netzwerk: Geschwindigkeit schlägt Perfektion",
-          "date": "2026-12-09",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12152&tx_events2_events%5Btimestamp%5D=1796837400&cHash=72ae5c05cad3a93dde37698d77414f8e"
-        }
-      ]
-    },
-    {
       "key": "venue-310ab22f33af1f3663a7",
       "location": "Pfinztalblick",
       "scope": "soellingen",
@@ -4328,7 +4298,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 51,
+      "eventCount": 50,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -4340,12 +4310,6 @@
         "NaturFreunde Söllingen"
       ],
       "examples": [
-        {
-          "id": "naturfreunde-soellingen-4b31a02a7fb25596f912923d-2026-12-09-1530",
-          "title": "Nordic Walking",
-          "date": "2026-12-09",
-          "url": "https://www.naturfreunde-soellingen.de/kalender/"
-        },
         {
           "id": "naturfreunde-soellingen-4ce167a4adffb3d1380b603f-2026-12-16-1530",
           "title": "Nordic Walking",
@@ -4362,6 +4326,12 @@
           "id": "naturfreunde-soellingen-1ba109d8b32aed62667e2c89-2026-12-30-1530",
           "title": "Nordic Walking",
           "date": "2026-12-30",
+          "url": "https://www.naturfreunde-soellingen.de/kalender/"
+        },
+        {
+          "id": "naturfreunde-soellingen-39c37dc8dfcce94fd08d524f-2027-01-06-1530",
+          "title": "Nordic Walking",
+          "date": "2027-01-06",
           "url": "https://www.naturfreunde-soellingen.de/kalender/"
         }
       ]
@@ -12640,61 +12610,6 @@
       ]
     },
     {
-      "key": "venue-dfac4ccf28847b423a61",
-      "location": "Zukunftshaus",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-182895491",
-        "name": "Zukunftshaus",
-        "latitude": 49.1101999,
-        "longitude": 8.5147645,
-        "address": "Kirchstraße 22, 76297 Stutensee-Spöck",
-        "url": "https://www.openstreetmap.org/way/182895491",
-        "category": "building",
-        "type": "yes",
-        "street": "Kirchstraße",
-        "houseNumber": "22",
-        "city": "Stutensee",
-        "district": "Spöck"
-      },
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "stutensee"
-      ],
-      "sources": [
-        "Stadt Stutensee · Veranstaltungskalender"
-      ],
-      "examples": [
-        {
-          "id": "stutensee-2889",
-          "title": "Schutz der Identität im Internet - es darf eben nicht jeder alles von Ihnen wissen",
-          "date": "2026-12-09",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2889"
-        },
-        {
-          "id": "stutensee-2796",
-          "title": "Gesundheits-Apps verstehen und nutzen",
-          "date": "2027-01-25",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2796"
-        },
-        {
-          "id": "stutensee-2798",
-          "title": "Mit Technik leben – Das intelligente Wohnen von morgen",
-          "date": "2027-02-23",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2798"
-        }
-      ]
-    },
-    {
       "key": "venue-cc89453632c2a0893025",
       "location": "kath. Gemeindezentrum",
       "scope": "weingarten",
@@ -14766,51 +14681,6 @@
           "title": "KINOte | Zwischen Forschung und Fiktion",
           "date": "2026-12-17",
           "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/kinote_zwischen_forschung_und_fiktion"
-        }
-      ]
-    },
-    {
-      "key": "venue-ebadb41a085e0ae2d623",
-      "location": "Kirchgasse, Spielberg",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-265986914",
-        "name": "Evangelische Kirche an der Kirchgasse",
-        "address": "Kirchgasse, 76307 Karlsbad-Spielberg",
-        "latitude": 48.8974673,
-        "longitude": 8.4718541,
-        "url": "https://www.openstreetmap.org/way/265986914",
-        "category": "amenity",
-        "type": "place_of_worship"
-      },
-      "candidates": [],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-1174f88b-ba53-30ec-87e5-0ccee9dea1ec",
-          "title": "Wochenmarkt Spielberg",
-          "date": "2026-12-09",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12674"
-        },
-        {
-          "id": "karlsbad-dff3a33e-3705-3b01-b8a4-17dc85a2551e",
-          "title": "Wochenmarkt Spielberg",
-          "date": "2026-12-16",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12675"
         }
       ]
     },
@@ -17128,86 +16998,6 @@
       ]
     },
     {
-      "key": "venue-1759dcd24969122d0cab",
-      "location": "Waldklassenzimmer",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-135510435",
-        "name": "Waldklassenzimmer",
-        "latitude": 49.0286172,
-        "longitude": 8.4088693,
-        "address": "Kanalweg, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/135510435",
-        "category": "building",
-        "type": "yes",
-        "street": "Kanalweg",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-way-135510435",
-          "name": "Waldklassenzimmer",
-          "latitude": 49.0286172,
-          "longitude": 8.4088693,
-          "address": "Kanalweg, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/135510435",
-          "category": "building",
-          "type": "yes",
-          "street": "Kanalweg",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6396660259",
-          "name": "Waldklassenzimmer",
-          "latitude": 49.0282823,
-          "longitude": 8.4086356,
-          "address": "Kanalweg, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6396660259",
-          "category": "information",
-          "type": "map",
-          "street": "Kanalweg",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe",
-        "waldpaedagogik-karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe",
-        "Waldpädagogik Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "waldpaedagogik-karlsruhe-1716020271-2026-12-09-1700",
-          "title": "Lichterreise am Waldklassenzimmer",
-          "date": "2026-12-09",
-          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-dezember#1716020271"
-        },
-        {
-          "id": "karlsruhe-c7c3a90fe1a52bba",
-          "title": "Lichterreise am Waldklassenzimmer",
-          "date": "2026-12-10",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/lichterreise_am_waldklassenzimmer-2"
-        }
-      ]
-    },
-    {
       "key": "venue-d0822009ff7924b24be5",
       "location": "Werderplatz",
       "scope": "karlsruhe",
@@ -17390,6 +17180,55 @@
           "title": "WIE DAS KUSCHELN ERFUNDEN WURDE",
           "date": "2026-12-20",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde-1"
+        }
+      ]
+    },
+    {
+      "key": "venue-dfac4ccf28847b423a61",
+      "location": "Zukunftshaus",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-182895491",
+        "name": "Zukunftshaus",
+        "latitude": 49.1101999,
+        "longitude": 8.5147645,
+        "address": "Kirchstraße 22, 76297 Stutensee-Spöck",
+        "url": "https://www.openstreetmap.org/way/182895491",
+        "category": "building",
+        "type": "yes",
+        "street": "Kirchstraße",
+        "houseNumber": "22",
+        "city": "Stutensee",
+        "district": "Spöck"
+      },
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "stutensee"
+      ],
+      "sources": [
+        "Stadt Stutensee · Veranstaltungskalender"
+      ],
+      "examples": [
+        {
+          "id": "stutensee-2796",
+          "title": "Gesundheits-Apps verstehen und nutzen",
+          "date": "2027-01-25",
+          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2796"
+        },
+        {
+          "id": "stutensee-2798",
+          "title": "Mit Technik leben – Das intelligente Wohnen von morgen",
+          "date": "2027-02-23",
+          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2798"
         }
       ]
     },
@@ -22975,7 +22814,7 @@
           "id": "durlach-12026-2026-11-25-unknown",
           "title": "Mittelalterlicher Weihnachtsmarkt",
           "date": "2026-11-25",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796812200&cHash=8e796a9447cc057814ff0a9b170f6078"
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12026&tx_events2_events%5Btimestamp%5D=1796898600&cHash=dcabc2248b5a8a3ec7be5439bfc46940"
         }
       ]
     },
@@ -23366,49 +23205,6 @@
       ]
     },
     {
-      "key": "venue-bb78379dfba45a30b9fc",
-      "location": "Katholisches Gemeindezentrum Spöck",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-297226403",
-        "name": "Katholisches Gemeindezentrum St. Georg",
-        "latitude": 49.1102725,
-        "longitude": 8.5058135,
-        "address": "Sankt-Georg-Weg 1, 76297 Stutensee-Spöck",
-        "url": "https://www.openstreetmap.org/way/297226403",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Sankt-Georg-Weg",
-        "houseNumber": "1",
-        "city": "Stutensee",
-        "district": "Spöck"
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "stutensee"
-      ],
-      "sources": [
-        "Stadt Stutensee · Veranstaltungskalender"
-      ],
-      "examples": [
-        {
-          "id": "stutensee-2857",
-          "title": "Vortrag von Ruth Lauer",
-          "date": "2026-12-09",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2857"
-        }
-      ]
-    },
-    {
       "key": "venue-9f114f697dd14e595623",
       "location": "Kinderhaus Arche, Walzbachtal-Jöhlingen",
       "scope": "joehlingen",
@@ -23701,6 +23497,45 @@
           "title": "Konzert im Advent",
           "date": "2026-12-12",
           "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "key": "venue-ebadb41a085e0ae2d623",
+      "location": "Kirchgasse, Spielberg",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-265986914",
+        "name": "Evangelische Kirche an der Kirchgasse",
+        "address": "Kirchgasse, 76307 Karlsbad-Spielberg",
+        "latitude": 48.8974673,
+        "longitude": 8.4718541,
+        "url": "https://www.openstreetmap.org/way/265986914",
+        "category": "amenity",
+        "type": "place_of_worship"
+      },
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsbad"
+      ],
+      "sources": [
+        "Gemeinde Karlsbad"
+      ],
+      "examples": [
+        {
+          "id": "karlsbad-dff3a33e-3705-3b01-b8a4-17dc85a2551e",
+          "title": "Wochenmarkt Spielberg",
+          "date": "2026-12-16",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12675"
         }
       ]
     },
@@ -24944,49 +24779,6 @@
           "title": "Adventsspielen",
           "date": "2026-12-13",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/"
-        }
-      ]
-    },
-    {
-      "key": "venue-aba8c0e8af2583856ae2",
-      "location": "Mehrgenerationenhaus Bürgerwerkstatt Stutensee e.V",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-221356200",
-        "name": "Mehrgenerationenhaus Stutensee",
-        "latitude": 49.0697159,
-        "longitude": 8.4760303,
-        "address": "Seegrabenweg 5, 76297 Stutensee-Blankenloch",
-        "url": "https://www.openstreetmap.org/way/221356200",
-        "category": "amenity",
-        "type": "social_facility",
-        "street": "Seegrabenweg",
-        "houseNumber": "5",
-        "city": "Stutensee",
-        "district": "Blankenloch"
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "stutensee"
-      ],
-      "sources": [
-        "Stadt Stutensee · Veranstaltungskalender"
-      ],
-      "examples": [
-        {
-          "id": "stutensee-2701",
-          "title": "Offene Sprechstunde der Psychologischen Beratungsstelle für Eltern, Kinder und Jugendliche des Landkreises Karlsruhe",
-          "date": "2026-12-09",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2701"
         }
       ]
     },
@@ -26765,79 +26557,6 @@
           "title": "Adventschoralblasen",
           "date": "2026-12-20",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2337"
-        }
-      ]
-    },
-    {
-      "key": "venue-7ba81ff62a15c81d1ac5",
-      "location": "Rathaus Durlach (Bürgersaal) Pfinztalstraße 33 76227 Karlsruhe",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-25000999",
-        "name": "Rathaus Durlach",
-        "latitude": 48.9990789,
-        "longitude": 8.4709664,
-        "address": "Pfinztalstraße 33, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/25000999",
-        "category": "amenity",
-        "type": "townhall",
-        "street": "Pfinztalstraße",
-        "houseNumber": "33",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-25000999",
-          "name": "Rathaus Durlach",
-          "latitude": 48.9990789,
-          "longitude": 8.4709664,
-          "address": "Pfinztalstraße 33, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/25000999",
-          "category": "amenity",
-          "type": "townhall",
-          "street": "Pfinztalstraße",
-          "houseNumber": "33",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-10814836788",
-          "name": "Rathaus Nebengebäude",
-          "latitude": 49.0071117,
-          "longitude": 8.4959645,
-          "address": "Rathausplatz 2, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/10814836788",
-          "category": "amenity",
-          "type": "townhall",
-          "street": "Rathausplatz",
-          "houseNumber": "2",
-          "score": 0.413,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-11511-2026-12-09-1700",
-          "title": "Ortschaftsratssitzung",
-          "date": "2026-12-09",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=11511&tx_events2_events%5Btimestamp%5D=1796832000&cHash=d11f47ce91d4d2d2a55357d333883bfa"
         }
       ]
     },
@@ -29870,6 +29589,78 @@
           "title": "Stadtführung Karlsruhe",
           "date": "2026-12-01",
           "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/stadtfuhrung_karlsruhe-239"
+        }
+      ]
+    },
+    {
+      "key": "venue-1759dcd24969122d0cab",
+      "location": "Waldklassenzimmer",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-135510435",
+        "name": "Waldklassenzimmer",
+        "latitude": 49.0286172,
+        "longitude": 8.4088693,
+        "address": "Kanalweg, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/135510435",
+        "category": "building",
+        "type": "yes",
+        "street": "Kanalweg",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-way-135510435",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0286172,
+          "longitude": 8.4088693,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/135510435",
+          "category": "building",
+          "type": "yes",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-6396660259",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0282823,
+          "longitude": 8.4086356,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6396660259",
+          "category": "information",
+          "type": "map",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-c7c3a90fe1a52bba",
+          "title": "Lichterreise am Waldklassenzimmer",
+          "date": "2026-12-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/lichterreise_am_waldklassenzimmer-2"
         }
       ]
     },
