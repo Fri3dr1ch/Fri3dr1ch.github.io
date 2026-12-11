@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T11:12:24+00:00",
+  "generatedAt": "2026-12-11T15:18:03+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -9,17 +9,17 @@
     "venues": 488,
     "venueStatuses": {
       "missing": 8,
-      "review": 100,
-      "queued": 32,
+      "review": 109,
+      "queued": 21,
       "online": 1,
       "excluded": 7,
-      "resolved": 340
+      "resolved": 342
     },
-    "upcomingEvents": 1687,
+    "upcomingEvents": 1684,
     "eventStatuses": {
-      "resolved": 1317,
-      "queued": 34,
-      "review": 211,
+      "resolved": 1316,
+      "queued": 23,
+      "review": 220,
       "excluded": 9,
       "missing": 114,
       "online": 2
@@ -2656,8 +2656,8 @@
       "location": "Badestrand, Baggersee Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
       "candidates": [
@@ -3696,11 +3696,48 @@
       "location": "Feuerwehrhaus, Laubplatz 4, Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Mehrere gleich gut passende Kartenobjekte; Auswahl erforderlich.",
       "method": null,
       "place": null,
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "osm-way-151357167",
+          "name": "Laubplatz 4",
+          "latitude": 49.009108,
+          "longitude": 8.4948856,
+          "address": "Laubplatz 4, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151357167",
+          "category": "building",
+          "type": "fire_station",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Laubplatz",
+          "houseNumber": "4",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-151357166",
+          "name": "Feuerwehrgerätehaus Grötzingen",
+          "latitude": 49.0092799,
+          "longitude": 8.4949598,
+          "address": "Laubplatz 4, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151357166",
+          "category": "building",
+          "type": "fire_station",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Laubplatz",
+          "houseNumber": "4",
+          "score": 0.591,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
       "eventCount": 1,
       "reviewNote": "",
       "sourceAddresses": [],
@@ -3756,11 +3793,29 @@
       "location": "Friedhof Grötzingen, Karl-Jäck-Weg",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
       "candidates": [
+        {
+          "id": "osm-way-1137856288",
+          "name": "Karl-Jäck-Weg",
+          "latitude": 49.0041232,
+          "longitude": 8.5110691,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/1137856288",
+          "category": "highway",
+          "type": "service",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Gewann Am Wasserfall",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
         {
           "id": "osm-way-4410160",
           "name": "Friedhof Grötzingen",
@@ -4137,42 +4192,12 @@
       ]
     },
     {
-      "key": "venue-7ceb37670e39907079bc",
-      "location": "Gymnastikhalle TSV, Am Grollenberg 9, Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "groetzingen-jahresprogramm-annual-2027-041",
-          "title": "Jahreshauptversammlung · TSV Grötzingen 1890 e.V.",
-          "date": "2027-02-12",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=4"
-        }
-      ]
-    },
-    {
       "key": "venue-6a41edbae8ec2d5fab4f",
       "location": "Holzhacker, Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -4639,11 +4664,30 @@
       "location": "Mannheim",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "osm-way-1454199073",
+          "name": "NBS Mannheim – Karlsruhe",
+          "latitude": 49.0420612,
+          "longitude": 8.4878994,
+          "address": "Im Brühl, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/1454199073",
+          "category": "railway",
+          "type": "proposed",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Im Brühl",
+          "houseNumber": "",
+          "score": 0.8,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
       "eventCount": 1,
       "reviewNote": "",
       "sourceAddresses": [],
@@ -4792,140 +4836,6 @@
       ]
     },
     {
-      "key": "venue-f3d3429ed43361d1ab8e",
-      "location": "Martin-Luther-Platz",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-way-151371405",
-          "name": "Martin-Luther-Haus",
-          "latitude": 49.0099179,
-          "longitude": 8.4917948,
-          "address": "Fröbelstraße 5, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151371405",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Fröbelstraße",
-          "houseNumber": "5",
-          "score": 0.811,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-151073902",
-          "name": "Karl-Martin-Graff-Straße 13",
-          "latitude": 49.0034458,
-          "longitude": 8.5048223,
-          "address": "Karl-Martin-Graff-Straße 13, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151073902",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Gewann Am Wasserfall",
-          "street": "Karl-Martin-Graff-Straße",
-          "houseNumber": "13",
-          "score": 0.426,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "groetzingen-jahresprogramm-annual-2027-227",
-          "title": "Punsch & Plausch",
-          "date": "2027-11-27",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=21"
-        }
-      ]
-    },
-    {
-      "key": "venue-5e7a52b4706f1efae3ad",
-      "location": "Martin-Luther-Platz, Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-way-151371405",
-          "name": "Martin-Luther-Haus",
-          "latitude": 49.0099179,
-          "longitude": 8.4917948,
-          "address": "Fröbelstraße 5, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151371405",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Fröbelstraße",
-          "houseNumber": "5",
-          "score": 0.811,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-151073902",
-          "name": "Karl-Martin-Graff-Straße 13",
-          "latitude": 49.0034458,
-          "longitude": 8.5048223,
-          "address": "Karl-Martin-Graff-Straße 13, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151073902",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Gewann Am Wasserfall",
-          "street": "Karl-Martin-Graff-Straße",
-          "houseNumber": "13",
-          "score": 0.426,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "groetzingen-jahresprogramm-annual-2027-115",
-          "title": "After Work Event „Frühjahrsfest“",
-          "date": "2027-04-30",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=11"
-        }
-      ]
-    },
-    {
       "key": "venue-d8ea913edbfaf7eda9ad",
       "location": "Michaelisberg Untergrombach",
       "scope": null,
@@ -5002,6 +4912,24 @@
           "outsideContext": false
         },
         {
+          "id": "osm-way-27352013",
+          "name": "Martin-Luther-Platz",
+          "latitude": 49.0054663,
+          "longitude": 8.4978502,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/27352013",
+          "category": "highway",
+          "type": "living_street",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
           "id": "osm-way-151371405",
           "name": "Martin-Luther-Haus",
           "latitude": 49.0099179,
@@ -5034,24 +4962,6 @@
           "street": "Büchelbergstraße",
           "houseNumber": "",
           "score": 0.368,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-151365663",
-          "name": "Mühlstraße 9",
-          "latitude": 49.0059596,
-          "longitude": 8.4965409,
-          "address": "Mühlstraße 9, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151365663",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Mühlstraße",
-          "houseNumber": "9",
-          "score": 0.353,
           "exact": false,
           "outsideContext": false
         }
@@ -5390,8 +5300,8 @@
       "location": "Pfarrhof der ev. Kirche Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -5577,6 +5487,24 @@
           "outsideContext": false
         },
         {
+          "id": "osm-way-27352013",
+          "name": "Martin-Luther-Platz",
+          "latitude": 49.0054663,
+          "longitude": 8.4978502,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/27352013",
+          "category": "highway",
+          "type": "living_street",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
           "id": "walzbachtal-address-2831",
           "name": "Rathausplatz",
           "address": "Wössinger Str. 26-28, 75045 Walzbachtal",
@@ -5590,24 +5518,6 @@
           "score": 0.93,
           "exact": false,
           "outsideContext": true
-        },
-        {
-          "id": "osm-way-151371405",
-          "name": "Martin-Luther-Haus",
-          "latitude": 49.0099179,
-          "longitude": 8.4917948,
-          "address": "Fröbelstraße 5, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151371405",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Fröbelstraße",
-          "houseNumber": "5",
-          "score": 0.492,
-          "exact": false,
-          "outsideContext": false
         }
       ],
       "eventCount": 1,
@@ -6133,6 +6043,36 @@
           "title": "Auf den Spuren des Wassers: 2-stündiger Rundgang durch Grötzingen",
           "date": "2027-10-09",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "key": "venue-a693ec9f2a87b381ecbe",
+      "location": "Trinitatiskirche Aue, Brühlstraße 37, 76227 Karlsruhe",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "queued",
+      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "eki-groetzingen"
+      ],
+      "sources": [
+        "Evangelische Kirche Grötzingen"
+      ],
+      "examples": [
+        {
+          "id": "eki-groetzingen-1149495-2027-01-01-1700",
+          "title": "Regio Gottesdienst zum Neuen Jahr in der Trinitatiskirche Aue; mit Vorstellung der neuen Jahreslosung",
+          "date": "2027-01-01",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1149495-regio-gottesdienst-zum-neuen-jahr-in-der-trinitatiskirche-aue-mit-vorstellung-der-neuen-jahreslosung/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -6896,8 +6836,8 @@
       "location": "ab Grötzinger Bahnhof",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
       "candidates": [
@@ -7014,8 +6954,8 @@
       "location": "ab Niddaplatz, Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
       "candidates": [
@@ -7167,8 +7107,8 @@
       "location": "Ölmühle, Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -7679,6 +7619,120 @@
       ]
     },
     {
+      "key": "venue-efd82466a882a2dada35",
+      "location": "Martin-Luther-Haus",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-151371405",
+        "name": "Martin-Luther-Haus",
+        "latitude": 49.0099084,
+        "longitude": 8.4917932,
+        "address": "Fröbelstraße 5, 76229 Karlsruhe-Grötzingen",
+        "url": "https://www.openstreetmap.org/way/151371405",
+        "category": "building",
+        "type": "yes",
+        "street": "Fröbelstraße",
+        "houseNumber": "5"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-151371405",
+          "name": "Martin-Luther-Haus",
+          "latitude": 49.0099179,
+          "longitude": 8.4917948,
+          "address": "Fröbelstraße 5, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151371405",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Fröbelstraße",
+          "houseNumber": "5",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-27352013",
+          "name": "Martin-Luther-Platz",
+          "latitude": 49.0054663,
+          "longitude": 8.4978502,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/27352013",
+          "category": "highway",
+          "type": "living_street",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.811,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-151073902",
+          "name": "Karl-Martin-Graff-Straße 13",
+          "latitude": 49.0034458,
+          "longitude": 8.5048223,
+          "address": "Karl-Martin-Graff-Straße 13, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151073902",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Gewann Am Wasserfall",
+          "street": "Karl-Martin-Graff-Straße",
+          "houseNumber": "13",
+          "score": 0.435,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 31,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "eki-groetzingen"
+      ],
+      "sources": [
+        "Evangelische Kirche Grötzingen"
+      ],
+      "examples": [
+        {
+          "id": "eki-groetzingen-1035636-2026-12-11-2000",
+          "title": "Posaunenchor",
+          "date": "2026-12-11",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035636-posaunenchor/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1135683-2026-12-12-1500",
+          "title": "Café Plus - Tausch- und Verschenkemarkt",
+          "date": "2026-12-12",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1135683-cafe-plus-tausch-und-verschenkemarkt/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1093037-2026-12-15-1700",
+          "title": "Dienstagstreff: Adventsfeier",
+          "date": "2026-12-15",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1093037-dienstagstreff-adventsfeier/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1035637-2026-12-18-2000",
+          "title": "Posaunenchor",
+          "date": "2026-12-18",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035637-posaunenchor/?vt=1&cb-id=118282"
+        }
+      ]
+    },
+    {
       "key": "venue-2b0c0373c265a66eb63a",
       "location": "PLANET KA Planetarium Karlsruhe",
       "scope": "karlsruhe",
@@ -7740,7 +7794,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 32,
+      "eventCount": 31,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -7761,12 +7815,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-d0f48cf0a968fcb4",
-          "title": "Die himmlische Wundertüte: Schnuppen, Sterne und Planeten",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_himmlische_wundertute_schnuppen_sterne_und_planeten"
-        },
-        {
           "id": "karlsruhe-09208995fa4d4106",
           "title": "Zeitreise - Vom Urknall zum Menschen",
           "date": "2026-12-11",
@@ -7783,102 +7831,12 @@
           "title": "Die himmlische Wundertüte: Schnuppen, Sterne und Planeten",
           "date": "2026-12-12",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_himmlische_wundertute_schnuppen_sterne_und_planeten-1"
-        }
-      ]
-    },
-    {
-      "key": "venue-efd82466a882a2dada35",
-      "location": "Martin-Luther-Haus",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-151371405",
-        "name": "Martin-Luther-Haus",
-        "latitude": 49.0099084,
-        "longitude": 8.4917932,
-        "address": "Fröbelstraße 5, 76229 Karlsruhe-Grötzingen",
-        "url": "https://www.openstreetmap.org/way/151371405",
-        "category": "building",
-        "type": "yes",
-        "street": "Fröbelstraße",
-        "houseNumber": "5"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-151371405",
-          "name": "Martin-Luther-Haus",
-          "latitude": 49.0099179,
-          "longitude": 8.4917948,
-          "address": "Fröbelstraße 5, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151371405",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Fröbelstraße",
-          "houseNumber": "5",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
         },
         {
-          "id": "osm-way-151073902",
-          "name": "Karl-Martin-Graff-Straße 13",
-          "latitude": 49.0034458,
-          "longitude": 8.5048223,
-          "address": "Karl-Martin-Graff-Straße 13, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/151073902",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Gewann Am Wasserfall",
-          "street": "Karl-Martin-Graff-Straße",
-          "houseNumber": "13",
-          "score": 0.435,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 31,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "eki-groetzingen"
-      ],
-      "sources": [
-        "Evangelische Kirche Grötzingen"
-      ],
-      "examples": [
-        {
-          "id": "eki-groetzingen-1035636-2026-12-11-2000",
-          "title": "Posaunenchor",
-          "date": "2026-12-11",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035636-posaunenchor/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1135683-2026-12-12-1500",
-          "title": "Café Plus - Tausch- und Verschenkemarkt",
+          "id": "karlsruhe-4dd33c0c0bb95202",
+          "title": "Stups, die kleine Sternschnuppe",
           "date": "2026-12-12",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1135683-cafe-plus-tausch-und-verschenkemarkt/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1093037-2026-12-15-1700",
-          "title": "Dienstagstreff: Adventsfeier",
-          "date": "2026-12-15",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1093037-dienstagstreff-adventsfeier/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1035637-2026-12-18-2000",
-          "title": "Posaunenchor",
-          "date": "2026-12-18",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035637-posaunenchor/?vt=1&cb-id=118282"
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-65"
         }
       ]
     },
@@ -8020,6 +7978,142 @@
       ]
     },
     {
+      "key": "venue-ccdff0c1206ea48ea121",
+      "location": "Badisches Staatstheater, Großes Haus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-4058925",
+        "name": "Badisches Staatstheater",
+        "latitude": 49.004712,
+        "longitude": 8.406662,
+        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/4058925",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Hermann-Levi-Platz",
+        "houseNumber": "1",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.807,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3605775457",
+          "name": "Tages- & Abokasse Badisches Staatstheater",
+          "latitude": 49.0051947,
+          "longitude": 8.4042783,
+          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3605775457",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Ettlinger-Tor-Platz",
+          "houseNumber": "1a",
+          "score": 0.708,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 20,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-4bc0c06ed8788055",
+          "title": "Hänsel und Gretel (Wiederaufnahme)",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel_wiederaufnahme"
+        },
+        {
+          "id": "karlsruhe-7e45a4ed36bd856e",
+          "title": "3. Sinfoniekonzert",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/3_sinfoniekonzert"
+        },
+        {
+          "id": "karlsruhe-922b7524e5a163fd",
+          "title": "Der Zauberer von Oz (Mit Live-DGS-Verdolmetschung durch Taube Performer:innen)",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz_mit_live_dgs_verdolmetschung"
+        },
+        {
+          "id": "karlsruhe-daab32501e8ac4ea",
+          "title": "Der Zauberer von Oz",
+          "date": "2026-12-14",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-12"
+        }
+      ]
+    },
+    {
       "key": "venue-ac6922d27c0ddaae0fe4",
       "location": "Evangelische Kirche Grötzingen",
       "scope": "groetzingen",
@@ -8108,7 +8202,7 @@
         },
         {
           "id": "eki-groetzingen-1101396-2026-12-20-1000",
-          "title": "Gottesdienst; mit Verabschiedung von Herrn Winkler",
+          "title": "Gottesdienst mit Verabschiedung von Herrn Winkler",
           "date": "2026-12-20",
           "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101396-gottesdienst-mit-verabschiedung-von-herrn-winkler/?vt=1&cb-id=118282"
         },
@@ -8229,142 +8323,6 @@
           "title": "Heiraten in Weingarten (Baden) - Angebot Trausamstag",
           "date": "2027-03-06",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/928/heiraten-in-weingarten-baden-angebot-trausamstag"
-        }
-      ]
-    },
-    {
-      "key": "venue-ccdff0c1206ea48ea121",
-      "location": "Badisches Staatstheater, Großes Haus",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-4058925",
-        "name": "Badisches Staatstheater",
-        "latitude": 49.004712,
-        "longitude": 8.406662,
-        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4058925",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Hermann-Levi-Platz",
-        "houseNumber": "1",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.807,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3605775457",
-          "name": "Tages- & Abokasse Badisches Staatstheater",
-          "latitude": 49.0051947,
-          "longitude": 8.4042783,
-          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3605775457",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Ettlinger-Tor-Platz",
-          "houseNumber": "1a",
-          "score": 0.708,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 19,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-4bc0c06ed8788055",
-          "title": "Hänsel und Gretel (Wiederaufnahme)",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel_wiederaufnahme"
-        },
-        {
-          "id": "karlsruhe-7e45a4ed36bd856e",
-          "title": "3. Sinfoniekonzert",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/3_sinfoniekonzert"
-        },
-        {
-          "id": "karlsruhe-922b7524e5a163fd",
-          "title": "Der Zauberer von Oz (Mit Live-DGS-Verdolmetschung durch Taube Performer:innen)",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz_mit_live_dgs_verdolmetschung"
-        },
-        {
-          "id": "karlsruhe-daab32501e8ac4ea",
-          "title": "Der Zauberer von Oz",
-          "date": "2026-12-14",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-12"
         }
       ]
     },
@@ -9153,6 +9111,96 @@
       ]
     },
     {
+      "key": "venue-ca00d1f8165b07393a28",
+      "location": "Das Sandkorn Theater & Mehr",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-289245508",
+        "name": "Sandkorn-Theater",
+        "latitude": 49.0099865,
+        "longitude": 8.3841087,
+        "address": "Kaiserallee, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/289245508",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Kaiserallee",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-node-289245508",
+          "name": "Sandkorn-Theater",
+          "latitude": 49.0099865,
+          "longitude": 8.3841087,
+          "address": "Kaiserallee, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/289245508",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Kaiserallee",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-4029945652",
+          "name": "Sandkorn Theater gGmbH",
+          "latitude": 49.010054,
+          "longitude": 8.3845843,
+          "address": "Kaiserallee 11b, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4029945652",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Kaiserallee",
+          "houseNumber": "11b",
+          "score": 0.745,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 13,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-2ecdeb37109a8e5a",
+          "title": "La-La-Lametta",
+          "date": "2026-12-11",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-4"
+        },
+        {
+          "id": "karlsruhe-15d6530ca9cb8399",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-75"
+        },
+        {
+          "id": "karlsruhe-28dbaba58fb04f6c",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-76"
+        },
+        {
+          "id": "karlsruhe-02d36cb4f8bdea28",
+          "title": "Die Badische Bluesverschwörung",
+          "date": "2026-12-15",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_badische_bluesverschworung"
+        }
+      ]
+    },
+    {
       "key": "venue-990d989f75d480926f5e",
       "location": "Rathausplatz Grötzingen",
       "scope": "groetzingen",
@@ -9470,96 +9518,6 @@
       ]
     },
     {
-      "key": "venue-ca00d1f8165b07393a28",
-      "location": "Das Sandkorn Theater & Mehr",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-289245508",
-        "name": "Sandkorn-Theater",
-        "latitude": 49.0099865,
-        "longitude": 8.3841087,
-        "address": "Kaiserallee, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/289245508",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Kaiserallee",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-289245508",
-          "name": "Sandkorn-Theater",
-          "latitude": 49.0099865,
-          "longitude": 8.3841087,
-          "address": "Kaiserallee, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/289245508",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Kaiserallee",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-4029945652",
-          "name": "Sandkorn Theater gGmbH",
-          "latitude": 49.010054,
-          "longitude": 8.3845843,
-          "address": "Kaiserallee 11b, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4029945652",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Kaiserallee",
-          "houseNumber": "11b",
-          "score": 0.745,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 12,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-2ecdeb37109a8e5a",
-          "title": "La-La-Lametta",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-4"
-        },
-        {
-          "id": "karlsruhe-15d6530ca9cb8399",
-          "title": "Disco Queen - Im Fieber der 70er",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-75"
-        },
-        {
-          "id": "karlsruhe-28dbaba58fb04f6c",
-          "title": "Disco Queen - Im Fieber der 70er",
-          "date": "2026-12-13",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-76"
-        },
-        {
-          "id": "karlsruhe-02d36cb4f8bdea28",
-          "title": "Die Badische Bluesverschwörung",
-          "date": "2026-12-15",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_badische_bluesverschworung"
-        }
-      ]
-    },
-    {
       "key": "venue-e97d27c69e39df33d545",
       "location": "Badisches Staatstheater, Kleines Haus",
       "scope": "karlsruhe",
@@ -9753,96 +9711,6 @@
           "title": "Krippenspiel",
           "date": "2026-12-24",
           "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923535-krippenspiel/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
-      "key": "venue-8230e6fa2fc4947a2f61",
-      "location": "Kunstmuseum Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-224089407",
-        "name": "Kunstmuseum Karlsruhe",
-        "latitude": 49.0003577,
-        "longitude": 8.3834933,
-        "address": "Lorenzstraße 27, 76135 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/224089407",
-        "category": "tourism",
-        "type": "museum",
-        "city": "Karlsruhe",
-        "district": "Südweststadt",
-        "locality": "Beiertheimer Feld",
-        "street": "Lorenzstraße",
-        "houseNumber": "27",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-224089407",
-          "name": "Kunstmuseum Karlsruhe",
-          "latitude": 49.0003577,
-          "longitude": 8.3834933,
-          "address": "Lorenzstraße 27, 76135 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/224089407",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Beiertheimer Feld",
-          "street": "Lorenzstraße",
-          "houseNumber": "27",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 11,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Lorenzstraße 27, Städtische Galerie Karlsruhe",
-          "city": "Karlsruhe",
-          "postalCode": "76135",
-          "address": "Lorenzstraße 27, Städtische Galerie Karlsruhe, 76135 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kanguru_tour_mit_baby_in_die_ausstellung-19"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-d0bf472ecb4a824f",
-          "title": "„Mit Kindern Ansehen“ Interkultureller Museumsnachmittag für Eltern und Kinder (3–12 Jahre)mit Eva Wittig",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/mit_kindern_ansehen_interkultureller-33"
-        },
-        {
-          "id": "karlsruhe-32b01036c9c58a1c",
-          "title": "Führung „Martin Parr. Parrathon“",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-4"
-        },
-        {
-          "id": "karlsruhe-4d5f0315990c142c",
-          "title": "Everybody move now! Yoga im Museum",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/everybody_move_now_yoga_im_museum-1"
-        },
-        {
-          "id": "karlsruhe-cdcd8291fdacf578",
-          "title": "Kunst kaufen! Unser Förderkreis verwandelt den Museumsshop in eine kleine Kunstbörse.",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kunst_kaufen_unser_forderkreis_verwandelt"
         }
       ]
     },
@@ -10570,6 +10438,96 @@
       ]
     },
     {
+      "key": "venue-8230e6fa2fc4947a2f61",
+      "location": "Kunstmuseum Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-224089407",
+        "name": "Kunstmuseum Karlsruhe",
+        "latitude": 49.0003577,
+        "longitude": 8.3834933,
+        "address": "Lorenzstraße 27, 76135 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/224089407",
+        "category": "tourism",
+        "type": "museum",
+        "city": "Karlsruhe",
+        "district": "Südweststadt",
+        "locality": "Beiertheimer Feld",
+        "street": "Lorenzstraße",
+        "houseNumber": "27",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-224089407",
+          "name": "Kunstmuseum Karlsruhe",
+          "latitude": 49.0003577,
+          "longitude": 8.3834933,
+          "address": "Lorenzstraße 27, 76135 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/224089407",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Beiertheimer Feld",
+          "street": "Lorenzstraße",
+          "houseNumber": "27",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 9,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Lorenzstraße 27, Städtische Galerie Karlsruhe",
+          "city": "Karlsruhe",
+          "postalCode": "76135",
+          "address": "Lorenzstraße 27, Städtische Galerie Karlsruhe, 76135 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kanguru_tour_mit_baby_in_die_ausstellung-19"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-4d5f0315990c142c",
+          "title": "Everybody move now! Yoga im Museum",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/everybody_move_now_yoga_im_museum-1"
+        },
+        {
+          "id": "karlsruhe-cdcd8291fdacf578",
+          "title": "Kunst kaufen! Unser Förderkreis verwandelt den Museumsshop in eine kleine Kunstbörse.",
+          "date": "2026-12-12",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kunst_kaufen_unser_forderkreis_verwandelt"
+        },
+        {
+          "id": "karlsruhe-2381ec68c466b430",
+          "title": "Kinderwerkstatt „HoHoHo – Weihnachtspostkarten selbst gemacht“",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kinderwerkstatt_hohoho_weihnachtspostkarten"
+        },
+        {
+          "id": "karlsruhe-10fc41e0daadcb94",
+          "title": "Führung „Martin Parr. Parrathon“",
+          "date": "2026-12-13",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-5"
+        }
+      ]
+    },
+    {
       "key": "venue-a881ffcee73f90200662",
       "location": "Staatliches Museum für Naturkunde Karlsruhe",
       "scope": "karlsruhe",
@@ -10736,6 +10694,24 @@
           "houseNumber": "5",
           "score": 1.0,
           "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-27352013",
+          "name": "Martin-Luther-Platz",
+          "latitude": 49.0054663,
+          "longitude": 8.4978502,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/27352013",
+          "category": "highway",
+          "type": "living_street",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.811,
+          "exact": false,
           "outsideContext": false
         },
         {
@@ -15635,76 +15611,6 @@
       ]
     },
     {
-      "key": "venue-c5575bc5a8f17cbe3032",
-      "location": "Kirchplatz an der Bachbühne",
-      "scope": "weingarten",
-      "scopeLabel": "Weingarten (Baden)",
-      "status": "resolved",
-      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
-      "method": "publisher",
-      "place": {
-        "id": "weingarten-location-1104",
-        "name": "Kirchplatz an der Bachbühne",
-        "latitude": 49.051402,
-        "longitude": 8.5323891,
-        "address": "Kirchstraße  76356 Weingarten (Baden)",
-        "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-        "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-        "category": "publisher",
-        "type": "venue",
-        "provenance": "publisher",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "weingarten-location-1104",
-          "name": "Kirchplatz an der Bachbühne",
-          "latitude": 49.051402,
-          "longitude": 8.5323891,
-          "address": "Kirchstraße  76356 Weingarten (Baden)",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-          "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-          "category": "publisher",
-          "type": "venue",
-          "provenance": "publisher",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "weingarten"
-      ],
-      "sources": [
-        "Gemeinde Weingarten (Baden)"
-      ],
-      "examples": [
-        {
-          "id": "weingarten-1105-2026-12-11-0800",
-          "title": "Weingartener Marktzeit",
-          "date": "2026-12-11",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1105/weingartener-marktzeit"
-        },
-        {
-          "id": "weingarten-1104-2026-12-18-0800",
-          "title": "Weingartener Marktzeit",
-          "date": "2026-12-18",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit"
-        },
-        {
-          "id": "weingarten-1106-2026-12-23-0800",
-          "title": "Weingartener Marktzeit",
-          "date": "2026-12-23",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1106/weingartener-marktzeit"
-        }
-      ]
-    },
-    {
       "key": "venue-aacf348fde2c7205c8e9",
       "location": "Kleine Halle VTH Hagsfeld",
       "scope": null,
@@ -16268,126 +16174,6 @@
           "title": "Ök. Friedensgebet",
           "date": "2027-02-19",
           "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120729-oek-friedensgebet/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
-      "key": "venue-cbb89f9abb661ccc3e50",
-      "location": "Stadtbibliothek Karlsruhe - Stadtteilbibliothek Neureut",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-32535727",
-        "name": "Stadtteilbibliothek Neureut",
-        "latitude": 49.0447079,
-        "longitude": 8.382813,
-        "address": "Rubensstraße 21, 76149 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/32535727",
-        "category": "amenity",
-        "type": "library",
-        "city": "Karlsruhe",
-        "district": "Neureut",
-        "locality": "Neureut Nördlicher Teil",
-        "street": "Rubensstraße",
-        "houseNumber": "21",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-32535727",
-          "name": "Stadtteilbibliothek Neureut",
-          "latitude": 49.0447079,
-          "longitude": 8.382813,
-          "address": "Rubensstraße 21, 76149 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/32535727",
-          "category": "amenity",
-          "type": "library",
-          "city": "Karlsruhe",
-          "district": "Neureut",
-          "locality": "Neureut Nördlicher Teil",
-          "street": "Rubensstraße",
-          "houseNumber": "21",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-11064007427",
-          "name": "Schachfreunde Neureut 1953 e.V.",
-          "latitude": 49.0448136,
-          "longitude": 8.3828753,
-          "address": "Rubensstraße 21, 76149 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/11064007427",
-          "category": "club",
-          "type": "chess",
-          "city": "Karlsruhe",
-          "district": "Neureut",
-          "locality": "Neureut Nördlicher Teil",
-          "street": "Rubensstraße",
-          "houseNumber": "21",
-          "score": 0.453,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-7652212",
-          "name": "Badnerlandhalle",
-          "latitude": 49.0446178,
-          "longitude": 8.3830479,
-          "address": "Rubensstraße 21, 76149 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/7652212",
-          "category": "amenity",
-          "type": "community_centre",
-          "city": "Karlsruhe",
-          "district": "Neureut",
-          "locality": "Neureut Nördlicher Teil",
-          "street": "Rubensstraße",
-          "houseNumber": "21",
-          "score": 0.286,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Rubensstraße 21",
-          "city": "Karlsruhe",
-          "postalCode": "76149",
-          "address": "Rubensstraße 21, 76149 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_mit_basteln_in_neureut-13"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-00ef3943ea638366",
-          "title": "VORLESEZEIT in Neureut -- ENTFÄLLT --",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_neureut_entfallt_-11"
-        },
-        {
-          "id": "karlsruhe-6de1a910813bd2b5",
-          "title": "VORLESEZEIT mit Basteln in Neureut -- ENTFÄLLT --",
-          "date": "2026-12-16",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_mit_basteln_in_neureut_entfallt_-5"
-        },
-        {
-          "id": "karlsruhe-1fdc8748c144fe62",
-          "title": "VORLESEZEIT in Neureut -- ENTFÄLLT --",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_neureut_entfallt_-10"
         }
       ]
     },
@@ -19061,6 +18847,70 @@
       ]
     },
     {
+      "key": "venue-c5575bc5a8f17cbe3032",
+      "location": "Kirchplatz an der Bachbühne",
+      "scope": "weingarten",
+      "scopeLabel": "Weingarten (Baden)",
+      "status": "resolved",
+      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
+      "method": "publisher",
+      "place": {
+        "id": "weingarten-location-1104",
+        "name": "Kirchplatz an der Bachbühne",
+        "latitude": 49.051402,
+        "longitude": 8.5323891,
+        "address": "Kirchstraße  76356 Weingarten (Baden)",
+        "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
+        "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
+        "category": "publisher",
+        "type": "venue",
+        "provenance": "publisher",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "weingarten-location-1104",
+          "name": "Kirchplatz an der Bachbühne",
+          "latitude": 49.051402,
+          "longitude": 8.5323891,
+          "address": "Kirchstraße  76356 Weingarten (Baden)",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
+          "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
+          "category": "publisher",
+          "type": "venue",
+          "provenance": "publisher",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "weingarten"
+      ],
+      "sources": [
+        "Gemeinde Weingarten (Baden)"
+      ],
+      "examples": [
+        {
+          "id": "weingarten-1104-2026-12-18-0800",
+          "title": "Weingartener Marktzeit",
+          "date": "2026-12-18",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit"
+        },
+        {
+          "id": "weingarten-1106-2026-12-23-0800",
+          "title": "Weingartener Marktzeit",
+          "date": "2026-12-23",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1106/weingartener-marktzeit"
+        }
+      ]
+    },
+    {
       "key": "venue-57fc2c451cd44a63b2e2",
       "location": "Kleine Kirche Karlsruhe",
       "scope": "karlsruhe",
@@ -20916,6 +20766,120 @@
           "title": "VORLESEZEIT in Mühlburg",
           "date": "2026-12-22",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_muhlburg-18"
+        }
+      ]
+    },
+    {
+      "key": "venue-cbb89f9abb661ccc3e50",
+      "location": "Stadtbibliothek Karlsruhe - Stadtteilbibliothek Neureut",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-32535727",
+        "name": "Stadtteilbibliothek Neureut",
+        "latitude": 49.0447079,
+        "longitude": 8.382813,
+        "address": "Rubensstraße 21, 76149 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/32535727",
+        "category": "amenity",
+        "type": "library",
+        "city": "Karlsruhe",
+        "district": "Neureut",
+        "locality": "Neureut Nördlicher Teil",
+        "street": "Rubensstraße",
+        "houseNumber": "21",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-32535727",
+          "name": "Stadtteilbibliothek Neureut",
+          "latitude": 49.0447079,
+          "longitude": 8.382813,
+          "address": "Rubensstraße 21, 76149 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/32535727",
+          "category": "amenity",
+          "type": "library",
+          "city": "Karlsruhe",
+          "district": "Neureut",
+          "locality": "Neureut Nördlicher Teil",
+          "street": "Rubensstraße",
+          "houseNumber": "21",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-11064007427",
+          "name": "Schachfreunde Neureut 1953 e.V.",
+          "latitude": 49.0448136,
+          "longitude": 8.3828753,
+          "address": "Rubensstraße 21, 76149 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/11064007427",
+          "category": "club",
+          "type": "chess",
+          "city": "Karlsruhe",
+          "district": "Neureut",
+          "locality": "Neureut Nördlicher Teil",
+          "street": "Rubensstraße",
+          "houseNumber": "21",
+          "score": 0.453,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-7652212",
+          "name": "Badnerlandhalle",
+          "latitude": 49.0446178,
+          "longitude": 8.3830479,
+          "address": "Rubensstraße 21, 76149 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/7652212",
+          "category": "amenity",
+          "type": "community_centre",
+          "city": "Karlsruhe",
+          "district": "Neureut",
+          "locality": "Neureut Nördlicher Teil",
+          "street": "Rubensstraße",
+          "houseNumber": "21",
+          "score": 0.286,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Rubensstraße 21",
+          "city": "Karlsruhe",
+          "postalCode": "76149",
+          "address": "Rubensstraße 21, 76149 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_mit_basteln_in_neureut-13"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-6de1a910813bd2b5",
+          "title": "VORLESEZEIT mit Basteln in Neureut -- ENTFÄLLT --",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_mit_basteln_in_neureut_entfallt_-5"
+        },
+        {
+          "id": "karlsruhe-1fdc8748c144fe62",
+          "title": "VORLESEZEIT in Neureut -- ENTFÄLLT --",
+          "date": "2026-12-18",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_neureut_entfallt_-10"
         }
       ]
     },
@@ -22896,6 +22860,24 @@
           "outsideContext": false
         },
         {
+          "id": "osm-way-27352013",
+          "name": "Martin-Luther-Platz",
+          "latitude": 49.0054663,
+          "longitude": 8.4978502,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/27352013",
+          "category": "highway",
+          "type": "living_street",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.522,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
           "id": "osm-way-310856311",
           "name": "Elsässer Platz",
           "latitude": 49.0304862,
@@ -22922,21 +22904,6 @@
           "street": "",
           "houseNumber": "",
           "score": 0.488,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-relation-1767511",
-          "name": "Neureuter Platz",
-          "latitude": 49.0447826,
-          "longitude": 8.3824149,
-          "address": "76149 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/1767511",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.476,
           "exact": false,
           "outsideContext": false
         }
@@ -25551,6 +25518,88 @@
       ]
     },
     {
+      "key": "venue-7ceb37670e39907079bc",
+      "location": "Gymnastikhalle TSV, Am Grollenberg 9, Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-113510381",
+        "name": "TSV Grötzingen",
+        "latitude": 49.0007926,
+        "longitude": 8.4973338,
+        "address": "Am Grollenberg 9, 76229 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/113510381",
+        "category": "leisure",
+        "type": "sports_centre",
+        "city": "Karlsruhe",
+        "district": "Durlach",
+        "locality": "Hanggebiet",
+        "street": "Am Grollenberg",
+        "houseNumber": "9",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-113510381",
+          "name": "TSV Grötzingen",
+          "latitude": 49.0007926,
+          "longitude": 8.4973338,
+          "address": "Am Grollenberg 9, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/113510381",
+          "category": "leisure",
+          "type": "sports_centre",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Hanggebiet",
+          "street": "Am Grollenberg",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-113510382",
+          "name": "TSV Grötzingen",
+          "latitude": 49.0005894,
+          "longitude": 8.4972482,
+          "address": "Am Grollenberg, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/113510382",
+          "category": "leisure",
+          "type": "sports_hall",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Hanggebiet",
+          "street": "Am Grollenberg",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "groetzingen-jahresprogramm-annual-2027-041",
+          "title": "Jahreshauptversammlung · TSV Grötzingen 1890 e.V.",
+          "date": "2027-02-12",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=4"
+        }
+      ]
+    },
+    {
       "key": "venue-cf09e72fe83199af7bdb",
       "location": "HWK Gärtnerei Grötzingen",
       "scope": "groetzingen",
@@ -27501,114 +27550,6 @@
       ]
     },
     {
-      "key": "venue-04db84d5d1dde320a0b1",
-      "location": "Kinemathek Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-30969701",
-        "name": "Kinemathek",
-        "latitude": 49.010561,
-        "longitude": 8.3968591,
-        "address": "Kaiserpassage 6, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/30969701",
-        "category": "amenity",
-        "type": "cinema",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-West",
-        "locality": "Innenstadt-West Östlicher Teil",
-        "street": "Kaiserpassage",
-        "houseNumber": "6",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-30969701",
-          "name": "Kinemathek",
-          "latitude": 49.010561,
-          "longitude": 8.3968591,
-          "address": "Kaiserpassage 6, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/30969701",
-          "category": "amenity",
-          "type": "cinema",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Kaiserpassage",
-          "houseNumber": "6",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-108994143",
-          "name": "Kaiserpassage 6",
-          "latitude": 49.0106171,
-          "longitude": 8.3969911,
-          "address": "Kaiserpassage 6, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/108994143",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Kaiserpassage",
-          "houseNumber": "6",
-          "score": 0.4,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-2726790178",
-          "name": "Jazzclub Karlsruhe",
-          "latitude": 49.0105065,
-          "longitude": 8.3969181,
-          "address": "Kaiserpassage 6, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/2726790178",
-          "category": "amenity",
-          "type": "nightclub",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Kaiserpassage",
-          "houseNumber": "6",
-          "score": 0.111,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Kaiserpassage 6",
-          "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Kaiserpassage 6, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/ohad_naharin_ist_mr_gaga"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-9d96a4933d9dbf15",
-          "title": "Bilderbuchkino in der Kinemathek: \"Dr. Brumm feiert Weihnachten\"",
-          "date": "2026-12-11",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/bilderbuchkino_in_der_kinemathek_dr"
-        }
-      ]
-    },
-    {
       "key": "venue-0f53d877e0de390c5ca6",
       "location": "Kirche",
       "scope": "soellingen",
@@ -29251,6 +29192,206 @@
           "title": "Adventsspielen",
           "date": "2026-12-13",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/"
+        }
+      ]
+    },
+    {
+      "key": "venue-f3d3429ed43361d1ab8e",
+      "location": "Martin-Luther-Platz",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-27352013",
+        "name": "Martin-Luther-Platz",
+        "latitude": 49.0054663,
+        "longitude": 8.4978502,
+        "address": "76229 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/27352013",
+        "category": "highway",
+        "type": "living_street",
+        "city": "Karlsruhe",
+        "district": "Grötzingen",
+        "locality": "Südlich der Pfinz",
+        "street": "",
+        "houseNumber": "",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-27352013",
+          "name": "Martin-Luther-Platz",
+          "latitude": 49.0054663,
+          "longitude": 8.4978502,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/27352013",
+          "category": "highway",
+          "type": "living_street",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-151371405",
+          "name": "Martin-Luther-Haus",
+          "latitude": 49.0099179,
+          "longitude": 8.4917948,
+          "address": "Fröbelstraße 5, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151371405",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Fröbelstraße",
+          "houseNumber": "5",
+          "score": 0.811,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-151073902",
+          "name": "Karl-Martin-Graff-Straße 13",
+          "latitude": 49.0034458,
+          "longitude": 8.5048223,
+          "address": "Karl-Martin-Graff-Straße 13, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151073902",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Gewann Am Wasserfall",
+          "street": "Karl-Martin-Graff-Straße",
+          "houseNumber": "13",
+          "score": 0.426,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "groetzingen-jahresprogramm-annual-2027-227",
+          "title": "Punsch & Plausch",
+          "date": "2027-11-27",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=21"
+        }
+      ]
+    },
+    {
+      "key": "venue-5e7a52b4706f1efae3ad",
+      "location": "Martin-Luther-Platz, Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-27352013",
+        "name": "Martin-Luther-Platz",
+        "latitude": 49.0054663,
+        "longitude": 8.4978502,
+        "address": "76229 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/27352013",
+        "category": "highway",
+        "type": "living_street",
+        "city": "Karlsruhe",
+        "district": "Grötzingen",
+        "locality": "Südlich der Pfinz",
+        "street": "",
+        "houseNumber": "",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-27352013",
+          "name": "Martin-Luther-Platz",
+          "latitude": 49.0054663,
+          "longitude": 8.4978502,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/27352013",
+          "category": "highway",
+          "type": "living_street",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-151371405",
+          "name": "Martin-Luther-Haus",
+          "latitude": 49.0099179,
+          "longitude": 8.4917948,
+          "address": "Fröbelstraße 5, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151371405",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Fröbelstraße",
+          "houseNumber": "5",
+          "score": 0.811,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-151073902",
+          "name": "Karl-Martin-Graff-Straße 13",
+          "latitude": 49.0034458,
+          "longitude": 8.5048223,
+          "address": "Karl-Martin-Graff-Straße 13, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151073902",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Gewann Am Wasserfall",
+          "street": "Karl-Martin-Graff-Straße",
+          "houseNumber": "13",
+          "score": 0.426,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "groetzingen-jahresprogramm-annual-2027-115",
+          "title": "After Work Event „Frühjahrsfest“",
+          "date": "2027-04-30",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=11"
         }
       ]
     },
@@ -33824,6 +33965,24 @@
           "outsideContext": false
         },
         {
+          "id": "osm-way-27352013",
+          "name": "Martin-Luther-Platz",
+          "latitude": 49.0054663,
+          "longitude": 8.4978502,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/27352013",
+          "category": "highway",
+          "type": "living_street",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.585,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
           "id": "osm-way-1015983752",
           "name": "St.-Valentin-Platz",
           "latitude": 49.0057567,
@@ -33832,21 +33991,6 @@
           "url": "https://www.openstreetmap.org/way/1015983752",
           "category": "place",
           "type": "square",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.513,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-4271474",
-          "name": "St.-Valentin-Platz",
-          "latitude": 49.0056688,
-          "longitude": 8.3263745,
-          "address": "76189 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4271474",
-          "category": "highway",
-          "type": "service",
           "street": "",
           "houseNumber": "",
           "score": 0.513,
