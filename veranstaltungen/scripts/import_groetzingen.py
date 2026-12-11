@@ -93,8 +93,8 @@ def category(record):
 def provenance(source,record,stamp,priority):
     return {
         'sourceId':source['id'],'sourceName':source['name'],
-        'url':source['pdfUrl']+'#page='+str(record['sourcePage']),
-        'sourcePage':record['sourcePage'],'edition':source['edition'],'recordId':record['id'],
+        'url':record.get('sourcePdfUrl', source['pdfUrl'])+'#page='+str(record['sourcePage']),
+        'sourcePage':record['sourcePage'],'edition':record.get('sourceEdition', source['edition']),'recordId':record['id'],
         'reportedTitle':record['title'],'startDate':record.get('startDate'),'endDate':record.get('endDate'),
         'startTime':record.get('startTime'),'endTime':record.get('endTime'),
         'timeText':record.get('timeText',''),'dateText':record.get('dateText',''),

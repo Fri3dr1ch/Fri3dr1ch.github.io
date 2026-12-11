@@ -17,6 +17,24 @@ class GroetzingenTests(unittest.TestCase):
         cls.snapshots=[json.loads((ROOT/'data/groetzingen'/name).read_text()) for name in ['groetzingen-jahresprogramm-2026.json','groetzingen-kultur-natur-2026.json']]
         cls.data=imp.build_dataset(cls.base,cls.snapshots,'2026-11-12T08:00:00+00:00',date(2026,11,12))
 
+    def test_2027_yearbook_rollover_preserves_december_provenance(self):
+        folder=ROOT/'data/groetzingen'
+        manifest=json.loads((folder/'manifest.json').read_text())
+        updated=[json.loads((folder/name).read_text()) for name in manifest]
+        data=imp.build_dataset(self.base,updated,'2026-12-11T08:00:00+00:00',date(2026,12,11))
+        new=[r for r in updated[0]['records'] if r['id'].startswith('annual-2027')]
+        self.assertTrue(all('29. Februar' not in r['dateText'] for r in new))
+        ball=[e for e in data['events'] if 'Zunftball' in e['title']]
+        self.assertEqual([(e['startDate'],e['startTime']) for e in ball],[('2027-01-22','18:33')])
+        self.assertTrue(ball[0]['url'].endswith('_09_12.pdf#page=2'))
+        before={r['id'] for r in self.snapshots[0]['records']
+                if (r.get('endDate') or r.get('startDate') or '') >= '2026-12-01'}
+        after={p['recordId'] for e in data['events'] for p in e['sources']
+               if p['sourceId']=='groetzingen-jahresprogramm'
+               and p['edition']==self.snapshots[0]['edition']
+               and p['url'].startswith(self.snapshots[0]['pdfUrl']+'#page=')}
+        self.assertEqual(before,after)
+
     def find(self,text,day):
         return [e for e in self.data['events'] if text.lower() in e['title'].lower() and e['startDate']==day]
 
