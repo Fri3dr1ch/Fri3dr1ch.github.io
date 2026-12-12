@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:53:11+00:00",
+  "generatedAt": "2026-12-12T09:42:22+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -9,24 +9,24 @@
     "venues": 484,
     "venueStatuses": {
       "missing": 8,
-      "review": 118,
-      "queued": 10,
+      "review": 122,
+      "queued": 5,
       "online": 1,
       "excluded": 7,
-      "resolved": 340
+      "resolved": 341
     },
-    "upcomingEvents": 1658,
+    "upcomingEvents": 1655,
     "eventStatuses": {
-      "resolved": 1293,
-      "queued": 12,
-      "review": 228,
+      "resolved": 1291,
+      "queued": 7,
+      "review": 232,
       "excluded": 9,
       "missing": 114,
       "online": 2
     }
   },
   "lookup": {
-    "requested": 12,
+    "requested": 7,
     "failures": []
   },
   "rows": [
@@ -3112,8 +3112,8 @@
       "location": "Christuskapelle, Mühlstraße",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
       "candidates": [
@@ -4115,8 +4115,8 @@
       "location": "Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -4167,36 +4167,6 @@
           "title": "Grötzinger Pub-Quiz: Unterhaltsamer Quizabend mit spannenden Fragen",
           "date": "2027-09-17",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=17"
-        }
-      ]
-    },
-    {
-      "key": "venue-fddd142ebb70bf8fdd09",
-      "location": "Im Oberviertel 3, Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "groetzingen-jahresprogramm-annual-2027-194",
-          "title": "Zwiebelkuchen & Neuer Wein",
-          "date": "2027-10-09",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=18"
         }
       ]
     },
@@ -5109,8 +5079,8 @@
       "location": "Ortsverband Grüne Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -6504,8 +6474,8 @@
       "location": "VfB-Stadion, Grötzingen",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
       "candidates": [
@@ -7889,7 +7859,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 29,
+      "eventCount": 28,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -10576,7 +10546,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 9,
+      "eventCount": 8,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -10597,12 +10567,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-4d5f0315990c142c",
-          "title": "Everybody move now! Yoga im Museum",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/everybody_move_now_yoga_im_museum-1"
-        },
-        {
           "id": "karlsruhe-cdcd8291fdacf578",
           "title": "Kunst kaufen! Unser Förderkreis verwandelt den Museumsshop in eine kleine Kunstbörse.",
           "date": "2026-12-12",
@@ -10619,6 +10583,12 @@
           "title": "Führung „Martin Parr. Parrathon“",
           "date": "2026-12-13",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-5"
+        },
+        {
+          "id": "karlsruhe-c62775a121b0d838",
+          "title": "Känguru-Tour! Mit Baby in die Ausstellung mit Dr. Hannah Reisinger",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kanguru_tour_mit_baby_in_die_ausstellung-20"
         }
       ]
     },
@@ -11801,150 +11771,6 @@
       ]
     },
     {
-      "key": "venue-0729ef1f81f2900db0ad",
-      "location": "Stadtbibliothek Karlsruhe - Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-375691054",
-        "name": "Kinder- und Jugendbibliothek im Prinz-Max-Palais",
-        "latitude": 49.0112378,
-        "longitude": 8.3948222,
-        "address": "Karlstraße 10, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/375691054",
-        "category": "amenity",
-        "type": "library",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-West",
-        "locality": "Innenstadt-West Westlicher Teil",
-        "street": "Karlstraße",
-        "houseNumber": "10",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-375691054",
-          "name": "Kinder- und Jugendbibliothek im Prinz-Max-Palais",
-          "latitude": 49.0112378,
-          "longitude": 8.3948222,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/375691054",
-          "category": "amenity",
-          "type": "library",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-90051674",
-          "name": "Prinz-Max-Palais",
-          "latitude": 49.0111857,
-          "longitude": 8.3947581,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/90051674",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-659502171",
-          "name": "Stadtmuseum",
-          "latitude": 49.0111502,
-          "longitude": 8.3948343,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/659502171",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.138,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-659502172",
-          "name": "Museum für Literatur am Oberrhein",
-          "latitude": 49.0111814,
-          "longitude": 8.3946773,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/659502172",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.05,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 6,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Prinz-Max-Palais, Karlstraße 10",
-          "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Prinz-Max-Palais, Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/bioglow_der_regenwald_braucht_euch"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-105ec65513f84176",
-          "title": "BioGlow – Der Regenwald braucht euch!",
-          "date": "2026-11-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/bioglow_der_regenwald_braucht_euch"
-        },
-        {
-          "id": "karlsruhe-b07d99ef4bdc4139",
-          "title": "Hörspiel Workshop mit der Kollektiven Kinder-Kassette",
-          "date": "2026-12-12",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/horspiel_workshop_mit_der_kollektiven_kinder_kassette"
-        },
-        {
-          "id": "karlsruhe-de1c49d8edee8069",
-          "title": "VORLESEZEIT in der Kinder- & Jugendbibliothek",
-          "date": "2026-12-16",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-63"
-        },
-        {
-          "id": "karlsruhe-cafcd2f9f186429f",
-          "title": "VORLESEZEIT mit Basteln in der Kinder- & Jugendbibliothek",
-          "date": "2026-12-17",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_mit_basteln_in_der_kinder_jugendbibliothek-7"
-        }
-      ]
-    },
-    {
       "key": "venue-8d82ceee140fb91c2b76",
       "location": "Stadtbibliothek Karlsruhe - Zentralbibliothek im Neuen Ständehaus - Puzzletreff",
       "scope": "karlsruhe",
@@ -12551,6 +12377,150 @@
           "title": "Ausstellung „Im weißen Kleid – Winterbilder“",
           "date": "2027-03-14",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "key": "venue-0729ef1f81f2900db0ad",
+      "location": "Stadtbibliothek Karlsruhe - Kinder- und Jugendbibliothek Karlsruhe im Prinz-Max-Palais",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-375691054",
+        "name": "Kinder- und Jugendbibliothek im Prinz-Max-Palais",
+        "latitude": 49.0112378,
+        "longitude": 8.3948222,
+        "address": "Karlstraße 10, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/375691054",
+        "category": "amenity",
+        "type": "library",
+        "city": "Karlsruhe",
+        "district": "Innenstadt-West",
+        "locality": "Innenstadt-West Westlicher Teil",
+        "street": "Karlstraße",
+        "houseNumber": "10",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-375691054",
+          "name": "Kinder- und Jugendbibliothek im Prinz-Max-Palais",
+          "latitude": 49.0112378,
+          "longitude": 8.3948222,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/375691054",
+          "category": "amenity",
+          "type": "library",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-90051674",
+          "name": "Prinz-Max-Palais",
+          "latitude": 49.0111857,
+          "longitude": 8.3947581,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/90051674",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-659502171",
+          "name": "Stadtmuseum",
+          "latitude": 49.0111502,
+          "longitude": 8.3948343,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/659502171",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.138,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-659502172",
+          "name": "Museum für Literatur am Oberrhein",
+          "latitude": 49.0111814,
+          "longitude": 8.3946773,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/659502172",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.05,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 5,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Prinz-Max-Palais, Karlstraße 10",
+          "city": "Karlsruhe",
+          "postalCode": "76133",
+          "address": "Prinz-Max-Palais, Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/bioglow_der_regenwald_braucht_euch"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-105ec65513f84176",
+          "title": "BioGlow – Der Regenwald braucht euch!",
+          "date": "2026-11-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/bioglow_der_regenwald_braucht_euch"
+        },
+        {
+          "id": "karlsruhe-de1c49d8edee8069",
+          "title": "VORLESEZEIT in der Kinder- & Jugendbibliothek",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_kinder_jugendbibliothek-63"
+        },
+        {
+          "id": "karlsruhe-cafcd2f9f186429f",
+          "title": "VORLESEZEIT mit Basteln in der Kinder- & Jugendbibliothek",
+          "date": "2026-12-17",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_mit_basteln_in_der_kinder_jugendbibliothek-7"
+        },
+        {
+          "id": "karlsruhe-b774e19ab52209d2",
+          "title": "Kuscheltierübernachtung zur Vorweihnachtszeit",
+          "date": "2026-12-18",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/kuscheltierubernachtung_zur_vorweihnachtszeit"
         }
       ]
     },
@@ -25850,6 +25820,70 @@
           "title": "Mitgliederversammlung",
           "date": "2027-03-16",
           "url": "https://www.walzbachtal.de/veranstaltung/Mitgliederversammlung-event-appointment5934"
+        }
+      ]
+    },
+    {
+      "key": "venue-fddd142ebb70bf8fdd09",
+      "location": "Im Oberviertel 3, Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-151610453",
+        "name": "Im Oberviertel 3",
+        "latitude": 49.0083728,
+        "longitude": 8.4978931,
+        "address": "Im Oberviertel 3, 76229 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/151610453",
+        "category": "building",
+        "type": "yes",
+        "city": "Karlsruhe",
+        "district": "Grötzingen",
+        "locality": "Nördlich der Pfinz",
+        "street": "Im Oberviertel",
+        "houseNumber": "3",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-151610453",
+          "name": "Im Oberviertel 3",
+          "latitude": 49.0083728,
+          "longitude": 8.4978931,
+          "address": "Im Oberviertel 3, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/151610453",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Im Oberviertel",
+          "houseNumber": "3",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "groetzingen-jahresprogramm-annual-2027-194",
+          "title": "Zwiebelkuchen & Neuer Wein",
+          "date": "2027-10-09",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_09_12.pdf#page=18"
         }
       ]
     },
