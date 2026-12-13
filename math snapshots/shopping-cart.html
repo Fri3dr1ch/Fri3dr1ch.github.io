@@ -62,10 +62,18 @@ nav{gap:12px}.page-header{gap:8px;flex-wrap:wrap}
 <main>
 <section class="introduction">
 <h1>The heart-shaped track of a shopping cart</h1>
-<p>Pull a shopping cart backwards, give it a twist and let go. Suppose the rear wheels can roll independently but cannot slide sideways, while the front wheels swivel freely. Can the cart turn itself around without another push?</p>
-<p>Watch the <strong>midpoint of the rear axle</strong>. For an instant it comes to rest while the front wheels keep moving. That instant gives the red curve its cusp. Change the mass distribution to see when the two branches meet again.</p>
+<p>Give a shopping cart a twist as you let go. Does it matter whether you push it forwards or pull it backwards? Assume the rear wheels roll independently without slipping sideways and the front wheels swivel freely.</p>
+<p>Watch the <strong>midpoint of the rear axle</strong>. Both releases start with the same speed and spin. Only the direction of travel along the cart changes. The view adjusts to fit each path.</p>
 </section>
 <section id="experiment" aria-label="Shopping cart simulation">
+<div style="padding:12px 16px;border-bottom:1px solid var(--line)">
+<div class="row" style="justify-content:flex-start">
+<b>Release direction</b>
+<label><input type="radio" name="direction" id="backward" checked> Backwards</label>
+<label><input type="radio" name="direction" id="forward"> Forwards</label>
+</div>
+<p class="note" id="outcome" aria-live="polite" style="margin-top:5px"></p>
+</div>
 <div class="layout">
 <div>
 <div class="key"><span>Rear midpoint</span><span class="front">Front pivots</span><span class="mass">Centre of mass</span></div>
@@ -95,7 +103,7 @@ nav{gap:12px}.page-header{gap:8px;flex-wrap:wrap}
 </svg>
 <div class="controls">
 <button class="primary" id="play">Play</button><button id="cusp">Go to cusp</button>
-<input id="time" type="range" min="-1720" max="1720" value="-1720" aria-label="Scaled time in thousandths">
+<input id="time" type="range" min="-1720" max="1720" value="-1720" aria-label="Time since release">
 <output id="clock" for="time"></output>
 </div>
 </div>
@@ -107,15 +115,15 @@ nav{gap:12px}.page-header{gap:8px;flex-wrap:wrap}
 <label><input id="rear" type="checkbox" checked> Show full rear path</label>
 <h3>Translation and rotation</h3>
 <svg id="graph" viewBox="0 0 280 126" role="img" aria-label="Signed forward speed passes through zero when angular speed peaks">
-<path d="M10 60H270M140 6V114" stroke="#b1bfcb"/>
+<path id="axes" d="M10 60H270M140 6V114" stroke="#b1bfcb"/>
 <g fill="none" stroke-width="2.5"><path id="u" stroke="#b33755"/><path id="omega" stroke="#286487"/></g>
 <path id="cursor" d="M0 6V114" stroke="#354d60" stroke-dasharray="3 3"/>
 <circle id="udot" r="4" fill="#b33755"/><circle id="wdot" r="4" fill="#286487"/>
-<text x="146" y="75" font-size="12" fill="#526577">0</text><text x="265" y="76" font-family="serif">τ</text>
+<text id="zero" x="146" y="75" font-size="12" fill="#526577">0</text><text x="265" y="76" font-family="serif">τ</text>
 </svg>
 <div class="row" style="color:#a32b47">Forward speed <output id="speed"></output></div>
 <div class="row" style="color:#215b80">Angular speed <output id="spin"></output></div>
-<p class="note" style="margin-top:9px">Time τ is measured from the cusp. Both speeds are scaled by their maximum magnitudes.</p>
+<p class="note" style="margin-top:9px">Time τ is measured from the reversal, even if it lies before the release. Both speeds are scaled by their maximum magnitudes.</p>
 </aside>
 </div>
 </section>
@@ -136,15 +144,20 @@ nav{gap:12px}.page-header{gap:8px;flex-wrap:wrap}
 <h3>Solving the equations</h3>
 <p>Choose positive spin and set <i>t</i> = 0 at the reversal. Substituting for ω² gives <span class="math">u̇ = a(V² − u²)/b²</span>. Separation of variables yields the two curves in the speed plot. In terms of scaled time <span class="math">τ = aVt/b²</span> and inertia ratio <span class="math">k = b/a</span>,</p>
 <div class="eq">u/V = tanh τ, &emsp; bω/V = sech τ,<br>θ = k arctan(sinh τ).</div>
-<p>We chose θ(0) = 0. Over the whole motion the heading changes by <i>kπ</i>. The animation shows a finite interval around the reversal. Starting at the cusp as the spatial origin, the path is</p>
+<p>We chose θ(0) = 0. Over the whole motion the heading changes by <i>kπ</i>. The backward run starts at τ = −1.72 and the forward run at τ = 1.72. Each lasts 3.44 scaled time units. Starting at the cusp as the spatial origin, the path is</p>
 <div class="eq">R(τ)/b = k ∫<sub>0</sub><sup>τ</sup> tanh s <span style="white-space:nowrap">e(θ(s)) ds.</span></div>
+<h3>Why does the forward path straighten out?</h3>
+<p>Changing the sign of the starting time reverses <i>u</i> because tanh is odd, while sech is even and leaves the spin unchanged. From a forward start, <i>u</i> stays positive and increases towards <i>V</i>. Meanwhile ω tends to zero, so the path has no cusp. The remaining change in heading from release time τ₀ is</p>
+<div class="eq">Δθ = k [π/2 − arctan(sinh τ₀)].</div>
+<p>At <i>k</i> = 3.6 and τ₀ = 1.72 the cart still turns through about 73° before settling into its limiting direction. A push without any spin would send it straight ahead from the start.</p>
+<h3>Drawing the wheel tracks</h3>
 <p>The simulation integrates this last expression by the midpoint rule. The front pivots are at <span class="math">R + ℓe ± wn</span>, with wheelbase ℓ = 1.45<i>b</i> and front half-width <i>w</i> = 0.34<i>b</i>. Their velocities are <span class="math">(u ∓ wω)e + ℓωn</span>. At the cusp both still have a transverse velocity ℓω. Even the two rear wheels roll in opposite directions there.</p>
 </section>
 <section id="cardioid">
 <h2>Is the loop a cardioid?</h2>
 <div class="compare">
 <div>
-<p>Near the reversal the leading terms are <span class="math">x/b ≈ kτ²/2</span> and <span class="math">y/b ≈ k²τ³/3</span>. This is a semicubical cusp, just like the cleft of a cardioid. Look at the other end of the heart at <i>k</i> = 3.6. The cart crosses its earlier track and continues. A cardioid has a smooth, rounded end there.</p>
+<p>Near the reversal the leading terms are <span class="math">x/b ≈ kτ²/2</span> and <span class="math">y/b ≈ k²τ³/3</span>. This is a semicubical cusp, just like the cleft of a cardioid. Look at the other end of the heart in the backward run at <i>k</i> = 3.6. The cart crosses its earlier track and continues. A cardioid has a smooth, rounded end there.</p>
 <p>To draw an exact cardioid, roll a circle of radius <i>r</i> around an equal fixed circle. Its centre travels on a circle of radius 2<i>r</i>. No slip makes the moving circle turn twice per orbit, so a marked rim point traces</p>
 <div class="eq">z(φ) = 2r exp(iφ) − r exp(2iφ).</div>
 </div>
@@ -180,33 +193,38 @@ function dot(id,x,y){
   $(id).setAttribute('cy',y);
 }
 let frames, scale, request, start;
+// Keep the playback slider centred in both runs.
+function scaledTime(i){
+  return (i+($('forward').checked ? 2*limit : 0))/1000;
+}
 function build(){
   const k = +$('ratio').value;
   $('value').value = k.toFixed(1);
   $('mass').setAttribute('cy',-100/k);
-  const heading = t => k*atan(sinh(t));
-  // Screen coordinates put the forward direction at the cusp pointing up.
-  let x=0, y=0, extent=0;
+  const forward = $('forward').checked;
+  // Rotate the forward run to fit the long, nearly straight part on screen.
+  const rotation = forward ? -PI/2 - k*atan(sinh(3)) : 0;
+  const heading = t => k*atan(sinh(t)) + rotation;
+  let x=0, y=0, left=Infinity, right=-Infinity, top=Infinity, bottom=-Infinity;
   frames = [];
-  for(let i=0;i<=limit;i++){
-    if(i){
-      const t=(i-.5)/1000, ds=k*tanh(t)/1000;
+  for(let i=-limit;i<=limit;i++){
+    if(i>-limit){
+      const t=scaledTime(i-.5), ds=k*tanh(t)/1000;
       x -= ds*sin(heading(t));
       y -= ds*cos(heading(t));
     }
-    for(const sign of sides){
-      const h=heading(sign*i/1000);
-      const point=(d,w)=>[sign*x-d*sin(h)+w*cos(h),y-d*cos(h)-w*sin(h)];
-      const front=sides.map(s=>point(1.45,.34*s));
-      frames[limit+sign*i]={h, rear:point(0,0), front};
-      for(const d of [-.35,1.61]) for(const s of sides){
-        const [px,py]=point(d,s*.55);
-        extent=Math.max(extent, Math.abs(px)/306,Math.abs(py-.62)/216);
-      }
+    const h=heading(scaledTime(i));
+    const point=(d,w)=>[x-d*sin(h)+w*cos(h),y-d*cos(h)-w*sin(h)];
+    const front=sides.map(s=>point(1.45,.34*s));
+    frames.push({h, rear:point(0,0), front});
+    for(const d of [-.35,1.61]) for(const s of sides){
+      const [px,py]=point(d,s*.55);
+      left=Math.min(left,px); right=Math.max(right,px);
+      top=Math.min(top,py); bottom=Math.max(bottom,py);
     }
   }
-  scale=1/extent;
-  const screen=([x,y])=>[320+scale*x,230+scale*(y-.62)];
+  scale=Math.min(612/(right-left),432/(bottom-top));
+  const screen=([x,y])=>[320+scale*(x-(left+right)/2),230+scale*(y-(top+bottom)/2)];
   frames.forEach(f=>{f.rear=screen(f.rear); f.front=f.front.map(screen)});
   const sample=frames.filter((_,i)=>i%4===0);
   $('guide').setAttribute('d',path(sample.map(f=>f.rear)));
@@ -214,8 +232,9 @@ function build(){
   draw();
 }
 function draw(){
-  const i=+time.value, t=i/1000, f=frames[i+limit];
+  const i=+time.value, t=scaledTime(i), f=frames[i+limit];
   const u=tanh(t), w=1/cosh(t);
+  time.setAttribute('aria-valuetext',((i+limit)/1000).toFixed(2)+' scaled time units after release');
   $('clock').value='τ = '+t.toFixed(2);
   $('speed').value='u/V = '+u.toFixed(2);
   $('spin').value='bω/V = '+w.toFixed(2);
@@ -256,10 +275,28 @@ $('cusp').onclick=()=>{time.value=0;stop()};
 $('ratio').oninput=build;
 $('front').onchange=()=> $('tracks').style.display=$('front').checked?'':'none';
 $('rear').onchange=()=> $('guide').style.display=$('rear').checked?'':'none';
-for(const [id,fn] of [['u',tanh],['omega',t=>1/cosh(t)]]){
-  $(id).setAttribute('d',path(Array.from({length:261},(_,i)=>[10+i,60-52*fn((i-130)*limit/130000)])));
+function release(){
+  cancelAnimationFrame(request);
+  request=null;
+  time.value=-limit;
+  const forward=$('forward').checked;
+  $('cusp').hidden=forward;
+  $('outcome').textContent=forward
+    ? 'The cart turns as it rolls forwards. Its spin fades and the track straightens out.'
+    : 'The rear midpoint stops briefly while the front wheels keep moving. This is the cusp of the red curve.';
+  $('graph').setAttribute('aria-label',forward
+    ? 'Forward speed increases towards one as angular speed decays towards zero'
+    : 'Signed forward speed passes through zero when angular speed peaks');
+  $('axes').setAttribute('d',forward?'M10 60H270M10 6V114':'M10 60H270M140 6V114');
+  $('zero').setAttribute('x',forward?16:146);
+  for(const [id,fn] of [['u',tanh],['omega',t=>1/cosh(t)]]){
+    const points=Array.from({length:261},(_,i)=>[10+i,60-52*fn(scaledTime((i-130)*limit/130))]);
+    $(id).setAttribute('d',path(points));
+  }
+  build();
 }
-build();
+$('forward').onchange=$('backward').onchange=release;
+release();
 // Rotate the complex plane so the cardioid's cusp faces upward.
 function rolling(deg){
   const a=deg*PI/180, x=-100*sin(a), y=-100*cos(a);
