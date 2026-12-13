@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Follow a shopping cart through a turn, derive its motion from the Lagrangian and compare the rear axle track with a cardioid.">
+  <meta name="theme-color" content="#f8f9fb">
+  <title>The heart-shaped track of a shopping cart</title>
+  <style>
+:root{--ink:#202d3c;--muted:#627080;--line:#d9e0e7;--blue:#286487;--blue-dark:#1b4d6d;--paper:#fff;--soft:#f4f7fa;--warm:#b66a35;--math:'Cambria Math','STIX Two Math','Times New Roman',serif;font-family:Arial,Helvetica,sans-serif;color:var(--ink);font-size:15px;line-height:1.62;background:#f8f9fb;scroll-behavior:smooth}
+*{box-sizing:border-box}body{margin:0}button,select,input{font:inherit}button,select{min-height:39px}button,select,summary,a{touch-action:manipulation}a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--blue-dark)}button{cursor:pointer;border:1px solid #cbd5df;background:white;color:var(--ink);border-radius:4px;padding:7px 15px;font-size:14px;font-weight:500;transition:background .15s,border-color .15s}button:hover{background:#edf3f7;border-color:#8fa9bb}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #79b7db;outline-offset:3px}button.primary{background:var(--blue);border-color:var(--blue);color:white;min-width:98px}button.primary:hover{background:var(--blue-dark)}[hidden]{display:none!important}.skip{position:fixed;top:-70px;left:20px;z-index:10;background:white;padding:12px}.skip:focus{top:10px}.page-header,main,footer{width:min(1136px,calc(100% - 48px));margin:0 auto}.page-header{padding:20px 0 15px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:13px}.header-label{color:var(--muted)}nav{display:flex;gap:24px}nav a{text-decoration:none;color:#526577}h1,h2,h3,p{margin:0}h1{font-size:38px;line-height:1.2;letter-spacing:-1.1px;font-weight:600;margin:27px 0 16px}h2{font-size:23px;line-height:1.3;font-weight:600;letter-spacing:-.35px}h3{font-size:17px;font-weight:600;line-height:1.4}p+p{margin-top:12px}.introduction>p{max-width:970px;color:#465466;margin-top:10px}.introduction strong{color:var(--ink);font-weight:600}
+.math,.eq{font-family:var(--math);font-size:1.16em}
+.eq{margin:14px 0;text-align:center;line-height:1.6}
+section{margin-bottom:22px;scroll-margin-top:12px}
+#experiment{background:white;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.layout{display:grid;grid-template-columns:1fr 316px}
+aside{padding:18px;background:var(--soft);border-left:1px solid var(--line);font-size:14px}
+svg{display:block;width:100%}
+#floor{height:460px}
+.key,.controls,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.key{padding:12px 16px 0;font-size:13px;gap:8px 18px}
+.key span:before{content:"";display:inline-block;width:21px;border-top:3px solid #b33755;vertical-align:middle;margin-right:6px}
+.key .front:before{border-color:var(--blue);border-top-style:dashed}
+.key .mass:before{width:9px;height:9px;border:none;border-radius:50%;background:#c07321}
+.row{justify-content:space-between}
+input{accent-color:var(--blue)}
+input[type=range]{width:100%;margin:7px 0;cursor:pointer}
+output{font-variant-numeric:tabular-nums}
+.controls{padding:12px 16px;border-top:1px solid var(--line);font-size:14px}
+.controls input{flex:1;min-width:100px}
+.controls output{width:85px}
+aside p,.note,footer{font-size:14px;color:#516173}
+aside h3{margin:18px 0 5px}
+aside label{display:block;margin:6px 0}
+#graph{margin:6px 0}
+article{max-width:820px}
+article h2{margin:28px 0 12px}
+article h3{margin:21px 0 9px}
+.compare{display:grid;grid-template-columns:1fr 265px;align-items:center;gap:16px}
+footer{padding:16px 0 30px;border-top:1px solid var(--line)}
+@media(max-width:820px){
+.page-header,main,footer{width:calc(100% - 28px)}
+.layout,.compare{display:block}
+aside{border-left:none;border-top:1px solid var(--line);padding:14px}
+#floor{height:min(78vw,420px)}
+#graph,#rolling{max-width:310px;margin:auto}
+h1{font-size:29px;margin:20px 0 12px}
+nav{gap:12px}.page-header{gap:8px;flex-wrap:wrap}
+.controls{gap:8px;padding:10px}.controls input{order:4;flex-basis:100%}
+.controls output{margin-left:auto;width:auto}.controls button{padding:7px 10px;min-width:65px}
+.eq{font-size:1.07em}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#experiment">Skip to the simulation</a>
+<header class="page-header">
+<a href="../index.html#math-snapshots">Math snapshots</a>
+<nav aria-label="On this page"><a href="#experiment">Simulation</a><a href="#mechanics">Derivation</a><a href="#cardioid">Cardioid</a><a href="#question">Open question</a></nav>
+</header>
+<main>
+<section class="introduction">
+<h1>The heart-shaped track of a shopping cart</h1>
+<p>Give a shopping cart a twist as you let go. Does it matter whether you push it forwards or pull it backwards? Assume the rear wheels roll independently without slipping sideways and the front wheels swivel freely.</p>
+<p>Watch the <strong>midpoint of the rear axle</strong>. Both releases start with the same speed and spin. Only the direction of travel along the cart changes. The view adjusts to fit each path.</p>
+</section>
+<section id="experiment" aria-label="Shopping cart simulation">
+<div style="padding:12px 16px;border-bottom:1px solid var(--line)">
+<div class="row" style="justify-content:flex-start">
+<b>Release direction</b>
+<label><input type="radio" name="direction" id="backward" checked> Backwards</label>
+<label><input type="radio" name="direction" id="forward"> Forwards</label>
+</div>
+<p class="note" id="outcome" aria-live="polite" style="margin-top:5px"></p>
+</div>
+<div class="layout">
+<div>
+<div class="key"><span>Rear midpoint</span><span class="front">Front pivots</span><span class="mass">Centre of mass</span></div>
+<svg id="floor" viewBox="0 0 640 460" role="img" aria-label="Top view of the cart, with rear midpoint track and two front caster tracks">
+<defs>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#e9eef3"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path id="guide" stroke="#e5a6b5" stroke-width="3"/>
+<g id="tracks" stroke="#286487" stroke-width="1.8" stroke-dasharray="6 5" opacity=".8"><path/><path/></g>
+<path id="trace" stroke="#b33755" stroke-width="4"/>
+</g>
+<g id="cart" stroke="#354d60" stroke-width="2" stroke-linejoin="round">
+<path d="M-46 0H46M-40 0L-34 -145H34L40 0" fill="none" stroke-width="4"/>
+<path d="M-40 8L-32 -151H32L40 8Z" fill="#e0edf5" fill-opacity=".72"/>
+<path d="M-38 -18H38M-37 -42H37M-36 -66H36M-35 -90H35M-34 -114H34M-33 -138H33M-21 7L-17 -151M0 7V-151M21 7L17 -151" stroke="#819bad" fill="none" stroke-width="1.5"/>
+<path d="M-36 8V28H36V8" fill="none" stroke-width="4"/>
+<path d="M-43 28H43" stroke="#286487" stroke-width="9" stroke-linecap="round"/>
+<g fill="#283d50">
+<rect x="-51" y="-13" width="12" height="26" rx="4"/><rect x="39" y="-13" width="12" height="26" rx="4"/>
+</g>
+<g id="casters" fill="#286487" stroke="#16496b"><rect x="-6" y="-13" width="12" height="26" rx="4"/><rect x="-6" y="-13" width="12" height="26" rx="4"/></g>
+<circle id="mass" r="7" fill="#c07321" stroke="white"/>
+<circle r="8" fill="#b33755" stroke="white"/>
+</g>
+</svg>
+<div class="controls">
+<button class="primary" id="play">Play</button><button id="cusp">Go to cusp</button>
+<input id="time" type="range" min="-1720" max="1720" value="-1720" aria-label="Time since release">
+<output id="clock" for="time"></output>
+</div>
+</div>
+<aside>
+<div class="row"><label for="ratio"><b>Inertia ratio</b> <i>k</i></label><output id="value" for="ratio"></output></div>
+<input type="range" min="1.4" max="4" step=".1" value="3.6" id="ratio">
+<p>With the radius of gyration about the rear axle held fixed, increasing <i>k</i> moves the centre of mass closer to that axle. Try <i>k</i> = 2, then 3.6.</p>
+<label><input id="front" type="checkbox" checked> Show front wheel tracks</label>
+<label><input id="rear" type="checkbox" checked> Show full rear path</label>
+<h3>Translation and rotation</h3>
+<svg id="graph" viewBox="0 0 280 126" role="img" aria-label="Signed forward speed passes through zero when angular speed peaks">
+<path id="axes" d="M10 60H270M140 6V114" stroke="#b1bfcb"/>
+<g fill="none" stroke-width="2.5"><path id="u" stroke="#b33755"/><path id="omega" stroke="#286487"/></g>
+<path id="cursor" d="M0 6V114" stroke="#354d60" stroke-dasharray="3 3"/>
+<circle id="udot" r="4" fill="#b33755"/><circle id="wdot" r="4" fill="#286487"/>
+<text id="zero" x="146" y="75" font-size="12" fill="#526577">0</text><text x="265" y="76" font-family="serif">τ</text>
+</svg>
+<div class="row" style="color:#a32b47">Forward speed <output id="speed"></output></div>
+<div class="row" style="color:#215b80">Angular speed <output id="spin"></output></div>
+<p class="note" style="margin-top:9px">Time τ is measured from the reversal, even if it lies before the release. Both speeds are scaled by their maximum magnitudes.</p>
+</aside>
+</div>
+</section>
+<article>
+<section id="mechanics">
+<h2>From the Lagrangian to the wheel tracks</h2>
+<p>Let <i>R</i> = (x, y) be the rear midpoint, and let <i>θ</i> be the heading. Write <i>e</i> = (cos θ, sin θ) for the forward unit vector and <i>n</i> = (−sin θ, cos θ) for its left normal. The centre of mass is <i>C</i> = <i>R</i> + <i>a e</i>, with <i>a</i> &gt; 0. On a level floor the Lagrangian is the kinetic energy of the chassis, of mass <i>m</i> and moment of inertia <i>I</i> about <i>C</i>.</p>
+<div class="eq">L = ½m |Ṙ + aθ̇ n|² + ½Iθ̇².</div>
+<p>We neglect rolling resistance, wheel inertia and the offset between each front wheel and its swivel axis. The rear wheels impose one independent constraint, <span class="math">Ṙ · n = 0</span>. Since the forbidden direction changes with the heading, this constraint cannot be integrated to a relation among the coordinates alone. This is the <a href="https://doi.org/10.1016/j.jappmathmech.2009.04.005">Chaplygin sleigh</a>.</p>
+<h3>What turns the cart?</h3>
+<p>Use the Lagrange–d’Alembert equations with a lateral reaction <i>λ n</i> at the rear axle. Its moment about <i>R</i> vanishes. The equations for translation and for the angle are</p>
+<div class="eq">m C̈ = λ n, &emsp; Iθ̈ + ma C̈ · n = 0.</div>
+<p>Now set <span class="math">Ṙ = u e</span> and <span class="math">ω = θ̇</span>. Differentiating the velocity of the centre of mass gives</p>
+<div class="eq">C̈ = (u̇ − aω²)e + (uω + aω̇)n.</div>
+<p>Project the first equation onto <i>e</i> and substitute into the angular equation. With <span class="math">b² = a² + I/m</span>, we obtain</p>
+<div class="eq">u̇ = aω², &emsp; b²ω̇ = −auω.</div>
+<p>While the cart rolls backwards, <i>u</i> is negative and the spin grows in magnitude. After the reversal the spin decays. The reaction does no work, so <span class="math">u² + b²ω² = V²</span> is constant. You can also check this by differentiating. A perfectly straight release with <i>ω</i> = 0 stays straight.</p>
+<h3>Solving the equations</h3>
+<p>Choose positive spin and set <i>t</i> = 0 at the reversal. Substituting for ω² gives <span class="math">u̇ = a(V² − u²)/b²</span>. Separation of variables yields the two curves in the speed plot. In terms of scaled time <span class="math">τ = aVt/b²</span> and inertia ratio <span class="math">k = b/a</span>,</p>
+<div class="eq">u/V = tanh τ, &emsp; bω/V = sech τ,<br>θ = k arctan(sinh τ).</div>
+<p>We chose θ(0) = 0. Over the whole motion the heading changes by <i>kπ</i>. The backward run starts at τ = −1.72 and the forward run at τ = 1.72. Each lasts 3.44 scaled time units. Starting at the cusp as the spatial origin, the path is</p>
+<div class="eq">R(τ)/b = k ∫<sub>0</sub><sup>τ</sup> tanh s <span style="white-space:nowrap">e(θ(s)) ds.</span></div>
+<h3>Why does the forward path straighten out?</h3>
+<p>Changing the sign of the starting time reverses <i>u</i> because tanh is odd, while sech is even and leaves the spin unchanged. From a forward start, <i>u</i> stays positive and increases towards <i>V</i>. Meanwhile ω tends to zero, so the path has no cusp. The remaining change in heading from release time τ₀ is</p>
+<div class="eq">Δθ = k [π/2 − arctan(sinh τ₀)].</div>
+<p>At <i>k</i> = 3.6 and τ₀ = 1.72 the cart still turns through about 73° before settling into its limiting direction. A push without any spin would send it straight ahead from the start.</p>
+<h3>Drawing the wheel tracks</h3>
+<p>The simulation integrates this last expression by the midpoint rule. The front pivots are at <span class="math">R + ℓe ± wn</span>, with wheelbase ℓ = 1.45<i>b</i> and front half-width <i>w</i> = 0.34<i>b</i>. Their velocities are <span class="math">(u ∓ wω)e + ℓωn</span>. At the cusp both still have a transverse velocity ℓω. Even the two rear wheels roll in opposite directions there.</p>
+</section>
+<section id="cardioid">
+<h2>Is the loop a cardioid?</h2>
+<div class="compare">
+<div>
+<p>Near the reversal the leading terms are <span class="math">x/b ≈ kτ²/2</span> and <span class="math">y/b ≈ k²τ³/3</span>. This is a semicubical cusp, just like the cleft of a cardioid. Look at the other end of the heart in the backward run at <i>k</i> = 3.6. The cart crosses its earlier track and continues. A cardioid has a smooth, rounded end there.</p>
+<p>To draw an exact cardioid, roll a circle of radius <i>r</i> around an equal fixed circle. Its centre travels on a circle of radius 2<i>r</i>. No slip makes the moving circle turn twice per orbit, so a marked rim point traces</p>
+<div class="eq">z(φ) = 2r exp(iφ) − r exp(2iφ).</div>
+</div>
+<div>
+<svg id="rolling" viewBox="-160 -160 320 320" role="img" aria-label="A marked point on a circle rolling around an equal circle draws an exact cardioid">
+<circle r="50" fill="#eaf1f6" stroke="#8599aa" stroke-width="2"/>
+<path id="heart" stroke="#b33755" stroke-width="3" fill="none"/>
+<g stroke="#286487" stroke-width="2"><circle id="wheel" r="50" fill="#286487" fill-opacity=".06"/><path id="radius"/></g>
+<circle id="pen" r="5" fill="#b33755"/>
+</svg>
+<label for="angle">Roll the circle <output id="degrees"></output></label>
+<input id="angle" type="range" min="0" max="360" value="65" aria-label="Orbit angle in degrees">
+</div>
+</div>
+</section>
+<section id="question">
+<h2>Open question · Menzin’s conjecture</h2>
+<p>Now take hold of the cart. Guide the midpoint of the front axle once around a smooth simple closed curve. The rear axle still cannot slide sideways. If the front midpoint is <i>F</i> = <i>R</i> + ℓ<i>e</i>, the constraint gives <span class="math">θ̇ = Ḟ · n / ℓ</span>. Each initial heading therefore determines a final heading.</p>
+<p><strong>If the enclosed area exceeds πℓ², must exactly two initial headings return to themselves after one lap?</strong> These would be two ways to bring the whole cart back to its starting pose. This is the bicycle model of the same rolling constraint. The <a href="https://doi.org/10.1080/10586458.2009.10128894">convex case is proved</a>. The <a href="https://arxiv.org/abs/2412.18676">general conjecture</a> allows inward bends as well.</p>
+</section>
+</article>
+</main>
+<footer><a href="../index.html#math-snapshots">Back to math snapshots</a></footer>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const {sin, cos, tanh, cosh, atan, sinh, PI} = Math;
+const time = $('time'), play = $('play'), limit = +time.max;
+const sides = [-1,1];
+const path = points => 'M' + points.map(p => p.map(n => n.toFixed(3)).join(',')).join('L');
+function dot(id,x,y){
+  $(id).setAttribute('cx',x);
+  $(id).setAttribute('cy',y);
+}
+let frames, scale, request, start;
+// Keep the playback slider centred in both runs.
+function scaledTime(i){
+  return (i+($('forward').checked ? 2*limit : 0))/1000;
+}
+function build(){
+  const k = +$('ratio').value;
+  $('value').value = k.toFixed(1);
+  $('mass').setAttribute('cy',-100/k);
+  const forward = $('forward').checked;
+  // Rotate the forward run to fit the long, nearly straight part on screen.
+  const rotation = forward ? -PI/2 - k*atan(sinh(3)) : 0;
+  const heading = t => k*atan(sinh(t)) + rotation;
+  let x=0, y=0, left=Infinity, right=-Infinity, top=Infinity, bottom=-Infinity;
+  frames = [];
+  for(let i=-limit;i<=limit;i++){
+    if(i>-limit){
+      const t=scaledTime(i-.5), ds=k*tanh(t)/1000;
+      x -= ds*sin(heading(t));
+      y -= ds*cos(heading(t));
+    }
+    const h=heading(scaledTime(i));
+    const point=(d,w)=>[x-d*sin(h)+w*cos(h),y-d*cos(h)-w*sin(h)];
+    const front=sides.map(s=>point(1.45,.34*s));
+    frames.push({h, rear:point(0,0), front});
+    for(const d of [-.35,1.61]) for(const s of sides){
+      const [px,py]=point(d,s*.55);
+      left=Math.min(left,px); right=Math.max(right,px);
+      top=Math.min(top,py); bottom=Math.max(bottom,py);
+    }
+  }
+  scale=Math.min(612/(right-left),432/(bottom-top));
+  const screen=([x,y])=>[320+scale*(x-(left+right)/2),230+scale*(y-(top+bottom)/2)];
+  frames.forEach(f=>{f.rear=screen(f.rear); f.front=f.front.map(screen)});
+  const sample=frames.filter((_,i)=>i%4===0);
+  $('guide').setAttribute('d',path(sample.map(f=>f.rear)));
+  sides.forEach((s,j)=>$('tracks').children[j].setAttribute('d',path(sample.map(f=>f.front[j]))));
+  draw();
+}
+function draw(){
+  const i=+time.value, t=scaledTime(i), f=frames[i+limit];
+  const u=tanh(t), w=1/cosh(t);
+  time.setAttribute('aria-valuetext',((i+limit)/1000).toFixed(2)+' scaled time units after release');
+  $('clock').value='τ = '+t.toFixed(2);
+  $('speed').value='u/V = '+u.toFixed(2);
+  $('spin').value='bω/V = '+w.toFixed(2);
+  $('cart').setAttribute('transform',`translate(${f.rear.join(' ')}) rotate(${-f.h*180/PI}) scale(${scale/100})`);
+  sides.forEach((s,j)=>{
+    const angle=Math.atan2(1.45*w,u+s*.34*w);
+    $('casters').children[j].setAttribute('transform',`translate(${s*34} -145) rotate(${-angle*180/PI})`);
+  });
+  const points=[];
+  for(let j=0;j<i+limit;j+=4) points.push(frames[j].rear);
+  $('trace').setAttribute('d',path([...points,f.rear]));
+  const x=140+130*i/limit;
+  $('cursor').setAttribute('transform',`translate(${x} 0)`);
+  dot('udot',x,60-52*u);
+  dot('wdot',x,60-52*w);
+  play.textContent=request?'Pause':i===limit?'Replay':'Play';
+}
+function stop(){
+  cancelAnimationFrame(request);
+  request=null;
+  draw();
+}
+function tick(now){
+  time.value=Math.round((now-start)*.3);
+  if(+time.value>=limit) return stop();
+  draw();
+  request=requestAnimationFrame(tick);
+}
+play.onclick=()=>{
+  if(request) return stop();
+  if(+time.value===limit) time.value=-limit;
+  start=performance.now()-time.value/.3;
+  request=requestAnimationFrame(tick);
+  draw();
+};
+time.oninput=stop;
+$('cusp').onclick=()=>{time.value=0;stop()};
+$('ratio').oninput=build;
+$('front').onchange=()=> $('tracks').style.display=$('front').checked?'':'none';
+$('rear').onchange=()=> $('guide').style.display=$('rear').checked?'':'none';
+function release(){
+  cancelAnimationFrame(request);
+  request=null;
+  time.value=-limit;
+  const forward=$('forward').checked;
+  $('cusp').hidden=forward;
+  $('outcome').textContent=forward
+    ? 'The cart turns as it rolls forwards. Its spin fades and the track straightens out.'
+    : 'The rear midpoint stops briefly while the front wheels keep moving. This is the cusp of the red curve.';
+  $('graph').setAttribute('aria-label',forward
+    ? 'Forward speed increases towards one as angular speed decays towards zero'
+    : 'Signed forward speed passes through zero when angular speed peaks');
+  $('axes').setAttribute('d',forward?'M10 60H270M10 6V114':'M10 60H270M140 6V114');
+  $('zero').setAttribute('x',forward?16:146);
+  for(const [id,fn] of [['u',tanh],['omega',t=>1/cosh(t)]]){
+    const points=Array.from({length:261},(_,i)=>[10+i,60-52*fn(scaledTime((i-130)*limit/130))]);
+    $(id).setAttribute('d',path(points));
+  }
+  build();
+}
+$('forward').onchange=$('backward').onchange=release;
+release();
+// Rotate the complex plane so the cardioid's cusp faces upward.
+function rolling(deg){
+  const a=deg*PI/180, x=-100*sin(a), y=-100*cos(a);
+  return [x,y,x+50*sin(2*a),y+50*cos(2*a)];
+}
+$('heart').setAttribute('d',path(Array.from({length:361},(_,i)=>rolling(i).slice(2))));
+$('angle').oninput=()=>{
+  const [x,y,px,py]=rolling(+$('angle').value);
+  dot('wheel',x,y);
+  dot('pen',px,py);
+  $('radius').setAttribute('d',path([[x,y],[px,py]]));
+  $('degrees').value=$('angle').value+'°';
+};
+$('angle').oninput();
+</script>
+</body>
+</html>
