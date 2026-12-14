@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:44:14+00:00",
+  "generatedAt": "2026-12-14T14:18:42+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -17,9 +17,9 @@
     },
     "upcomingEvents": 1556,
     "eventStatuses": {
-      "resolved": 1195,
+      "resolved": 1194,
       "queued": 10,
-      "review": 226,
+      "review": 227,
       "online": 2,
       "missing": 115,
       "excluded": 8
@@ -227,7 +227,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 25,
+      "eventCount": 26,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -248,12 +248,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-7670c9c8b8e9ff3d",
-          "title": "Der kleine Weihnachtsmann (ab 4 Jahren)",
-          "date": "2026-12-14",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-6"
-        },
-        {
           "id": "karlsruhe-8714bdc733bd1f1c",
           "title": "Der kleine König feiert Weihnachten (ab 3 Jahren)",
           "date": "2026-12-15",
@@ -270,6 +264,12 @@
           "title": "Schöne Bescherung, Olchis (ab 5 Jahren)",
           "date": "2026-12-16",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren"
+        },
+        {
+          "id": "karlsruhe-6c370a55d4d1246f",
+          "title": "Schöne Bescherung, Olchis (ab 5 Jahren)",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-1"
         }
       ]
     },
@@ -7881,142 +7881,6 @@
       ]
     },
     {
-      "key": "venue-ccdff0c1206ea48ea121",
-      "location": "Badisches Staatstheater, Großes Haus",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-4058925",
-        "name": "Badisches Staatstheater",
-        "latitude": 49.004712,
-        "longitude": 8.406662,
-        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4058925",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Hermann-Levi-Platz",
-        "houseNumber": "1",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.807,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3605775457",
-          "name": "Tages- & Abokasse Badisches Staatstheater",
-          "latitude": 49.0051947,
-          "longitude": 8.4042783,
-          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3605775457",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Ettlinger-Tor-Platz",
-          "houseNumber": "1a",
-          "score": 0.708,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 19,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-80ff2e3277d6575e",
-          "title": "Der Zauberer von Oz (Mit Live-DGS-Verdolmetschung durch Taube Performer:innen)",
-          "date": "2026-12-14",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz_mit_live_dgs_verdolmetschung-1"
-        },
-        {
-          "id": "karlsruhe-827f6c9e1aac0f8f",
-          "title": "3. Sinfoniekonzert",
-          "date": "2026-12-14",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/3_sinfoniekonzert-1"
-        },
-        {
-          "id": "karlsruhe-f74ed61110debd68",
-          "title": "Der Zauberer von Oz",
-          "date": "2026-12-15",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-13"
-        },
-        {
-          "id": "karlsruhe-6f4d4c9aa9fa954e",
-          "title": "Der Zauberer von Oz",
-          "date": "2026-12-15",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-14"
-        }
-      ]
-    },
-    {
       "key": "venue-ac6922d27c0ddaae0fe4",
       "location": "Evangelische Kirche Grötzingen",
       "scope": "groetzingen",
@@ -8120,6 +7984,142 @@
           "title": "Christvesper; mit dem Posaunenchor",
           "date": "2026-12-24",
           "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101400-christvesper-mit-dem-posaunenchor/?vt=1&cb-id=118282"
+        }
+      ]
+    },
+    {
+      "key": "venue-ccdff0c1206ea48ea121",
+      "location": "Badisches Staatstheater, Großes Haus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-4058925",
+        "name": "Badisches Staatstheater",
+        "latitude": 49.004712,
+        "longitude": 8.406662,
+        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/4058925",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Hermann-Levi-Platz",
+        "houseNumber": "1",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.807,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3605775457",
+          "name": "Tages- & Abokasse Badisches Staatstheater",
+          "latitude": 49.0051947,
+          "longitude": 8.4042783,
+          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3605775457",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Ettlinger-Tor-Platz",
+          "houseNumber": "1a",
+          "score": 0.708,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 18,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-827f6c9e1aac0f8f",
+          "title": "3. Sinfoniekonzert",
+          "date": "2026-12-14",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/3_sinfoniekonzert-1"
+        },
+        {
+          "id": "karlsruhe-f74ed61110debd68",
+          "title": "Der Zauberer von Oz",
+          "date": "2026-12-15",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-13"
+        },
+        {
+          "id": "karlsruhe-6f4d4c9aa9fa954e",
+          "title": "Der Zauberer von Oz",
+          "date": "2026-12-15",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-14"
+        },
+        {
+          "id": "karlsruhe-ac0410f6b45680f7",
+          "title": "Der Zauberer von Oz",
+          "date": "2026-12-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-15"
         }
       ]
     },
