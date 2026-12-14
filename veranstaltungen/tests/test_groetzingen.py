@@ -26,7 +26,12 @@ class GroetzingenTests(unittest.TestCase):
         self.assertTrue(all('29. Februar' not in r['dateText'] for r in new))
         ball=[e for e in data['events'] if 'Zunftball' in e['title']]
         self.assertEqual([(e['startDate'],e['startTime']) for e in ball],[('2027-01-22','18:33')])
-        self.assertTrue(ball[0]['url'].endswith('_09_12.pdf#page=2'))
+        self.assertEqual(ball[0]['url'],updated[0]['pdfUrl']+'#page=2')
+        room_rows={r['id']:r for r in new if r['id'] in {
+            'annual-2027-021','annual-2027-096','annual-2027-225'}}
+        self.assertEqual(len(room_rows),3)
+        self.assertTrue(all(r['location']=='Niddaraum, Begegnungsstätte Grötzingen'
+                            for r in room_rows.values()))
         before={r['id'] for r in self.snapshots[0]['records']
                 if (r.get('endDate') or r.get('startDate') or '') >= '2026-12-01'}
         after={p['recordId'] for e in data['events'] for p in e['sources']
