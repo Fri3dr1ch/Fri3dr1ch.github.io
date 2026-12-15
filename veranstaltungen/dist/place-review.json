@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:06:54+00:00",
+  "generatedAt": "2026-12-15T14:04:46+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -15,9 +15,9 @@
       "online": 1,
       "resolved": 315
     },
-    "upcomingEvents": 2021,
+    "upcomingEvents": 2022,
     "eventStatuses": {
-      "resolved": 1485,
+      "resolved": 1486,
       "queued": 10,
       "review": 389,
       "missing": 120,
@@ -22196,6 +22196,141 @@
       ]
     },
     {
+      "key": "venue-3f7ef489d52a23f50dd0",
+      "location": "Treffpunkt Bahnhof Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-2847096861",
+        "name": "Bahnhof Grötzingen",
+        "latitude": 49.0061339,
+        "longitude": 8.4927936,
+        "address": "Bahnhof Grötzingen, Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/2847096861",
+        "category": "railway",
+        "type": "station",
+        "street": "",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-node-1661045722",
+          "name": "Grötzingen Bahnhof",
+          "latitude": 49.0061272,
+          "longitude": 8.4926179,
+          "address": "76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1661045722",
+          "category": "railway",
+          "type": "stop",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1662941937",
+          "name": "Grötzingen Bahnhof",
+          "latitude": 49.0062857,
+          "longitude": 8.492295,
+          "address": "Eisenbahnstraße, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1662941937",
+          "category": "railway",
+          "type": "stop",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "Eisenbahnstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-2847096861",
+          "name": "Bahnhof Grötzingen",
+          "latitude": 49.0061339,
+          "longitude": 8.4927936,
+          "address": "Bahnhof Grötzingen, Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/2847096861",
+          "category": "railway",
+          "type": "station",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-4013189192",
+          "name": "Grötzingen Bahnhof",
+          "latitude": 49.0060832,
+          "longitude": 8.4933807,
+          "address": "Eisenbahnstraße, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4013189192",
+          "category": "highway",
+          "type": "bus_stop",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "Eisenbahnstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-335256244",
+          "name": "Grötzingen Bahnhof",
+          "latitude": 49.0059964,
+          "longitude": 8.4931965,
+          "address": "Eisenbahnstraße, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/335256244",
+          "category": "railway",
+          "type": "platform",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Südlich der Pfinz",
+          "street": "Eisenbahnstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "eki-groetzingen"
+      ],
+      "sources": [
+        "Evangelische Kirche Grötzingen"
+      ],
+      "examples": [
+        {
+          "id": "eki-groetzingen-966401-2026-12-18-0800",
+          "title": "Wanderung der Wandergruppe",
+          "date": "2026-12-18",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/966401-wanderung-der-wandergruppe/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1151734-2026-12-18-0900",
+          "title": "Wanderung der Wandergruppe - Bergdörfer Grenzweg",
+          "date": "2026-12-18",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1151734-wanderung-der-wandergruppe-bergdoerfer-grenzweg/?vt=1&cb-id=118282"
+        }
+      ]
+    },
+    {
       "key": "venue-b7fd03bb342bd5ce31e2",
       "location": "VTH Gelände",
       "scope": null,
@@ -33253,135 +33388,6 @@
           "title": "Nachtwächterrundgang",
           "date": "2027-10-15",
           "url": "https://www.walzbachtal.de/veranstaltung/Nachtwaechterrundgang-event-appointment5941"
-        }
-      ]
-    },
-    {
-      "key": "venue-3f7ef489d52a23f50dd0",
-      "location": "Treffpunkt Bahnhof Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-2847096861",
-        "name": "Bahnhof Grötzingen",
-        "latitude": 49.0061339,
-        "longitude": 8.4927936,
-        "address": "Bahnhof Grötzingen, Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/2847096861",
-        "category": "railway",
-        "type": "station",
-        "street": "",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-1661045722",
-          "name": "Grötzingen Bahnhof",
-          "latitude": 49.0061272,
-          "longitude": 8.4926179,
-          "address": "76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1661045722",
-          "category": "railway",
-          "type": "stop",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Südlich der Pfinz",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1662941937",
-          "name": "Grötzingen Bahnhof",
-          "latitude": 49.0062857,
-          "longitude": 8.492295,
-          "address": "Eisenbahnstraße, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1662941937",
-          "category": "railway",
-          "type": "stop",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Südlich der Pfinz",
-          "street": "Eisenbahnstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-2847096861",
-          "name": "Bahnhof Grötzingen",
-          "latitude": 49.0061339,
-          "longitude": 8.4927936,
-          "address": "Bahnhof Grötzingen, Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/2847096861",
-          "category": "railway",
-          "type": "station",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-4013189192",
-          "name": "Grötzingen Bahnhof",
-          "latitude": 49.0060832,
-          "longitude": 8.4933807,
-          "address": "Eisenbahnstraße, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4013189192",
-          "category": "highway",
-          "type": "bus_stop",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Südlich der Pfinz",
-          "street": "Eisenbahnstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-335256244",
-          "name": "Grötzingen Bahnhof",
-          "latitude": 49.0059964,
-          "longitude": 8.4931965,
-          "address": "Eisenbahnstraße, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/335256244",
-          "category": "railway",
-          "type": "platform",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Südlich der Pfinz",
-          "street": "Eisenbahnstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "eki-groetzingen"
-      ],
-      "sources": [
-        "Evangelische Kirche Grötzingen"
-      ],
-      "examples": [
-        {
-          "id": "eki-groetzingen-966401-2026-12-18-0800",
-          "title": "Wanderung der Wandergruppe",
-          "date": "2026-12-18",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/966401-wanderung-der-wandergruppe/?vt=1&cb-id=118282"
         }
       ]
     },
