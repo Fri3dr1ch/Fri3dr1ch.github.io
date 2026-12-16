@@ -4,8 +4,8 @@
     "name": "NaturFreunde Grötzingen",
     "region": "Grötzingen",
     "url": "https://www.naturfreunde-groetzingen.de/",
-    "status": "ok",
-    "lastAttemptAt": "2026-12-16T07:58:51+00:00",
+    "status": "error",
+    "lastAttemptAt": "2026-12-16T08:41:05+00:00",
     "lastSuccessAt": "2026-12-16T07:58:51+00:00",
     "refreshHours": 24,
     "recordCount": 12,
@@ -62,7 +62,9 @@
     "coverageNote": "Ankündigungen einschließlich Bildaushängen manuell geprüft am 2026-12-03. Monatliche Prüfung; Änderungen lösen sofort einen Prüfhinweis aus. Neue Inhalte werden erst nach Kontrolle übernommen.",
     "extractionMethod": "reviewed-manual",
     "llmRequired": false,
-    "coverageStart": "2026-10-11"
+    "coverageStart": "2026-10-11",
+    "lastError": "URLError: <urlopen error timed out>",
+    "retryableFailure": true
   },
   "events": [
     {
