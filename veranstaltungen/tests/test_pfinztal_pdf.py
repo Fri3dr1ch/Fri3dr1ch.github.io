@@ -8,6 +8,7 @@ from unittest.mock import MagicMock, patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import pfinztal_pdf as imp
+from import_local_calendars import SOURCES, carry_pfinztal_year_end, snapshot_from_records
 
 PDF_URL = 'https://pfinztal.de/vereinskalender.pdf'
 HEADERS = [['Beginn', None, 'Ende', None, 'Veranstaltung', 'Ort', 'Verein'],
@@ -104,8 +105,94 @@ class PfinztalPdfTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'nicht eindeutig'):
             imp.pdf_link(page + '<a href="/Veranstaltungskalender_2027.pdf">Weitere Ausgabe</a>')
 
+    @staticmethod
+    def fake_table(rows, boxes=None):
+        boxes = boxes or [[None] * 7 for row in rows]
+        return SimpleNamespace(extract=lambda: [list(row) for row in rows],
+                               rows=[SimpleNamespace(cells=cell_boxes) for cell_boxes in boxes])
+
+    def test_new_edition_accepts_quoted_sections_and_trailing_header_only_pages(self):
+        rows = list(HEADERS)
+        for district in sorted(imp.DISTRICTS):
+            rows.append([f'Termine 2027 "{district}"'] + [None] * 6)
+            rows.append(['06.01.2027', '17:00', '', '', 'Konzert', 'Halle', 'Musikverein'])
+        rows.extend([
+            ['30.01.2027', imp.COORDINATION_TIME, None, None, 'Verbandsspiele', 'Halle', 'VSG'],
+            ['30.01.2027', 'oder', None, None, 'Hammer-Cup', 'Halle', 'ATSV'],
+            ['08.05.2027', '17:00', '', '24:00', 'Musikfest', 'Festplatz', 'Musikverein'],
+        ])
+        notes = 'Änderungen der einzelnen Termine bleiben vorbehalten (Stand 11.12.2026)'
+        page = SimpleNamespace(find_tables=lambda: [self.fake_table(rows)], extract_text=lambda: notes)
+        blank = SimpleNamespace(find_tables=lambda: [self.fake_table(HEADERS)], extract_text=lambda: '')
+        pdf = MagicMock()
+        pdf.__enter__.return_value.pages = [page, blank, blank]
+        with patch.object(imp.pdfplumber, 'open', return_value=pdf):
+            records, metadata = imp.parse_pdf(b'2027 sample', PDF_URL)
+            self.assertEqual(metadata['publishedOn'], '2026-12-11')
+            self.assertEqual(metadata['pagesFetched'], 3)
+            self.assertEqual({r['district'] for r in records}, imp.DISTRICTS)
+            games, hammer, music = records[-3:]
+            self.assertIsNone(games['startTime'])
+            self.assertIsNone(hammer['startDate'])
+            self.assertEqual(hammer['dateCandidates'], ['2027-01-30'])
+            self.assertEqual((music['endDate'], music['endTime']), ('2027-05-08', '00:00'))
+            self.assertEqual(music['endIso'], '2027-05-09T00:00:00+02:00')
+            blank.extract_text = lambda: notes.replace('11.12', '04.12')
+            with self.assertRaisesRegex(ValueError, 'Redaktionsstand'):
+                imp.parse_pdf(b'conflicting edition', PDF_URL)
+        rows[2][0] = 'Termine 2027 "Unbekannt"'
+        with self.assertRaisesRegex(ValueError, 'Unbekannter Pfinztaler Ortsteil'):
+            imp.parse_rows([rows], PDF_URL)
+
+    def test_date_column_geometry_reconstructs_shared_and_unruled_cells(self):
+        rows = HEADERS + [
+            ['09.01.2027', '', '', '', 'Verbandsspiele', 'Halle', 'VSG'],
+            [None, 'ab Vormittag', '', '', 'Christbaumaktion', '', 'CVJM'],
+            [None, '09:30', '', '', 'Konfirmation', 'Kirche', 'Kirchengemeinde'],
+        ]
+        boxes = [
+            [None] * 7,
+            [(0, 0, 1, 1)] + [None] * 6,
+            [(0, 1, 1, 3), None, None, None, (4, 1, 5, 2), None, None],
+            [None, None, None, None, (4, 2, 5, 3), None, None],
+            [None, None, None, None, (4, 3, 5, 4), None, None],
+        ]
+        table = self.fake_table(rows, boxes)
+        table.page = MagicMock()
+        table.page.crop.return_value.extract_text.return_value = '18.04.2027'
+        recovered = imp.table_rows(table)
+        self.assertEqual(recovered[3][0], '09.01.2027')
+        self.assertEqual(recovered[4][0], '18.04.2027')
+        table.page.crop.assert_called_once_with((0, 3, 1, 4))
+
+    def test_year_rollover_keeps_only_live_old_year_events_without_duplicate_previews(self):
+        def event(record_id, day, link):
+            return {'recordId': record_id, 'startDate': day, 'endDate': day,
+                    'title': 'Konzert', 'url': link, 'location': 'Halle', 'organizer': 'Verein'}
+
+        source = SOURCES['pfinztal-vereine']
+        stamp = '2026-12-17T14:00:00+00:00'
+        previous = snapshot_from_records(source, [
+            event('december', '2026-12-24', PDF_URL + '#page=3'),
+            event('past', '2026-12-01', PDF_URL),
+            event('preview', '2027-01-06', PDF_URL),
+        ], stamp)
+        def new_snapshot():
+            return snapshot_from_records(source, [
+                event('january', '2027-01-06', 'https://pfinztal.de/2027.pdf'),
+            ], stamp, {'editionYear': 2027, 'coverageStart': '2027-01-06'})
+
+        first = carry_pfinztal_year_end(new_snapshot(), previous, stamp)
+        self.assertEqual(first['events'][0], previous['events'][0])
+        self.assertEqual([e['startDate'] for e in first['events']], ['2026-12-24', '2027-01-06'])
+        self.assertEqual(first['source']['coverageStart'], '2026-12-24')
+        self.assertEqual(first['source']['recordCount'], 2)
+        self.assertEqual(carry_pfinztal_year_end(new_snapshot(), first, stamp), first)
+        january = carry_pfinztal_year_end(new_snapshot(), first, '2027-01-01T14:00:00+00:00')
+        self.assertEqual(len(january['events']), 1)
+
     def test_new_pdf_hash_is_not_claimed_as_new_human_review(self):
-        page = SimpleNamespace(extract_tables=lambda: [self.table],
+        page = SimpleNamespace(find_tables=lambda: [self.fake_table(self.table)],
                                extract_text=lambda: 'Stand 09.12.2025')
         pdf = MagicMock()
         pdf.__enter__.return_value.pages = [page]
