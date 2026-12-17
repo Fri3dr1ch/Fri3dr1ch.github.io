@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T10:37:55+00:00",
+  "generatedAt": "2026-12-17T13:16:04+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -14,11 +14,11 @@
       "queued": 4,
       "resolved": 304
     },
-    "upcomingEvents": 2035,
+    "upcomingEvents": 2039,
     "eventStatuses": {
-      "resolved": 1497,
+      "resolved": 1500,
       "queued": 11,
-      "review": 393,
+      "review": 394,
       "excluded": 15,
       "missing": 119
     }
@@ -225,7 +225,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 28,
+      "eventCount": 29,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -9781,6 +9781,114 @@
       ]
     },
     {
+      "key": "venue-2b0c0373c265a66eb63a",
+      "location": "PLANET KA Planetarium Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-12813379988",
+        "name": "PLANET KA",
+        "latitude": 49.0039247,
+        "longitude": 8.4304598,
+        "address": "Alter Schlachthof 4, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/12813379988",
+        "category": "amenity",
+        "type": "planetarium",
+        "city": "Karlsruhe",
+        "district": "Oststadt",
+        "locality": "Oststadt Südlicher Teil",
+        "street": "Alter Schlachthof",
+        "houseNumber": "4",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-12813379988",
+          "name": "PLANET KA",
+          "latitude": 49.0039247,
+          "longitude": 8.4304598,
+          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12813379988",
+          "category": "amenity",
+          "type": "planetarium",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Oststadt Südlicher Teil",
+          "street": "Alter Schlachthof",
+          "houseNumber": "4",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119746318",
+          "name": "Alter Schlachthof 4",
+          "latitude": 49.0039151,
+          "longitude": 8.4304661,
+          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119746318",
+          "category": "building",
+          "type": "industrial",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Oststadt Südlicher Teil",
+          "street": "Alter Schlachthof",
+          "houseNumber": "4",
+          "score": 0.286,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 49,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Alter Schlachthof 4",
+          "city": "Karlsruhe",
+          "postalCode": "76131",
+          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/cosmic_flow_yoga_unter_sternen-5"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-1f4ac3bda3d702c4",
+          "title": "Black Marble - Die Erde bei Nacht",
+          "date": "2026-12-17",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/black_marble_die_erde_bei_nacht-5"
+        },
+        {
+          "id": "karlsruhe-5c13aaa10f538e87",
+          "title": "Jenseits des Lichts: Das unsichtbare Universum",
+          "date": "2026-12-17",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/jenseits_des_lichts_das_unsichtbare_universum-7"
+        },
+        {
+          "id": "karlsruhe-2a35df32cc073cde",
+          "title": "Monster im All : Einsteins Raumzeit & das Mysterium schwarzer Löcher",
+          "date": "2026-12-17",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/monster_im_all_einsteins_raumzeit_das-3"
+        },
+        {
+          "id": "karlsruhe-bd8911965d4d5441",
+          "title": "Die Weihnachtsgeschichte",
+          "date": "2026-12-18",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-18"
+        }
+      ]
+    },
+    {
       "key": "venue-310ab22f33af1f3663a7",
       "location": "Pfinztalblick",
       "scope": "soellingen",
@@ -9857,114 +9965,6 @@
       ]
     },
     {
-      "key": "venue-2b0c0373c265a66eb63a",
-      "location": "PLANET KA Planetarium Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-12813379988",
-        "name": "PLANET KA",
-        "latitude": 49.0039247,
-        "longitude": 8.4304598,
-        "address": "Alter Schlachthof 4, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/12813379988",
-        "category": "amenity",
-        "type": "planetarium",
-        "city": "Karlsruhe",
-        "district": "Oststadt",
-        "locality": "Oststadt Südlicher Teil",
-        "street": "Alter Schlachthof",
-        "houseNumber": "4",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-12813379988",
-          "name": "PLANET KA",
-          "latitude": 49.0039247,
-          "longitude": 8.4304598,
-          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12813379988",
-          "category": "amenity",
-          "type": "planetarium",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Oststadt Südlicher Teil",
-          "street": "Alter Schlachthof",
-          "houseNumber": "4",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119746318",
-          "name": "Alter Schlachthof 4",
-          "latitude": 49.0039151,
-          "longitude": 8.4304661,
-          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119746318",
-          "category": "building",
-          "type": "industrial",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Oststadt Südlicher Teil",
-          "street": "Alter Schlachthof",
-          "houseNumber": "4",
-          "score": 0.286,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 48,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Alter Schlachthof 4",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/cosmic_flow_yoga_unter_sternen-5"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-1f4ac3bda3d702c4",
-          "title": "Black Marble - Die Erde bei Nacht",
-          "date": "2026-12-17",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/black_marble_die_erde_bei_nacht-5"
-        },
-        {
-          "id": "karlsruhe-5c13aaa10f538e87",
-          "title": "Jenseits des Lichts: Das unsichtbare Universum",
-          "date": "2026-12-17",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/jenseits_des_lichts_das_unsichtbare_universum-7"
-        },
-        {
-          "id": "karlsruhe-2a35df32cc073cde",
-          "title": "Monster im All : Einsteins Raumzeit & das Mysterium schwarzer Löcher",
-          "date": "2026-12-17",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/monster_im_all_einsteins_raumzeit_das-3"
-        },
-        {
-          "id": "karlsruhe-bd8911965d4d5441",
-          "title": "Die Weihnachtsgeschichte",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-18"
-        }
-      ]
-    },
-    {
       "key": "venue-a320cec499b522deeffe",
       "location": "Bürgertreff Jöhlingen , Walzbachtal",
       "scope": "joehlingen",
@@ -10002,7 +10002,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 47,
+      "eventCount": 46,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -10014,12 +10014,6 @@
         "Walzbachtal · Jöhlingen und Wössingen"
       ],
       "examples": [
-        {
-          "id": "walzbachtal-4662-2026-12-17-1200",
-          "title": "Mittagstisch im Bürgertreff Jöhlingen",
-          "date": "2026-12-17",
-          "url": "https://www.walzbachtal.de/veranstaltung/Mittagstisch-im-Buergertreff-Joehlingen-event-appointment4662"
-        },
         {
           "id": "walzbachtal-6015-2027-01-03-1400",
           "title": "Sonntagscafé im Bürgertreff Jöhlingen",
@@ -10037,6 +10031,12 @@
           "title": "Reparaturtreff im Bürgertreff Jöhlingen",
           "date": "2027-01-23",
           "url": "https://www.walzbachtal.de/veranstaltung/Reparaturtreff-im-Buergertreff-Joehlingen-event-appointment5992"
+        },
+        {
+          "id": "walzbachtal-6004-2027-01-24-1500",
+          "title": "Trauercafé im Bürgertreff Jöhlingen",
+          "date": "2027-01-24",
+          "url": "https://www.walzbachtal.de/veranstaltung/Trauercafe-im-Buergertreff-Joehlingen-event-appointment6004"
         }
       ]
     },
@@ -12204,6 +12204,147 @@
       ]
     },
     {
+      "key": "venue-d781d80b08ee72555a71",
+      "location": "Badisches Staatstheater, INSEL",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-91369026",
+        "name": "INSEL",
+        "latitude": 49.004719,
+        "longitude": 8.3957424,
+        "address": "Karlstraße 49b, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/91369026",
+        "category": "amenity",
+        "type": "theatre",
+        "city": "Karlsruhe",
+        "district": "Südweststadt",
+        "locality": "Südweststadt Östlicher Teil",
+        "street": "Karlstraße",
+        "houseNumber": "49b"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-91369026",
+          "name": "INSEL",
+          "latitude": 49.004719,
+          "longitude": 8.3957424,
+          "address": "Karlstraße 49b, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/91369026",
+          "category": "amenity",
+          "type": "theatre",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Südweststadt Östlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "49b",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.867,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.833,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.73,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 11,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-5b675cd0cab065a7",
+          "title": "Riesen Probleme (Staatstheater entspannt)",
+          "date": "2026-12-18",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/riesen_probleme_staatstheater_entspannt"
+        },
+        {
+          "id": "karlsruhe-269d4c83fe1e4f25",
+          "title": "Habibi, das ist echt! (Vorstellungsausfall)",
+          "date": "2026-12-19",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/habibi_das_ist_echt_vorstellungsausfall"
+        },
+        {
+          "id": "karlsruhe-a9b8bd7730a4ec5c",
+          "title": "Your Turn!",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/your_turn"
+        },
+        {
+          "id": "karlsruhe-8582131a2818cb3e",
+          "title": "Bu sözler bizim – Die Worte gehören uns (Vorstellungsausfall)",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns"
+        }
+      ]
+    },
+    {
       "key": "venue-e97d27c69e39df33d545",
       "location": "Badisches Staatstheater, Kleines Haus",
       "scope": "karlsruhe",
@@ -12412,147 +12553,6 @@
           "title": "Choräle zum Jahresausklang",
           "date": "2029-12-31",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
-        }
-      ]
-    },
-    {
-      "key": "venue-d781d80b08ee72555a71",
-      "location": "Badisches Staatstheater, INSEL",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-91369026",
-        "name": "INSEL",
-        "latitude": 49.004719,
-        "longitude": 8.3957424,
-        "address": "Karlstraße 49b, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/91369026",
-        "category": "amenity",
-        "type": "theatre",
-        "city": "Karlsruhe",
-        "district": "Südweststadt",
-        "locality": "Südweststadt Östlicher Teil",
-        "street": "Karlstraße",
-        "houseNumber": "49b"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-91369026",
-          "name": "INSEL",
-          "latitude": 49.004719,
-          "longitude": 8.3957424,
-          "address": "Karlstraße 49b, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/91369026",
-          "category": "amenity",
-          "type": "theatre",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Südweststadt Östlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "49b",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.867,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.833,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.73,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 10,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-5b675cd0cab065a7",
-          "title": "Riesen Probleme (Staatstheater entspannt)",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/riesen_probleme_staatstheater_entspannt"
-        },
-        {
-          "id": "karlsruhe-269d4c83fe1e4f25",
-          "title": "Habibi, das ist echt! (Vorstellungsausfall)",
-          "date": "2026-12-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/habibi_das_ist_echt_vorstellungsausfall"
-        },
-        {
-          "id": "karlsruhe-a9b8bd7730a4ec5c",
-          "title": "Your Turn!",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/your_turn"
-        },
-        {
-          "id": "karlsruhe-8582131a2818cb3e",
-          "title": "Bu sözler bizim – Die Worte gehören uns (Vorstellungsausfall)",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns"
         }
       ]
     },
@@ -13234,6 +13234,82 @@
       ]
     },
     {
+      "key": "venue-f58b014966ba05efe9ee",
+      "location": "Martinussaal Jöhlingen , Walzbachtal",
+      "scope": "joehlingen",
+      "scopeLabel": "Walzbachtal-Jöhlingen",
+      "status": "resolved",
+      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
+      "method": "publisher",
+      "place": {
+        "id": "walzbachtal-address-2786",
+        "name": "Martinussaal Jöhlingen ",
+        "address": "Bahnhofsstraße 74, 75045 Walzbachtal",
+        "latitude": 49.031924370084,
+        "longitude": 8.5731875896454,
+        "url": "https://www.walzbachtal.de/adresse/Martinussaal-Joehlingen-address2786",
+        "eventUrl": "https://www.walzbachtal.de/veranstaltung/Theaterabende-event-appointment4762",
+        "category": "publisher",
+        "type": "venue",
+        "provenance": "publisher",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "walzbachtal-address-2786",
+          "name": "Martinussaal Jöhlingen ",
+          "address": "Bahnhofsstraße 74, 75045 Walzbachtal",
+          "latitude": 49.031924370084,
+          "longitude": 8.5731875896454,
+          "url": "https://www.walzbachtal.de/adresse/Martinussaal-Joehlingen-address2786",
+          "eventUrl": "https://www.walzbachtal.de/veranstaltung/Theaterabende-event-appointment4762",
+          "category": "publisher",
+          "type": "venue",
+          "provenance": "publisher",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 9,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "walzbachtal"
+      ],
+      "sources": [
+        "Walzbachtal · Jöhlingen und Wössingen"
+      ],
+      "examples": [
+        {
+          "id": "walzbachtal-6110-2027-01-16-1931",
+          "title": "Frohsinn-Fasching",
+          "date": "2027-01-16",
+          "url": "https://www.walzbachtal.de/veranstaltung/Frohsinn-Fasching-event-appointment6110"
+        },
+        {
+          "id": "walzbachtal-5612-2027-01-20-1900",
+          "title": "Koronare Herzkrankheit und Herzinfarkt",
+          "date": "2027-01-20",
+          "url": "https://www.walzbachtal.de/veranstaltung/Koronare-Herzkrankheit-und-Herzinfarkt-event-appointment5612"
+        },
+        {
+          "id": "walzbachtal-6236-2027-02-17-1900",
+          "title": "Demenz – eine Krankheit mit vielerlei Symptomen",
+          "date": "2027-02-17",
+          "url": "https://www.walzbachtal.de/veranstaltung/Demenz-eine-Krankheit-mit-vielerlei-Symptomen-event-appointment6236"
+        },
+        {
+          "id": "walzbachtal-5590-2027-03-03-1900",
+          "title": "Psychische Krisen – Wie Sie Warnsignale erkennen und Hilfe finden können",
+          "date": "2027-03-03",
+          "url": "https://www.walzbachtal.de/veranstaltung/Psychische-Krisen-Wie-Sie-Warnsignale-erkennen-und-Hilfe-finden-koennen-event-appointment5590"
+        }
+      ]
+    },
+    {
       "key": "venue-37278729f425eaf2b6e9",
       "location": "Niddaraum, Begegnungsstätte Grötzingen",
       "scope": "groetzingen",
@@ -13509,82 +13585,6 @@
           "title": "Theaterabend",
           "date": "2027-03-14",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=7"
-        }
-      ]
-    },
-    {
-      "key": "venue-f58b014966ba05efe9ee",
-      "location": "Martinussaal Jöhlingen , Walzbachtal",
-      "scope": "joehlingen",
-      "scopeLabel": "Walzbachtal-Jöhlingen",
-      "status": "resolved",
-      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
-      "method": "publisher",
-      "place": {
-        "id": "walzbachtal-address-2786",
-        "name": "Martinussaal Jöhlingen ",
-        "address": "Bahnhofsstraße 74, 75045 Walzbachtal",
-        "latitude": 49.031924370084,
-        "longitude": 8.5731875896454,
-        "url": "https://www.walzbachtal.de/adresse/Martinussaal-Joehlingen-address2786",
-        "eventUrl": "https://www.walzbachtal.de/veranstaltung/Theaterabende-event-appointment4762",
-        "category": "publisher",
-        "type": "venue",
-        "provenance": "publisher",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "walzbachtal-address-2786",
-          "name": "Martinussaal Jöhlingen ",
-          "address": "Bahnhofsstraße 74, 75045 Walzbachtal",
-          "latitude": 49.031924370084,
-          "longitude": 8.5731875896454,
-          "url": "https://www.walzbachtal.de/adresse/Martinussaal-Joehlingen-address2786",
-          "eventUrl": "https://www.walzbachtal.de/veranstaltung/Theaterabende-event-appointment4762",
-          "category": "publisher",
-          "type": "venue",
-          "provenance": "publisher",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 8,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "walzbachtal"
-      ],
-      "sources": [
-        "Walzbachtal · Jöhlingen und Wössingen"
-      ],
-      "examples": [
-        {
-          "id": "walzbachtal-6110-2027-01-16-1931",
-          "title": "Frohsinn-Fasching",
-          "date": "2027-01-16",
-          "url": "https://www.walzbachtal.de/veranstaltung/Frohsinn-Fasching-event-appointment6110"
-        },
-        {
-          "id": "walzbachtal-5612-2027-01-20-1900",
-          "title": "Koronare Herzkrankheit und Herzinfarkt",
-          "date": "2027-01-20",
-          "url": "https://www.walzbachtal.de/veranstaltung/Koronare-Herzkrankheit-und-Herzinfarkt-event-appointment5612"
-        },
-        {
-          "id": "walzbachtal-5590-2027-03-03-1900",
-          "title": "Psychische Krisen – Wie Sie Warnsignale erkennen und Hilfe finden können",
-          "date": "2027-03-03",
-          "url": "https://www.walzbachtal.de/veranstaltung/Psychische-Krisen-Wie-Sie-Warnsignale-erkennen-und-Hilfe-finden-koennen-event-appointment5590"
-        },
-        {
-          "id": "walzbachtal-5635-2027-04-21-1900",
-          "title": "Die sieben Geschenke der Erinnerung - was uns unsere Lebenserinnerungen heute schenken wollen",
-          "date": "2027-04-21",
-          "url": "https://www.walzbachtal.de/veranstaltung/Die-sieben-Geschenke-der-Erinnerung-was-uns-unsere-Lebenserinnerungen-heute-schenken-wollen-event-appointment5635"
         }
       ]
     },
@@ -15201,10 +15201,10 @@
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-7"
         },
         {
-          "id": "karlsruhe-aea6d977a8526ed1",
+          "id": "karlsruhe-099b9943ea903e8f",
           "title": "Show must go on",
           "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-8"
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6"
         }
       ]
     },
@@ -21028,6 +21028,144 @@
           "title": "Weihnachtliche Klänge auf dem Neuen Friedhof Jöhlingen",
           "date": "2027-12-24",
           "url": "https://www.walzbachtal.de/veranstaltung/Weihnachtliche-Klaenge-auf-dem-Neuen-Friedhof-Joehlingen-event-appointment6116"
+        }
+      ]
+    },
+    {
+      "key": "venue-55a637b860677ead49f3",
+      "location": "Orgelfabrik (OrgelFabrikHalle)",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-12458900144",
+        "name": "Orgelfabrik",
+        "latitude": 48.9978755,
+        "longitude": 8.4716673,
+        "address": "Am Stadtgraben, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/12458900144",
+        "category": "amenity",
+        "type": "community_centre",
+        "street": "Am Stadtgraben",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-node-12458900134",
+          "name": "Kulturzentrum Orgelfabrik",
+          "latitude": 48.9978477,
+          "longitude": 8.4718678,
+          "address": "Weiherhof, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458900134",
+          "category": "information",
+          "type": "board",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Weiherhof",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12458900135",
+          "name": "Orgelfabrik",
+          "latitude": 48.9978139,
+          "longitude": 8.4718127,
+          "address": "Weiherhof, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458900135",
+          "category": "information",
+          "type": "board",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Weiherhof",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12458900144",
+          "name": "Orgelfabrik",
+          "latitude": 48.9978755,
+          "longitude": 8.4716673,
+          "address": "Am Stadtgraben, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458900144",
+          "category": "amenity",
+          "type": "community_centre",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Am Stadtgraben",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12458903415",
+          "name": "Kulturzentrum Orgelfabrik",
+          "latitude": 48.9979313,
+          "longitude": 8.47122,
+          "address": "Amthausstraße, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458903415",
+          "category": "information",
+          "type": "board",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Amthausstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12458900137",
+          "name": "Orgelfabrik Verein",
+          "latitude": 48.9978389,
+          "longitude": 8.4715895,
+          "address": "Amthausstraße 17 19, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12458900137",
+          "category": "club",
+          "type": "history",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Amthausstraße",
+          "houseNumber": "17 19",
+          "score": 0.652,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "durlach"
+      ],
+      "sources": [
+        "Durlacher.de · Durlacher Kalender"
+      ],
+      "examples": [
+        {
+          "id": "durlach-12166-2026-12-18-1600",
+          "title": "Abfahrten von Durlach (Ausstellung)",
+          "date": "2026-12-18",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12166&tx_events2_events%5Btimestamp%5D=1797606000&cHash=266f59c94adaf89c753b960bd7b541fb"
+        },
+        {
+          "id": "durlach-12178-2026-12-20-1930",
+          "title": "Are Women People? Liedperformance",
+          "date": "2026-12-20",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12178&tx_events2_events%5Btimestamp%5D=1797791400&cHash=70e51589d33049233dace180adc68964"
         }
       ]
     },
@@ -29946,138 +30084,6 @@
           "title": "„Es gibt keine verlorene Zeit.“",
           "date": "2026-12-17",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/es_gibt_keine_verlorene_zeit-3"
-        }
-      ]
-    },
-    {
-      "key": "venue-55a637b860677ead49f3",
-      "location": "Orgelfabrik (OrgelFabrikHalle)",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-12458900144",
-        "name": "Orgelfabrik",
-        "latitude": 48.9978755,
-        "longitude": 8.4716673,
-        "address": "Am Stadtgraben, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/12458900144",
-        "category": "amenity",
-        "type": "community_centre",
-        "street": "Am Stadtgraben",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-12458900134",
-          "name": "Kulturzentrum Orgelfabrik",
-          "latitude": 48.9978477,
-          "longitude": 8.4718678,
-          "address": "Weiherhof, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900134",
-          "category": "information",
-          "type": "board",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Weiherhof",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900135",
-          "name": "Orgelfabrik",
-          "latitude": 48.9978139,
-          "longitude": 8.4718127,
-          "address": "Weiherhof, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900135",
-          "category": "information",
-          "type": "board",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Weiherhof",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900144",
-          "name": "Orgelfabrik",
-          "latitude": 48.9978755,
-          "longitude": 8.4716673,
-          "address": "Am Stadtgraben, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900144",
-          "category": "amenity",
-          "type": "community_centre",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Am Stadtgraben",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458903415",
-          "name": "Kulturzentrum Orgelfabrik",
-          "latitude": 48.9979313,
-          "longitude": 8.47122,
-          "address": "Amthausstraße, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458903415",
-          "category": "information",
-          "type": "board",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Amthausstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-12458900137",
-          "name": "Orgelfabrik Verein",
-          "latitude": 48.9978389,
-          "longitude": 8.4715895,
-          "address": "Amthausstraße 17 19, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12458900137",
-          "category": "club",
-          "type": "history",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Amthausstraße",
-          "houseNumber": "17 19",
-          "score": 0.652,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-12166-2026-12-18-1600",
-          "title": "Abfahrten von Durlach (Ausstellung)",
-          "date": "2026-12-18",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12166&tx_events2_events%5Btimestamp%5D=1797606000&cHash=266f59c94adaf89c753b960bd7b541fb"
         }
       ]
     },
