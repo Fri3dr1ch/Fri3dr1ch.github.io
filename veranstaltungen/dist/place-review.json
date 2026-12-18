@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T10:05:30+00:00",
+  "generatedAt": "2026-12-18T12:54:36+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -14,9 +14,9 @@
       "queued": 4,
       "resolved": 297
     },
-    "upcomingEvents": 2030,
+    "upcomingEvents": 2029,
     "eventStatuses": {
-      "resolved": 1493,
+      "resolved": 1492,
       "review": 393,
       "queued": 10,
       "excluded": 15,
@@ -17716,90 +17716,6 @@
       ]
     },
     {
-      "key": "venue-57fc2c451cd44a63b2e2",
-      "location": "Kleine Kirche Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-90034224",
-        "name": "Kleine Kirche",
-        "latitude": 49.0092404,
-        "longitude": 8.4053095,
-        "address": "Kaiserstraße 131, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/90034224",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-Ost",
-        "locality": "Innenstadt-Ost Südwestlicher Teil",
-        "street": "Kaiserstraße",
-        "houseNumber": "131",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-90034224",
-          "name": "Kleine Kirche",
-          "latitude": 49.0092404,
-          "longitude": 8.4053095,
-          "address": "Kaiserstraße 131, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/90034224",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "131",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Kaiserstraße 131 nähe Marktplatz",
-          "city": "Karlsruhe",
-          "postalCode": "",
-          "address": "Kaiserstraße 131 nähe Marktplatz, Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-9"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-35f1a5787e761515",
-          "title": "Mittagskonzert",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/mittagskonzert-3"
-        },
-        {
-          "id": "karlsruhe-6fdfeca7881ffd43",
-          "title": "Musikalische Sternstunde für Klein und Groß",
-          "date": "2026-12-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/musikalische_sternstunde_fur_klein_und_gro-1"
-        },
-        {
-          "id": "karlsruhe-4d86d205b851beef",
-          "title": "Konzert zum Jahresausklang",
-          "date": "2026-12-31",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/konzert_zum_jahresausklang"
-        }
-      ]
-    },
-    {
       "key": "venue-7150afa2fecdca1a44ed",
       "location": "Laurentiuskirche Hagsfeld",
       "scope": null,
@@ -18721,6 +18637,132 @@
           "title": "Blind Date mit einem Buch",
           "date": "2027-02-08",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/blind_date_mit_einem_buch"
+        }
+      ]
+    },
+    {
+      "key": "venue-c41713fa170d8335f8ff",
+      "location": "Stadtmuseum im Prinz-Max-Palais",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-659502171",
+        "name": "Stadtmuseum",
+        "latitude": 49.0111502,
+        "longitude": 8.3948343,
+        "address": "Karlstraße 10, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/659502171",
+        "category": "tourism",
+        "type": "museum",
+        "street": "Karlstraße",
+        "houseNumber": "10"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-659502171",
+          "name": "Stadtmuseum",
+          "latitude": 49.0111502,
+          "longitude": 8.3948343,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/659502171",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-90051674",
+          "name": "Prinz-Max-Palais",
+          "latitude": 49.0111857,
+          "longitude": 8.3947581,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/90051674",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-375691054",
+          "name": "Kinder- und Jugendbibliothek im Prinz-Max-Palais",
+          "latitude": 49.0112378,
+          "longitude": 8.3948222,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/375691054",
+          "category": "amenity",
+          "type": "library",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.564,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13139732301",
+          "name": "Sternwarte Karlsruhe auf dem Max-Planck-Gymnasium",
+          "latitude": 48.9763189,
+          "longitude": 8.414519,
+          "address": "Krokusweg 49, 76199 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13139732301",
+          "category": "tourism",
+          "type": "viewpoint",
+          "city": "Karlsruhe",
+          "district": "Rüppurr",
+          "locality": "Gartenstadt",
+          "street": "Krokusweg",
+          "houseNumber": "49",
+          "score": 0.4,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 3,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-53da7f486439ffb9",
+          "title": "Lost Places in Karlsruhe. Fotografien von Harald Wacker",
+          "date": "2026-07-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker"
+        },
+        {
+          "id": "karlsruhe-427983469217b4c2",
+          "title": "Prinz-Max-Palais. Ein Haus erzählt Geschichte(n)",
+          "date": "2026-10-01",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/prinz_max_palais_ein_haus_erzahlt_geschichten"
+        },
+        {
+          "id": "karlsruhe-f536a9158383e595",
+          "title": "Lost Places in Karlsruhe. Fotografien von Harald Wacker",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker-12"
         }
       ]
     },
@@ -20443,38 +20485,44 @@
       ]
     },
     {
-      "key": "venue-c5575bc5a8f17cbe3032",
-      "location": "Kirchplatz an der Bachbühne",
-      "scope": "weingarten",
-      "scopeLabel": "Weingarten (Baden)",
+      "key": "venue-57fc2c451cd44a63b2e2",
+      "location": "Kleine Kirche Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
       "status": "resolved",
-      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
-      "method": "publisher",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
       "place": {
-        "id": "weingarten-location-1104",
-        "name": "Kirchplatz an der Bachbühne",
-        "latitude": 49.051402,
-        "longitude": 8.5323891,
-        "address": "Kirchstraße  76356 Weingarten (Baden)",
-        "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-        "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-        "category": "publisher",
-        "type": "venue",
-        "provenance": "publisher",
+        "id": "osm-way-90034224",
+        "name": "Kleine Kirche",
+        "latitude": 49.0092404,
+        "longitude": 8.4053095,
+        "address": "Kaiserstraße 131, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/90034224",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "city": "Karlsruhe",
+        "district": "Innenstadt-Ost",
+        "locality": "Innenstadt-Ost Südwestlicher Teil",
+        "street": "Kaiserstraße",
+        "houseNumber": "131",
         "outsideContext": false
       },
       "candidates": [
         {
-          "id": "weingarten-location-1104",
-          "name": "Kirchplatz an der Bachbühne",
-          "latitude": 49.051402,
-          "longitude": 8.5323891,
-          "address": "Kirchstraße  76356 Weingarten (Baden)",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-          "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-          "category": "publisher",
-          "type": "venue",
-          "provenance": "publisher",
+          "id": "osm-way-90034224",
+          "name": "Kleine Kirche",
+          "latitude": 49.0092404,
+          "longitude": 8.4053095,
+          "address": "Kaiserstraße 131, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/90034224",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kaiserstraße",
+          "houseNumber": "131",
           "score": 1.0,
           "exact": true,
           "outsideContext": false
@@ -20482,27 +20530,35 @@
       ],
       "eventCount": 2,
       "reviewNote": "",
-      "sourceAddresses": [],
+      "sourceAddresses": [
+        {
+          "street": "Kaiserstraße 131 nähe Marktplatz",
+          "city": "Karlsruhe",
+          "postalCode": "",
+          "address": "Kaiserstraße 131 nähe Marktplatz, Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-9"
+        }
+      ],
       "organizer": "",
       "sourceContext": null,
       "sourceIds": [
-        "weingarten"
+        "karlsruhe"
       ],
       "sources": [
-        "Gemeinde Weingarten (Baden)"
+        "Stadt Karlsruhe"
       ],
       "examples": [
         {
-          "id": "weingarten-1104-2026-12-18-0800",
-          "title": "Weingartener Marktzeit",
-          "date": "2026-12-18",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit"
+          "id": "karlsruhe-6fdfeca7881ffd43",
+          "title": "Musikalische Sternstunde für Klein und Groß",
+          "date": "2026-12-19",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/musikalische_sternstunde_fur_klein_und_gro-1"
         },
         {
-          "id": "weingarten-1106-2026-12-23-0800",
-          "title": "Weingartener Marktzeit",
-          "date": "2026-12-23",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1106/weingartener-marktzeit"
+          "id": "karlsruhe-4d86d205b851beef",
+          "title": "Konzert zum Jahresausklang",
+          "date": "2026-12-31",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/konzert_zum_jahresausklang"
         }
       ]
     },
@@ -21619,126 +21675,6 @@
           "title": "Onleihe Sprechstunde",
           "date": "2026-12-23",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-132"
-        }
-      ]
-    },
-    {
-      "key": "venue-c41713fa170d8335f8ff",
-      "location": "Stadtmuseum im Prinz-Max-Palais",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-659502171",
-        "name": "Stadtmuseum",
-        "latitude": 49.0111502,
-        "longitude": 8.3948343,
-        "address": "Karlstraße 10, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/659502171",
-        "category": "tourism",
-        "type": "museum",
-        "street": "Karlstraße",
-        "houseNumber": "10"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-659502171",
-          "name": "Stadtmuseum",
-          "latitude": 49.0111502,
-          "longitude": 8.3948343,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/659502171",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-90051674",
-          "name": "Prinz-Max-Palais",
-          "latitude": 49.0111857,
-          "longitude": 8.3947581,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/90051674",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-375691054",
-          "name": "Kinder- und Jugendbibliothek im Prinz-Max-Palais",
-          "latitude": 49.0112378,
-          "longitude": 8.3948222,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/375691054",
-          "category": "amenity",
-          "type": "library",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.564,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13139732301",
-          "name": "Sternwarte Karlsruhe auf dem Max-Planck-Gymnasium",
-          "latitude": 48.9763189,
-          "longitude": 8.414519,
-          "address": "Krokusweg 49, 76199 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13139732301",
-          "category": "tourism",
-          "type": "viewpoint",
-          "city": "Karlsruhe",
-          "district": "Rüppurr",
-          "locality": "Gartenstadt",
-          "street": "Krokusweg",
-          "houseNumber": "49",
-          "score": 0.4,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-53da7f486439ffb9",
-          "title": "Lost Places in Karlsruhe. Fotografien von Harald Wacker",
-          "date": "2026-07-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker"
-        },
-        {
-          "id": "karlsruhe-f536a9158383e595",
-          "title": "Lost Places in Karlsruhe. Fotografien von Harald Wacker",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker-12"
         }
       ]
     },
@@ -27689,6 +27625,64 @@
           "title": "Kinderland St. Stephan",
           "date": "2026-11-23",
           "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/kinderland_st_stephan"
+        }
+      ]
+    },
+    {
+      "key": "venue-c5575bc5a8f17cbe3032",
+      "location": "Kirchplatz an der Bachbühne",
+      "scope": "weingarten",
+      "scopeLabel": "Weingarten (Baden)",
+      "status": "resolved",
+      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
+      "method": "publisher",
+      "place": {
+        "id": "weingarten-location-1104",
+        "name": "Kirchplatz an der Bachbühne",
+        "latitude": 49.051402,
+        "longitude": 8.5323891,
+        "address": "Kirchstraße  76356 Weingarten (Baden)",
+        "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
+        "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
+        "category": "publisher",
+        "type": "venue",
+        "provenance": "publisher",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "weingarten-location-1104",
+          "name": "Kirchplatz an der Bachbühne",
+          "latitude": 49.051402,
+          "longitude": 8.5323891,
+          "address": "Kirchstraße  76356 Weingarten (Baden)",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
+          "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
+          "category": "publisher",
+          "type": "venue",
+          "provenance": "publisher",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "weingarten"
+      ],
+      "sources": [
+        "Gemeinde Weingarten (Baden)"
+      ],
+      "examples": [
+        {
+          "id": "weingarten-1106-2026-12-23-0800",
+          "title": "Weingartener Marktzeit",
+          "date": "2026-12-23",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1106/weingartener-marktzeit"
         }
       ]
     },
