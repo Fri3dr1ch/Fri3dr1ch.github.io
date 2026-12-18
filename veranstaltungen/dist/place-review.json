@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T05:30:39+00:00",
+  "generatedAt": "2026-12-18T10:05:30+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -9,14 +9,14 @@
     "venues": 500,
     "venueStatuses": {
       "missing": 7,
-      "review": 185,
+      "review": 186,
       "excluded": 6,
       "queued": 4,
-      "resolved": 298
+      "resolved": 297
     },
-    "upcomingEvents": 2027,
+    "upcomingEvents": 2030,
     "eventStatuses": {
-      "resolved": 1490,
+      "resolved": 1493,
       "review": 393,
       "queued": 10,
       "excluded": 15,
@@ -225,7 +225,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 30,
+      "eventCount": 28,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -246,18 +246,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-1fdbad5f53ceb63d",
-          "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren"
-        },
-        {
-          "id": "karlsruhe-fd60ee4360b16740",
-          "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-1"
-        },
-        {
           "id": "karlsruhe-b03ad9313b0bab0b",
           "title": "Schöne Bescherung, Olchis (ab 5 Jahren)",
           "date": "2026-12-19",
@@ -268,6 +256,18 @@
           "title": "Schöne Bescherung, Olchis (ab 5 Jahren)",
           "date": "2026-12-19",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/schone_bescherung_olchis_ab_5_jahren-5"
+        },
+        {
+          "id": "karlsruhe-f89779470b9a9993",
+          "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-2"
+        },
+        {
+          "id": "karlsruhe-9eaf4a38ca7eb391",
+          "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-3"
         }
       ]
     },
@@ -1272,6 +1272,54 @@
       ]
     },
     {
+      "key": "venue-ef2dad7582f27b43ee5f",
+      "location": "Gottesdienst an einem anderen Ort - siehe Ankündigung",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "review",
+      "reason": "Kein ausreichend bestimmter Ortskontext.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 4,
+      "reviewNote": "Diese Angabe steht für wechselnde Orte. Das Friedensgebet am 19. Februar 2027 findet laut eigener Terminbeschreibung in St. Margaretha Wolfartsweier statt.",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1134038",
+          "title": "Ök. Friedensgebet",
+          "date": "2026-12-18",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1134038-oek-friedensgebet/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-923541",
+          "title": "Krippenspiel",
+          "date": "2026-12-24",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923541-krippenspiel/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1155226",
+          "title": "Ök. Friedensgebet",
+          "date": "2027-01-08",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1155226-oek-friedensgebet/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1120731",
+          "title": "Ök. Friedensgebet",
+          "date": "2027-03-05",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120731-oek-friedensgebet/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
       "key": "venue-ec66e5e825392bad4497",
       "location": "Kath. Kirche Heilig Kreuz, Grötzingen",
       "scope": "groetzingen",
@@ -1675,48 +1723,6 @@
           "title": "Fischerfest",
           "date": "2027-06-13",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3001"
-        }
-      ]
-    },
-    {
-      "key": "venue-ef2dad7582f27b43ee5f",
-      "location": "Gottesdienst an einem anderen Ort - siehe Ankündigung",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "review",
-      "reason": "Kein ausreichend bestimmter Ortskontext.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "Diese Angabe steht für wechselnde Orte. Das Friedensgebet am 19. Februar 2027 findet laut eigener Terminbeschreibung in St. Margaretha Wolfartsweier statt.",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1134038",
-          "title": "Ök. Friedensgebet",
-          "date": "2026-12-18",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1134038-oek-friedensgebet/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-923541",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923541-krippenspiel/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1120731",
-          "title": "Ök. Friedensgebet",
-          "date": "2027-03-05",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1120731-oek-friedensgebet/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -4667,6 +4673,36 @@
           "title": "Sommerfest",
           "date": "2027-08-06",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3083"
+        }
+      ]
+    },
+    {
+      "key": "venue-ccef38ead0e10002267f",
+      "location": "Edith-Stein-Saal im Kath. Kinderg. Stupferich, Stupferich",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "review",
+      "reason": "Kein ausreichend bestimmter Ortskontext.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1155543",
+          "title": "Ökumenische Bibelwoche",
+          "date": "2027-01-30",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1155543-oekumenische-bibelwoche/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -11453,6 +11489,67 @@
       ]
     },
     {
+      "key": "venue-810de3561ebd9f12e090",
+      "location": "Evang. Gemeindehaus Palmbach, Palmbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-100292911",
+        "name": "Evangelisches Gemeindehaus",
+        "latitude": 48.9456511,
+        "longitude": 8.4818419,
+        "address": "Waldenserstraße 25, 76228 Karlsruhe-Palmbach",
+        "url": "https://www.openstreetmap.org/way/100292911",
+        "category": "building",
+        "type": "yes",
+        "street": "Waldenserstraße",
+        "houseNumber": "25",
+        "city": "Karlsruhe",
+        "district": "Palmbach"
+      },
+      "candidates": [],
+      "eventCount": 13,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1113120",
+          "title": "Gottesdienst-Werkstatt",
+          "date": "2027-01-04",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1113120-gottesdienst-werkstatt/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1047992",
+          "title": "Konfi B Nachmittag",
+          "date": "2027-01-13",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1047992-konfi-b-nachmittag/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1047977",
+          "title": "Konfi A Nachmittag",
+          "date": "2027-01-20",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1047977-konfi-a-nachmittag/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1101850",
+          "title": "Seniorentreff Palmbach",
+          "date": "2027-01-26",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1101850-seniorentreff-palmbach/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
       "key": "venue-acaf10b1317313ec992a",
       "location": "Evang. Gemeindezentrum Wolfartsweier, Wolfartsweier",
       "scope": null,
@@ -11768,67 +11865,6 @@
           "title": "Winterspielplatz",
           "date": "2027-02-26",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12835"
-        }
-      ]
-    },
-    {
-      "key": "venue-810de3561ebd9f12e090",
-      "location": "Evang. Gemeindehaus Palmbach, Palmbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-100292911",
-        "name": "Evangelisches Gemeindehaus",
-        "latitude": 48.9456511,
-        "longitude": 8.4818419,
-        "address": "Waldenserstraße 25, 76228 Karlsruhe-Palmbach",
-        "url": "https://www.openstreetmap.org/way/100292911",
-        "category": "building",
-        "type": "yes",
-        "street": "Waldenserstraße",
-        "houseNumber": "25",
-        "city": "Karlsruhe",
-        "district": "Palmbach"
-      },
-      "candidates": [],
-      "eventCount": 12,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1113120",
-          "title": "Gottesdienst-Werkstatt",
-          "date": "2027-01-04",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1113120-gottesdienst-werkstatt/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1047992",
-          "title": "Konfi B Nachmittag",
-          "date": "2027-01-13",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1047992-konfi-b-nachmittag/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1047977",
-          "title": "Konfi A Nachmittag",
-          "date": "2027-01-20",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1047977-konfi-a-nachmittag/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1101850",
-          "title": "Seniorentreff Palmbach",
-          "date": "2027-01-26",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1101850-seniorentreff-palmbach/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -12155,6 +12191,82 @@
       ]
     },
     {
+      "key": "venue-418c8561f52820e3f2e4",
+      "location": "Marktbrücke Weingarten",
+      "scope": "weingarten",
+      "scopeLabel": "Weingarten (Baden)",
+      "status": "resolved",
+      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
+      "method": "publisher",
+      "place": {
+        "id": "weingarten-location-1004",
+        "name": "Marktbrücke Weingarten",
+        "latitude": 49.05131373258907,
+        "longitude": 8.532042503356935,
+        "address": "",
+        "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang",
+        "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang",
+        "category": "publisher",
+        "type": "venue",
+        "provenance": "publisher",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "weingarten-location-1004",
+          "name": "Marktbrücke Weingarten",
+          "latitude": 49.05131373258907,
+          "longitude": 8.532042503356935,
+          "address": "",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang",
+          "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang",
+          "category": "publisher",
+          "type": "venue",
+          "provenance": "publisher",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 11,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "weingarten"
+      ],
+      "sources": [
+        "Gemeinde Weingarten (Baden)"
+      ],
+      "examples": [
+        {
+          "id": "weingarten-1004-2026-12-31-1200",
+          "title": "Choräle zum Jahresausklang",
+          "date": "2026-12-31",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
+        },
+        {
+          "id": "weingarten-1004-2027-12-31-1830",
+          "title": "Choräle zum Jahresausklang",
+          "date": "2027-12-31",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
+        },
+        {
+          "id": "weingarten-1004-2028-12-31-1200",
+          "title": "Choräle zum Jahresausklang",
+          "date": "2028-12-31",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
+        },
+        {
+          "id": "weingarten-1004-2029-12-31-1200",
+          "title": "Choräle zum Jahresausklang",
+          "date": "2029-12-31",
+          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
+        }
+      ]
+    },
+    {
       "key": "venue-e97d27c69e39df33d545",
       "location": "Badisches Staatstheater, Kleines Haus",
       "scope": "karlsruhe",
@@ -12252,7 +12364,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 11,
+      "eventCount": 10,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -12264,12 +12376,6 @@
         "Stadt Karlsruhe"
       ],
       "examples": [
-        {
-          "id": "karlsruhe-0f6b60a16bb03225",
-          "title": "Die Welle",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_welle-1"
-        },
         {
           "id": "karlsruhe-786612e7fe6fa3b0",
           "title": "Der zerbrochne Krug",
@@ -12287,82 +12393,12 @@
           "title": "1. Kammerkonzert Extra",
           "date": "2026-12-20",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/1_kammerkonzert_extra"
-        }
-      ]
-    },
-    {
-      "key": "venue-418c8561f52820e3f2e4",
-      "location": "Marktbrücke Weingarten",
-      "scope": "weingarten",
-      "scopeLabel": "Weingarten (Baden)",
-      "status": "resolved",
-      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
-      "method": "publisher",
-      "place": {
-        "id": "weingarten-location-1004",
-        "name": "Marktbrücke Weingarten",
-        "latitude": 49.05131373258907,
-        "longitude": 8.532042503356935,
-        "address": "",
-        "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang",
-        "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang",
-        "category": "publisher",
-        "type": "venue",
-        "provenance": "publisher",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "weingarten-location-1004",
-          "name": "Marktbrücke Weingarten",
-          "latitude": 49.05131373258907,
-          "longitude": 8.532042503356935,
-          "address": "",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang",
-          "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang",
-          "category": "publisher",
-          "type": "venue",
-          "provenance": "publisher",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 11,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "weingarten"
-      ],
-      "sources": [
-        "Gemeinde Weingarten (Baden)"
-      ],
-      "examples": [
-        {
-          "id": "weingarten-1004-2026-12-31-1200",
-          "title": "Choräle zum Jahresausklang",
-          "date": "2026-12-31",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
         },
         {
-          "id": "weingarten-1004-2027-12-31-1830",
-          "title": "Choräle zum Jahresausklang",
-          "date": "2027-12-31",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
-        },
-        {
-          "id": "weingarten-1004-2028-12-31-1200",
-          "title": "Choräle zum Jahresausklang",
-          "date": "2028-12-31",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
-        },
-        {
-          "id": "weingarten-1004-2029-12-31-1200",
-          "title": "Choräle zum Jahresausklang",
-          "date": "2029-12-31",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1004/choraele-zum-jahresausklang"
+          "id": "karlsruhe-aee3025cf4e35664",
+          "title": "Macbeth",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/macbeth-3"
         }
       ]
     },
@@ -14810,10 +14846,10 @@
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-7"
         },
         {
-          "id": "karlsruhe-099b9943ea903e8f",
+          "id": "karlsruhe-aea6d977a8526ed1",
           "title": "Show must go on",
           "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6"
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-8"
         }
       ]
     },
@@ -17486,6 +17522,147 @@
       ]
     },
     {
+      "key": "venue-389f07a15fc328c26527",
+      "location": "Karlsburg (Pfinzgaumuseum) Pfinztalstraße 9 76227 Karlsruhe",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-4799734265",
+        "name": "Pfinzgaumuseum",
+        "latitude": 48.9984162,
+        "longitude": 8.4738459,
+        "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/4799734265",
+        "category": "tourism",
+        "type": "museum",
+        "street": "Pfinztalstraße",
+        "houseNumber": "9"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-4799734265",
+          "name": "Pfinzgaumuseum",
+          "latitude": 48.9984162,
+          "longitude": 8.4738459,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4799734265",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-23229362",
+          "name": "Karlsburg",
+          "latitude": 48.998476,
+          "longitude": 8.4738226,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/23229362",
+          "category": "building",
+          "type": "public",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-10294884305",
+          "name": "Trausaal Karlsburg Standesamt Durlach",
+          "latitude": 48.9988361,
+          "longitude": 8.4739368,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/10294884305",
+          "category": "office",
+          "type": "government",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.39,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-5782635777",
+          "name": "Karlsburg",
+          "latitude": 48.998607,
+          "longitude": 8.4744796,
+          "address": "Karlsburgstraße, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/5782635777",
+          "category": "highway",
+          "type": "bus_stop",
+          "street": "Karlsburgstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-764051158",
+          "name": "Karlsburg",
+          "latitude": 48.9988286,
+          "longitude": 8.4740299,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/764051158",
+          "category": "amenity",
+          "type": "toilets",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 3,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "durlach"
+      ],
+      "sources": [
+        "Durlacher.de · Durlacher Kalender"
+      ],
+      "examples": [
+        {
+          "id": "durlach-12175-2026-12-27-1500",
+          "title": "Pfinzgaumuseum: „Durlacher Duos. Kunstwerke im Dialog“ (Führung)",
+          "date": "2026-12-27",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12175&tx_events2_events%5Btimestamp%5D=1798380000&cHash=caf0a8556a3ce37b88cedf44a40a86aa"
+        },
+        {
+          "id": "durlach-12179-2026-12-27-1630",
+          "title": "Rauchende Schlote und dampfende Maschinen: Durlacher Industriegeschichte (Führung)",
+          "date": "2026-12-27",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12179&tx_events2_events%5Btimestamp%5D=1798385400&cHash=08bb59eba98f3f3f960fd99321f186d7"
+        },
+        {
+          "id": "durlach-12180-2027-01-03-1500",
+          "title": "Pfinzgaumuseum: „Durlacher Duos. Kunstwerke im Dialog“ (Führung)",
+          "date": "2027-01-03",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12180&tx_events2_events%5Btimestamp%5D=1798984800&cHash=c8570ba9b6a1b8775b8304cc4820cef0"
+        }
+      ]
+    },
+    {
       "key": "venue-aacf348fde2c7205c8e9",
       "location": "Kleine Halle VTH Hagsfeld",
       "scope": null,
@@ -17792,6 +17969,147 @@
           "title": "Pokal Final Four",
           "date": "2027-02-14",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1051/pokal-final-four"
+        }
+      ]
+    },
+    {
+      "key": "venue-4bd258186ab6fe7a1fcd",
+      "location": "Pfinzgaumuseum Karlsburg Durlach",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-4799734265",
+        "name": "Pfinzgaumuseum",
+        "latitude": 48.9984162,
+        "longitude": 8.4738459,
+        "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/4799734265",
+        "category": "tourism",
+        "type": "museum",
+        "street": "Pfinztalstraße",
+        "houseNumber": "9"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-4799734265",
+          "name": "Pfinzgaumuseum",
+          "latitude": 48.9984162,
+          "longitude": 8.4738459,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4799734265",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-5782635777",
+          "name": "Karlsburg",
+          "latitude": 48.998607,
+          "longitude": 8.4744796,
+          "address": "Karlsburgstraße, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/5782635777",
+          "category": "highway",
+          "type": "bus_stop",
+          "street": "Karlsburgstraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-764051158",
+          "name": "Karlsburg",
+          "latitude": 48.9988286,
+          "longitude": 8.4740299,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/764051158",
+          "category": "amenity",
+          "type": "toilets",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-23229362",
+          "name": "Karlsburg",
+          "latitude": 48.998476,
+          "longitude": 8.4738226,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/23229362",
+          "category": "building",
+          "type": "public",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-10294884305",
+          "name": "Trausaal Karlsburg Standesamt Durlach",
+          "latitude": 48.9988361,
+          "longitude": 8.4739368,
+          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/10294884305",
+          "category": "office",
+          "type": "government",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "9",
+          "score": 0.491,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 3,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-403c5e55ed46041f",
+          "title": "Durlacher Duos. Kunstwerke im Dialog",
+          "date": "2026-11-21",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog"
+        },
+        {
+          "id": "karlsruhe-3900300eff357d02",
+          "title": "Durlacher Duos. Kunstwerke im Dialog",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog-3"
+        },
+        {
+          "id": "karlsruhe-3f13e6b36e58f94f",
+          "title": "Rauchende Schlote und dampfende Maschinen – Durlacher Industriegeschichte",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/rauchende_schlote_und_dampfende_maschinen-3"
         }
       ]
     },
@@ -20874,141 +21192,6 @@
       ]
     },
     {
-      "key": "venue-4bd258186ab6fe7a1fcd",
-      "location": "Pfinzgaumuseum Karlsburg Durlach",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-4799734265",
-        "name": "Pfinzgaumuseum",
-        "latitude": 48.9984162,
-        "longitude": 8.4738459,
-        "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/4799734265",
-        "category": "tourism",
-        "type": "museum",
-        "street": "Pfinztalstraße",
-        "houseNumber": "9"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-4799734265",
-          "name": "Pfinzgaumuseum",
-          "latitude": 48.9984162,
-          "longitude": 8.4738459,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4799734265",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-5782635777",
-          "name": "Karlsburg",
-          "latitude": 48.998607,
-          "longitude": 8.4744796,
-          "address": "Karlsburgstraße, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/5782635777",
-          "category": "highway",
-          "type": "bus_stop",
-          "street": "Karlsburgstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-764051158",
-          "name": "Karlsburg",
-          "latitude": 48.9988286,
-          "longitude": 8.4740299,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/764051158",
-          "category": "amenity",
-          "type": "toilets",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-23229362",
-          "name": "Karlsburg",
-          "latitude": 48.998476,
-          "longitude": 8.4738226,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/23229362",
-          "category": "building",
-          "type": "public",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-10294884305",
-          "name": "Trausaal Karlsburg Standesamt Durlach",
-          "latitude": 48.9988361,
-          "longitude": 8.4739368,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/10294884305",
-          "category": "office",
-          "type": "government",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.491,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-403c5e55ed46041f",
-          "title": "Durlacher Duos. Kunstwerke im Dialog",
-          "date": "2026-11-21",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog"
-        },
-        {
-          "id": "karlsruhe-3900300eff357d02",
-          "title": "Durlacher Duos. Kunstwerke im Dialog",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/durlacher_duos_kunstwerke_im_dialog-3"
-        }
-      ]
-    },
-    {
       "key": "venue-2c3ef5b15ec15340ab92",
       "location": "Rathaus, Spielberg",
       "scope": null,
@@ -21436,6 +21619,126 @@
           "title": "Onleihe Sprechstunde",
           "date": "2026-12-23",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-132"
+        }
+      ]
+    },
+    {
+      "key": "venue-c41713fa170d8335f8ff",
+      "location": "Stadtmuseum im Prinz-Max-Palais",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-659502171",
+        "name": "Stadtmuseum",
+        "latitude": 49.0111502,
+        "longitude": 8.3948343,
+        "address": "Karlstraße 10, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/659502171",
+        "category": "tourism",
+        "type": "museum",
+        "street": "Karlstraße",
+        "houseNumber": "10"
+      },
+      "candidates": [
+        {
+          "id": "osm-node-659502171",
+          "name": "Stadtmuseum",
+          "latitude": 49.0111502,
+          "longitude": 8.3948343,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/659502171",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-90051674",
+          "name": "Prinz-Max-Palais",
+          "latitude": 49.0111857,
+          "longitude": 8.3947581,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/90051674",
+          "category": "building",
+          "type": "yes",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-375691054",
+          "name": "Kinder- und Jugendbibliothek im Prinz-Max-Palais",
+          "latitude": 49.0112378,
+          "longitude": 8.3948222,
+          "address": "Karlstraße 10, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/375691054",
+          "category": "amenity",
+          "type": "library",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Westlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "10",
+          "score": 0.564,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13139732301",
+          "name": "Sternwarte Karlsruhe auf dem Max-Planck-Gymnasium",
+          "latitude": 48.9763189,
+          "longitude": 8.414519,
+          "address": "Krokusweg 49, 76199 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13139732301",
+          "category": "tourism",
+          "type": "viewpoint",
+          "city": "Karlsruhe",
+          "district": "Rüppurr",
+          "locality": "Gartenstadt",
+          "street": "Krokusweg",
+          "houseNumber": "49",
+          "score": 0.4,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-53da7f486439ffb9",
+          "title": "Lost Places in Karlsruhe. Fotografien von Harald Wacker",
+          "date": "2026-07-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker"
+        },
+        {
+          "id": "karlsruhe-f536a9158383e595",
+          "title": "Lost Places in Karlsruhe. Fotografien von Harald Wacker",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker-12"
         }
       ]
     },
@@ -25700,127 +26003,6 @@
       ]
     },
     {
-      "key": "venue-a75b1ade8c109d25447a",
-      "location": "Hochschule für Musik Karlsruhe, CampusOne, MUT",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Bestätigtes Veranstaltungsgebäude; Kartenpunkt gilt für das Gebäude, nicht den einzelnen Saal.",
-      "method": "building",
-      "place": {
-        "id": "osm-way-258679943",
-        "name": "Hochschule für Musik Karlsruhe",
-        "latitude": 49.0045681,
-        "longitude": 8.4265554,
-        "address": "Schlachthausstraße, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/258679943",
-        "category": "amenity",
-        "type": "university",
-        "street": "Schlachthausstraße",
-        "houseNumber": "",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-258679943",
-          "name": "Hochschule für Musik Karlsruhe",
-          "latitude": 49.0045681,
-          "longitude": 8.4265554,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/258679943",
-          "category": "amenity",
-          "type": "university",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-relation-7011483",
-          "name": "Hochschule Karlsruhe",
-          "latitude": 49.0164075,
-          "longitude": 8.3908688,
-          "address": "Moltkestraße 30, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/relation/7011483",
-          "category": "amenity",
-          "type": "school",
-          "city": "Karlsruhe",
-          "district": "Weststadt",
-          "locality": "Weststadt Mittlerer Teil",
-          "street": "Moltkestraße",
-          "houseNumber": "30",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1828938324",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.0036286,
-          "longitude": 8.4278537,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1828938324",
-          "category": "railway",
-          "type": "stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-1828938325",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.003645,
-          "longitude": 8.4268782,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/1828938325",
-          "category": "railway",
-          "type": "stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3111073167",
-          "name": "Schloss Gottesaue/Hochschule für Musik",
-          "latitude": 49.0036387,
-          "longitude": 8.4274462,
-          "address": "Schlachthausstraße, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3111073167",
-          "category": "railway",
-          "type": "tram_stop",
-          "street": "Schlachthausstraße",
-          "houseNumber": "",
-          "score": 0.69,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-9b47342bb408f256",
-          "title": "Wenn Märchen klingen - Jorinde und Joringel",
-          "date": "2026-12-18",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/wenn_marchen_klingen_jorinde_und_joringel-1"
-        }
-      ]
-    },
-    {
       "key": "venue-81d2389d84b46a5b820f",
       "location": "Hochschule für Musik, Genuit-Saal",
       "scope": "karlsruhe",
@@ -26661,135 +26843,6 @@
           "title": "Stimmen verbinden: Stimm-Werkstatt für Frauen",
           "date": "2026-12-22",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/stimmen_verbinden_stimm_werkstatt_fur_frauen-2"
-        }
-      ]
-    },
-    {
-      "key": "venue-389f07a15fc328c26527",
-      "location": "Karlsburg (Pfinzgaumuseum) Pfinztalstraße 9 76227 Karlsruhe",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-4799734265",
-        "name": "Pfinzgaumuseum",
-        "latitude": 48.9984162,
-        "longitude": 8.4738459,
-        "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/4799734265",
-        "category": "tourism",
-        "type": "museum",
-        "street": "Pfinztalstraße",
-        "houseNumber": "9"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-4799734265",
-          "name": "Pfinzgaumuseum",
-          "latitude": 48.9984162,
-          "longitude": 8.4738459,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4799734265",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-23229362",
-          "name": "Karlsburg",
-          "latitude": 48.998476,
-          "longitude": 8.4738226,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/23229362",
-          "category": "building",
-          "type": "public",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-10294884305",
-          "name": "Trausaal Karlsburg Standesamt Durlach",
-          "latitude": 48.9988361,
-          "longitude": 8.4739368,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/10294884305",
-          "category": "office",
-          "type": "government",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.39,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-5782635777",
-          "name": "Karlsburg",
-          "latitude": 48.998607,
-          "longitude": 8.4744796,
-          "address": "Karlsburgstraße, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/5782635777",
-          "category": "highway",
-          "type": "bus_stop",
-          "street": "Karlsburgstraße",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-764051158",
-          "name": "Karlsburg",
-          "latitude": 48.9988286,
-          "longitude": 8.4740299,
-          "address": "Pfinztalstraße 9, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/764051158",
-          "category": "amenity",
-          "type": "toilets",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "9",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-12175-2026-12-27-1500",
-          "title": "Pfinzgaumuseum: „Durlacher Duos. Kunstwerke im Dialog“ (Führung)",
-          "date": "2026-12-27",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_events%5Baction%5D=show&tx_events2_events%5Bcontroller%5D=Day&tx_events2_events%5Bevent%5D=12175&tx_events2_events%5Btimestamp%5D=1798380000&cHash=caf0a8556a3ce37b88cedf44a40a86aa"
         }
       ]
     },
@@ -31302,120 +31355,6 @@
           "title": "VORLESEZEIT in der Waldstadt -- ENTFÄLLT --",
           "date": "2026-12-21",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/vorlesezeit_in_der_waldstadt_entfallt_-3"
-        }
-      ]
-    },
-    {
-      "key": "venue-c41713fa170d8335f8ff",
-      "location": "Stadtmuseum im Prinz-Max-Palais",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-659502171",
-        "name": "Stadtmuseum",
-        "latitude": 49.0111502,
-        "longitude": 8.3948343,
-        "address": "Karlstraße 10, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/659502171",
-        "category": "tourism",
-        "type": "museum",
-        "street": "Karlstraße",
-        "houseNumber": "10"
-      },
-      "candidates": [
-        {
-          "id": "osm-node-659502171",
-          "name": "Stadtmuseum",
-          "latitude": 49.0111502,
-          "longitude": 8.3948343,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/659502171",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-90051674",
-          "name": "Prinz-Max-Palais",
-          "latitude": 49.0111857,
-          "longitude": 8.3947581,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/90051674",
-          "category": "building",
-          "type": "yes",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-375691054",
-          "name": "Kinder- und Jugendbibliothek im Prinz-Max-Palais",
-          "latitude": 49.0112378,
-          "longitude": 8.3948222,
-          "address": "Karlstraße 10, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/375691054",
-          "category": "amenity",
-          "type": "library",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Westlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "10",
-          "score": 0.564,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13139732301",
-          "name": "Sternwarte Karlsruhe auf dem Max-Planck-Gymnasium",
-          "latitude": 48.9763189,
-          "longitude": 8.414519,
-          "address": "Krokusweg 49, 76199 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13139732301",
-          "category": "tourism",
-          "type": "viewpoint",
-          "city": "Karlsruhe",
-          "district": "Rüppurr",
-          "locality": "Gartenstadt",
-          "street": "Krokusweg",
-          "houseNumber": "49",
-          "score": 0.4,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-53da7f486439ffb9",
-          "title": "Lost Places in Karlsruhe. Fotografien von Harald Wacker",
-          "date": "2026-07-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/lost_places_in_karlsruhe_fotografien_von_harald_wacker"
         }
       ]
     },
