@@ -166,12 +166,18 @@ def snapshot_from_records(source,records,stamp,extra=None):
 
 def durlach_entries(raw):
     tree=document(raw);entries=[]
-    container=only(tree.xpath('//div['+cls('nopaginator')+']'),'Durlacher Terminliste')
+    legacy = '//div[' + cls('nopaginator') + ']'
+    current = ('//div[' + cls('frame-type-events2_list') + ']//div['
+               + cls('list') + ' and ' + cls('scroll-container') + ']')
+    container = only(tree.xpath(legacy + ' | ' + current), 'Durlacher Terminliste')
+    parameter = ('tx_events2_events[event]' if 'nopaginator' in container.get('class', '').split()
+                 else 'tx_events2_list[event]')
     for node in container.xpath('./p'):
         links=node.xpath('./a[contains(@href,"ereignis")]')
         if not links:continue
         link=only(links,'Durlacher Terminlink');url=source_url(SOURCES['durlach']['url'],link.get('href'))
-        query=parse_qs(urlsplit(url).query);record_id=only(query.get('tx_events2_events[event]',[]),'Durlacher Veranstaltungs-ID')
+        query = parse_qs(urlsplit(url).query)
+        record_id = only(query.get(parameter, []), 'Durlacher Veranstaltungs-ID')
         value=' '.join(node.xpath('./text()')).strip();days=dates(value)
         entries.append({'url':url,'recordId':record_id,'title':text(link),'startDate':days[0],'endDate':days[-1],'dateText':value})
     if not entries:raise ValueError('Keine Durlacher Termine erkannt; bisherigen Stand beibehalten')
