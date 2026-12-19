@@ -228,6 +228,23 @@ def snapshot_with_locations(source, records, stamp, extra, fetch, previous):
     return result
 
 
+def carry_pfinztal_year_end(snapshot, previous, stamp):
+    """Keep live prior-year rows; the new edition owns its entire year."""
+    if not previous:
+        return snapshot
+    source = snapshot['source']
+    cutoff = min(f"{source['editionYear']}-01-01", source['coverageStart'])
+    today = datetime.fromisoformat(stamp).astimezone(BERLIN).date().isoformat()
+    carry = [event for event in previous['events']
+             if event['startDate'] < cutoff and event['endDate'] >= today]
+    if carry:
+        snapshot['events'] = carry + snapshot['events']
+        source.update(eventCount=len(snapshot['events']),
+                      recordCount=len(snapshot['events']) + len(snapshot['undatedEvents']),
+                      coverageStart=min(event['startDate'] for event in snapshot['events']))
+    return snapshot
+
+
 def fetch_source(source_id,stamp,fetch=download,root=ROOT,previous=None):
     source=SOURCES[source_id]
     if source_id not in ('durlach','weingarten'):
@@ -277,6 +294,8 @@ def fetch_source(source_id,stamp,fetch=download,root=ROOT,previous=None):
         elif source_id=='pfinztal-vereine':
             from pfinztal_pdf import fetch_records
             records,extra=fetch_records(fetch)
+            return carry_pfinztal_year_end(snapshot_from_records(source, records, stamp, extra),
+                                          previous, stamp)
         else:
             from pfinztal_online import fetch_records
             records,extra=fetch_records(fetch,source_id=source_id)

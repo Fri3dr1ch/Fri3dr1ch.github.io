@@ -6,11 +6,12 @@ setup/dismantling labels are returned without a confirmed startDate.
 """
 from __future__ import annotations
 
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from hashlib import sha256
 from io import BytesIO
 import re
 from urllib.parse import urljoin, urlsplit
+from zoneinfo import ZoneInfo
 
 from lxml import html
 import pdfplumber
@@ -22,6 +23,10 @@ MONTHS = {'Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli',
 DATE = re.compile(r'\d{2}\.\d{2}\.\d{4}')
 CLOCK = re.compile(r'(?:ab )?(\d{1,2})[:.](\d{2})(?:\s*[–-]\s*(\d{1,2})[:.](\d{2}))?')
 OPERATIONAL = {'Aufbau', 'Aufbau/Probe', 'Versammlung', 'Abbau'}
+EDITION_NOTE = re.compile(
+    r'(?:^|\n)(?:Änderungen der einzelnen Termine bleiben vorbehalten\s*\(\s*)?'
+    r'Stand\s+(\d{2}\.\d{2}\.\d{4})\s*\)?(?:[ \t]*(?=\n|$))')
+COORDINATION_TIME = 'Nach Absprache zw: VSG und ATSV'
 REVIEWED_EDITIONS = {'b83c774890092c719faae51f451dc4a3bf59ddd3ee6b8cc358a908447dda045f': '2026-11-12'}
 
 
@@ -82,8 +87,9 @@ def parse_rows(pages, pdf_url):
     seen_districts = set()
     seen_headers = 0
     month = None
+    month_year = None
     for page_number, table in enumerate(pages, 1):
-        if len(table) < 3 or any(len(row) != 7 for row in table):
+        if len(table) < 2 or any(len(row) != 7 for row in table):
             raise ValueError(f'Pfinztal PDF Seite {page_number}: unbekannte Tabellenstruktur')
         rows = [[clean(cell) for cell in row] for row in table]
         if rows[0] != ['Beginn', '', 'Ende', '', 'Veranstaltung', 'Ort', 'Verein']:
@@ -98,16 +104,20 @@ def parse_rows(pages, pdf_url):
             section = re.fullmatch(r'Termine (20\d{2}) (.+)', begin)
             if section and not any(row[1:]):
                 year, district = section.groups()
+                if district.startswith('"') and district.endswith('"'):
+                    district = district[1:-1]
                 if district not in DISTRICTS:
                     raise ValueError('Unbekannter Pfinztaler Ortsteil: ' + district)
                 if edition_year is not None and edition_year != int(year):
                     raise ValueError('Widersprüchliche Ausgabejahre im Pfinztaler PDF')
                 edition_year = int(year)
                 seen_districts.add(district)
+                month, month_year = None, None
                 continue
             if begin in MONTHS and not any(row[2:]) and (not begin_clock or re.fullmatch(r'20\d{2}', begin_clock)):
                 month = list(('Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli',
                               'August', 'September', 'Oktober', 'November', 'Dezember')).index(begin) + 1
+                month_year = int(begin_clock) if begin_clock else edition_year
                 continue
             if begin.startswith('Änderungen der einzelnen Termine bleiben vorbehalten') and not any(row[1:]):
                 continue
@@ -122,7 +132,7 @@ def parse_rows(pages, pdf_url):
                     'organizer': organizer, 'district': district, 'region': 'Pfinztal-' + district,
                     'dateText': date_text, 'timeText': time_text, 'allDay': False,
                     'startDate': None, 'endDate': None, 'startTime': None, 'endTime': None,
-                    'monthHint': f'{edition_year}-{month:02d}' if month else None}
+                    'monthHint': f'{month_year}-{month:02d}' if month else None}
             if missing_title:
                 if not location or not organizer:
                     raise ValueError('Unbenannter PDF-Eintrag ohne prüfbare Metadaten')
@@ -131,19 +141,39 @@ def parse_rows(pages, pdf_url):
                 base['scheduleNote'] = 'Die Spalte Veranstaltung ist im PDF leer. Datum und Raum sind angegeben; eine benannte öffentliche Veranstaltung ist nicht bestätigt.'
                 records.append(base)
                 continue
+            if not begin and DATE.fullmatch(finish) and not begin_clock and not finish_clock and records:
+                # The publisher can split a two-day event across consecutive
+                # monthly sections, printing only the ending date on row two.
+                prior = records[-1]
+                if (prior['district'] == district and prior['title'] == title
+                        and prior['location'] == location and prior['organizer'] == organizer
+                        and prior['sourcePage'] == page_number and prior['sourceRow'] == row_number - 2
+                        and rows[row_number - 2][0] in MONTHS
+                        and prior['startDate'] and prior['startDate'] == prior['endDate']
+                        and not prior['startTime'] and not prior['endTime']
+                        and date.fromisoformat(prior['startDate']) + timedelta(days=1)
+                        == date.fromisoformat(iso_date(finish))):
+                    prior['endDate'] = iso_date(finish)
+                    prior['dateText'] += ' bis ' + finish
+                    continue
             if 'oder' in begin:
                 base['dateCandidates'] = alternative_dates(begin)
                 base['scheduleNote'] = 'Alternativtermin im PDF; kein festes Datum bestätigt: ' + date_text + '.'
                 records.append(base)
                 continue
             if begin_clock == 'oder':
-                base['dateCandidates'] = [iso_date(begin), iso_date(finish)]
-                base['scheduleNote'] = 'Alternativtermin im PDF; kein festes Datum bestätigt: ' + date_text + '.'
+                base['dateCandidates'] = [iso_date(value) for value in (begin, finish) if value]
+                base['scheduleNote'] = ('Alternativtermin im PDF; kein festes Datum bestätigt: ' + date_text + '.'
+                                        if begin and finish else
+                                        'Alternativtermin im PDF; nicht beide Angaben eindeutig: ' + date_text + '.')
                 records.append(base)
                 continue
-            if begin.lower() == 'noch offen':
-                base['dateCandidates'] = []
-                base['scheduleNote'] = 'Termin im Vereinskalender ausdrücklich noch offen.'
+            if not begin or begin.lower() == 'noch offen':
+                if not begin and not finish:
+                    base['dateText'] = 'Kein Datum angegeben'
+                base['dateCandidates'] = [iso_date(finish)] if finish else []
+                base['scheduleNote'] = ('Termin im Vereinskalender ausdrücklich noch offen.' if begin else
+                                        'Kein Anfangsdatum in der PDF-Tabelle bestätigt.')
                 records.append(base)
                 continue
             start = iso_date(begin)
@@ -158,8 +188,15 @@ def parse_rows(pages, pdf_url):
                 base['scheduleNote'] = 'Die PDF-Zeile enthält Aufbau, Probe oder Abbau statt eindeutiger Veranstaltungszeiten: ' + date_text + '; ' + time_text + '. Öffentlichen Besuchstermin bitte bestätigen.'
                 records.append(base)
                 continue
-            first_times = clock_values(begin_clock)
-            last_times = clock_values(finish_clock)
+            first_times = [] if begin_clock == COORDINATION_TIME else clock_values(begin_clock)
+            if finish_clock == '24:00':
+                next_day = (date.fromisoformat(end) + timedelta(days=1)).isoformat()
+                base['endIso'] = datetime.fromisoformat(next_day).replace(tzinfo=ZoneInfo('Europe/Berlin')).isoformat()
+                last_times = ['00:00']
+            else:
+                last_times = clock_values(finish_clock)
+            if begin_clock == COORDINATION_TIME:
+                base['scheduleNote'] = 'Uhrzeit laut PDF nach Absprache zwischen VSG und ATSV.'
             base.update({'startDate': start, 'endDate': end})
             if finish == 'und':
                 if len(first_times) != 1 or len(last_times) != 1:
@@ -200,28 +237,63 @@ def parse_rows(pages, pdf_url):
     return records, edition_year
 
 
+def table_rows(table):
+    rows = table.extract()
+    # pdfplumber emits None under a vertically merged cell. Recover values
+    # only where an actual cell in that column geometrically spans the row.
+    for index, row in enumerate(rows[2:], 2):
+        boxes = table.rows[index].cells
+        if len(row) != 7 or not boxes[4] or not clean(row[4]):
+            continue
+        _, top, _, bottom = boxes[4]
+        for col in (0, 5, 6):
+            if row[col] is not None:
+                continue
+            for earlier in range(index - 1, 1, -1):
+                cell = table.rows[earlier].cells[col]
+                if cell is None:
+                    continue
+                left, _, right, cell_bottom = cell
+                if cell_bottom >= bottom and right <= boxes[4][0] and col == 0:
+                    if DATE.fullmatch(clean(rows[earlier][col])):
+                        row[col] = rows[earlier][col]
+                elif cell_bottom >= bottom and left >= boxes[4][2] and col in (5, 6):
+                    row[col] = rows[earlier][col]
+                break
+        if row[0] is None:
+            # A missing vertical rule can leave a printed date outside any
+            # detected cell (rather than in a merged cell). Read just the
+            # date column in the event row, accepting only a complete date.
+            left, _, right, _ = table.rows[1].cells[0]
+            text = clean(table.page.crop((left, top, right, bottom)).extract_text())
+            if DATE.fullmatch(text):
+                row[0] = text
+    return rows
+
+
 def parse_pdf(raw, pdf_url):
     with pdfplumber.open(BytesIO(raw)) as pdf:
         if not 1 <= len(pdf.pages) <= 40:
             raise ValueError('Unerwartete Seitenzahl im Pfinztaler Vereinskalender')
         pages = []
+        versions = set()
         for number, page in enumerate(pdf.pages, 1):
-            tables = page.extract_tables()
+            tables = page.find_tables()
             if len(tables) != 1:
                 raise ValueError(f'Pfinztal PDF Seite {number}: genau eine Tabelle erwartet')
-            pages.append(tables[0])
-        footer = pdf.pages[-1].extract_text() or ''
-    versions = re.findall(r'Stand\s+(\d{2}\.\d{2}\.\d{4})', footer)
+            pages.append(table_rows(tables[0]))
+            versions.update(EDITION_NOTE.findall(page.extract_text() or ''))
     if len(versions) != 1:
         raise ValueError('Redaktionsstand des Pfinztaler PDFs nicht eindeutig')
+    version = versions.pop()
     records, year = parse_rows(pages, pdf_url)
     known = [record for record in records if record['startDate']]
     unknown = len(records) - len(known)
     digest = sha256(raw).hexdigest()
     reviewed_on = REVIEWED_EDITIONS.get(digest)
     metadata = {'pdfUrl': pdf_url, 'sha256': digest, 'reviewedOn': reviewed_on,
-                'edition': f'Vereinskalender {year} · Stand {versions[0]}',
-                'publishedOn': iso_date(versions[0]), 'coverageKind': 'pdf-table',
+                'editionYear': year, 'edition': f'Vereinskalender {year} · Stand {version}',
+                'publishedOn': iso_date(version), 'coverageKind': 'pdf-table',
                 'coverageStart': min(r['startDate'] for r in known),
                 'coverageEnd': max(r['endDate'] for r in known), 'pagesFetched': len(pages),
                 'coverageNote': f'Vereinskalender aller vier Pfinztaler Ortsteile; {len(pages)} PDF-Seiten. Eigener Redaktionsstand, keine tägliche Aktualisierung.',
