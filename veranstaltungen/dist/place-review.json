@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T19:20:36+00:00",
+  "generatedAt": "2026-12-19T21:25:52+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -9,16 +9,16 @@
     "venues": 623,
     "venueStatuses": {
       "missing": 11,
-      "review": 270,
+      "review": 281,
       "excluded": 6,
-      "queued": 30,
-      "resolved": 306
+      "queued": 18,
+      "resolved": 307
     },
-    "upcomingEvents": 2412,
+    "upcomingEvents": 2410,
     "eventStatuses": {
-      "resolved": 1583,
-      "review": 624,
-      "queued": 34,
+      "resolved": 1582,
+      "review": 635,
+      "queued": 22,
       "excluded": 17,
       "missing": 154
     }
@@ -4595,6 +4595,9 @@
           "url": "https://www.openstreetmap.org/node/4140580601",
           "category": "amenity",
           "type": "restaurant",
+          "city": "Berghausen",
+          "district": "",
+          "locality": "",
           "street": "Brunnenstraße",
           "houseNumber": "",
           "score": 0.488,
@@ -7176,11 +7179,30 @@
       "location": "Bergstraße",
       "scope": "woeschbach",
       "scopeLabel": "Pfinztal-Wöschbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "osm-way-24870445",
+          "name": "Bergstraße",
+          "latitude": 49.0024369,
+          "longitude": 8.5643342,
+          "address": "76327 Wöschbach",
+          "url": "https://www.openstreetmap.org/way/24870445",
+          "category": "highway",
+          "type": "residential",
+          "city": "Wöschbach",
+          "district": "",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
       "eventCount": 1,
       "reviewNote": "",
       "sourceAddresses": [],
@@ -8114,8 +8136,8 @@
       "location": "FC Gelände",
       "scope": "berghausen",
       "scopeLabel": "Pfinztal-Berghausen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -8848,36 +8870,6 @@
           "title": "Stadtputzete",
           "date": "2027-02-20",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2948"
-        }
-      ]
-    },
-    {
-      "key": "venue-73d61efba52a2e0195e2",
-      "location": "Gasthaus Adler Kleinsteinbach",
-      "scope": "kleinsteinbach",
-      "scopeLabel": "Pfinztal-Kleinsteinbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "pfinztal-vereine"
-      ],
-      "sources": [
-        "Pfinztal · Vereinskalender"
-      ],
-      "examples": [
-        {
-          "id": "pfinztal-vereine-pdf-2027-wöschbach-p07-r016-2027-04-17-1500",
-          "title": "Kaffeenachmittag",
-          "date": "2027-04-17",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=7"
         }
       ]
     },
@@ -9796,8 +9788,8 @@
       "location": "Kath. Kirche Wöschbach",
       "scope": "woeschbach",
       "scopeLabel": "Pfinztal-Wöschbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -10542,8 +10534,8 @@
       "location": "Maurerbrunnen",
       "scope": "woeschbach",
       "scopeLabel": "Pfinztal-Wöschbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -10891,11 +10883,30 @@
       "location": "Naturfreundehaus",
       "scope": "berghausen",
       "scopeLabel": "Pfinztal-Berghausen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "osm-node-2041897719",
+          "name": "Naturfreundehaus Berghausen",
+          "latitude": 49.0010745,
+          "longitude": 8.526112,
+          "address": "Touristenweg, 76327 Berghausen",
+          "url": "https://www.openstreetmap.org/node/2041897719",
+          "category": "information",
+          "type": "guidepost",
+          "city": "Berghausen",
+          "district": "",
+          "locality": "",
+          "street": "Touristenweg",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
       "eventCount": 1,
       "reviewNote": "",
       "sourceAddresses": [],
@@ -11246,11 +11257,30 @@
       "location": "Pfinztalhalle",
       "scope": "soellingen",
       "scopeLabel": "Pfinztal-Söllingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Ein Ortsbeleg liegt außerhalb des erwarteten Ortskontexts. Ortsteil und Koordinate ausdrücklich prüfen.",
       "method": null,
       "place": null,
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "osm-way-26133279",
+          "name": "Pfinztalhalle",
+          "latitude": 49.0039301,
+          "longitude": 8.5330752,
+          "address": "Am Stadion, 76327 Berghausen",
+          "url": "https://www.openstreetmap.org/way/26133279",
+          "category": "leisure",
+          "type": "sports_hall",
+          "city": "Berghausen",
+          "district": "",
+          "locality": "",
+          "street": "Am Stadion",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        }
+      ],
       "eventCount": 1,
       "reviewNote": "",
       "sourceAddresses": [],
@@ -11366,11 +11396,48 @@
       "location": "Rathaus Innenhof",
       "scope": "woeschbach",
       "scopeLabel": "Pfinztal-Wöschbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "osm-node-270170818",
+          "name": "Wöschbach Rathaus",
+          "latitude": 48.9994875,
+          "longitude": 8.5673441,
+          "address": "Wesostraße, 76327 Wöschbach",
+          "url": "https://www.openstreetmap.org/node/270170818",
+          "category": "highway",
+          "type": "bus_stop",
+          "city": "Wöschbach",
+          "district": "",
+          "locality": "",
+          "street": "Wesostraße",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-243446586",
+          "name": "Rathaus Wöschbach",
+          "latitude": 48.9993508,
+          "longitude": 8.5676897,
+          "address": "Wesostraße 42, 76327 Wöschbach",
+          "url": "https://www.openstreetmap.org/way/243446586",
+          "category": "amenity",
+          "type": "townhall",
+          "city": "Wöschbach",
+          "district": "Wöschbach",
+          "locality": "",
+          "street": "Wesostraße",
+          "houseNumber": "42",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
       "eventCount": 1,
       "reviewNote": "",
       "sourceAddresses": [],
@@ -12874,8 +12941,8 @@
       "location": "Vereinsheim am Sportplatz",
       "scope": "kleinsteinbach",
       "scopeLabel": "Pfinztal-Kleinsteinbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -13664,8 +13731,8 @@
       "location": "Weinhof Rupp",
       "scope": "soellingen",
       "scopeLabel": "Pfinztal-Söllingen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -13694,11 +13761,48 @@
       "location": "Wesostraße",
       "scope": "woeschbach",
       "scopeLabel": "Pfinztal-Wöschbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "osm-way-35473357",
+          "name": "Wesostraße",
+          "latitude": 49.0055473,
+          "longitude": 8.5634609,
+          "address": "76327 Wöschbach",
+          "url": "https://www.openstreetmap.org/way/35473357",
+          "category": "highway",
+          "type": "tertiary",
+          "city": "Wöschbach",
+          "district": "",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-983598304",
+          "name": "Wesostraße",
+          "latitude": 48.9984839,
+          "longitude": 8.5684873,
+          "address": "76327 Wöschbach",
+          "url": "https://www.openstreetmap.org/way/983598304",
+          "category": "highway",
+          "type": "residential",
+          "city": "Wöschbach",
+          "district": "",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
       "eventCount": 1,
       "reviewNote": "",
       "sourceAddresses": [],
@@ -14116,8 +14220,8 @@
       "location": "ev. Gemeindehaus",
       "scope": "kleinsteinbach",
       "scopeLabel": "Pfinztal-Kleinsteinbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -14755,7 +14859,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 45,
+      "eventCount": 44,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -14776,12 +14880,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-25fbbdf44df74472",
-          "title": "Aurora - Wunder des Nordlichts",
-          "date": "2026-12-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-135"
-        },
-        {
           "id": "karlsruhe-c9ec7dc6f1ab11ba",
           "title": "Die Weihnachtsgeschichte",
           "date": "2026-12-20",
@@ -14798,6 +14896,12 @@
           "title": "Die Weihnachtsgeschichte",
           "date": "2026-12-20",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-17"
+        },
+        {
+          "id": "karlsruhe-b201592dad50cea1",
+          "title": "Der Stern von Bethlehem",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-16"
         }
       ]
     },
@@ -14883,8 +14987,8 @@
       ],
       "examples": [
         {
-          "id": "remchingen-3196-2026-12-19-2000",
-          "title": "Improvisationstheater Springmaus - Merry Christmaus",
+          "id": "kulturhalle-remchingen-springmaus-2026-12-19-2000",
+          "title": "Merry Christmaus",
           "date": "2026-12-19",
           "url": "https://www.kulturhalle-remchingen.de/events/comedy-kabarett/springmaus"
         },
@@ -19941,10 +20045,10 @@
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-7"
         },
         {
-          "id": "karlsruhe-099b9943ea903e8f",
+          "id": "karlsruhe-aea6d977a8526ed1",
           "title": "Show must go on",
           "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6"
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-8"
         }
       ]
     },
@@ -27781,61 +27885,6 @@
       ]
     },
     {
-      "key": "venue-93377e950b585fc47dbd",
-      "location": "Substage Karlsruhe e.V.",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-115564781",
-        "name": "Substage",
-        "latitude": 49.0052774,
-        "longitude": 8.429731,
-        "address": "Alter Schlachthof 19, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/115564781",
-        "category": "amenity",
-        "type": "nightclub",
-        "street": "Alter Schlachthof",
-        "houseNumber": "19"
-      },
-      "candidates": [],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Durlacher Allee 62",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Durlacher Allee 62, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/the_last_internationale"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-3f592a2f872053ed",
-          "title": "90ER VS. 2000ER PARTY",
-          "date": "2026-12-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/90er_vs_2000er_party-2"
-        },
-        {
-          "id": "karlsruhe-4c82641c40bd5a3c",
-          "title": "MENTAL CRUELTY",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/mental_cruelty"
-        }
-      ]
-    },
-    {
       "key": "venue-673b4d1cfcde0fd07011",
       "location": "Traubekeller, Spielberg",
       "scope": null,
@@ -30789,6 +30838,70 @@
           "title": "Neujahrsempfang der Gemeinde Weingarten (Baden)",
           "date": "2027-01-08",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1012/neujahrsempfang-der-gemeinde-weingarten-baden"
+        }
+      ]
+    },
+    {
+      "key": "venue-73d61efba52a2e0195e2",
+      "location": "Gasthaus Adler Kleinsteinbach",
+      "scope": "kleinsteinbach",
+      "scopeLabel": "Pfinztal-Kleinsteinbach",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-83350882",
+        "name": "Gasthaus Adler",
+        "latitude": 48.9658639,
+        "longitude": 8.5538379,
+        "address": "Pforzheimer Straße 10, 76327 Kleinsteinbach",
+        "url": "https://www.openstreetmap.org/node/83350882",
+        "category": "amenity",
+        "type": "restaurant",
+        "city": "Kleinsteinbach",
+        "district": "Kleinsteinbach",
+        "locality": "",
+        "street": "Pforzheimer Straße",
+        "houseNumber": "10",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-83350882",
+          "name": "Gasthaus Adler",
+          "latitude": 48.9658639,
+          "longitude": 8.5538379,
+          "address": "Pforzheimer Straße 10, 76327 Kleinsteinbach",
+          "url": "https://www.openstreetmap.org/node/83350882",
+          "category": "amenity",
+          "type": "restaurant",
+          "city": "Kleinsteinbach",
+          "district": "Kleinsteinbach",
+          "locality": "",
+          "street": "Pforzheimer Straße",
+          "houseNumber": "10",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "pfinztal-vereine"
+      ],
+      "sources": [
+        "Pfinztal · Vereinskalender"
+      ],
+      "examples": [
+        {
+          "id": "pfinztal-vereine-pdf-2027-wöschbach-p07-r016-2027-04-17-1500",
+          "title": "Kaffeenachmittag",
+          "date": "2027-04-17",
+          "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=7"
         }
       ]
     },
@@ -36822,6 +36935,55 @@
           "title": "Wochenmarkt Stephanplatz",
           "date": "2025-11-19",
           "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/wochenmarkt_stephanplatz"
+        }
+      ]
+    },
+    {
+      "key": "venue-93377e950b585fc47dbd",
+      "location": "Substage Karlsruhe e.V.",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-115564781",
+        "name": "Substage",
+        "latitude": 49.0052774,
+        "longitude": 8.429731,
+        "address": "Alter Schlachthof 19, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/115564781",
+        "category": "amenity",
+        "type": "nightclub",
+        "street": "Alter Schlachthof",
+        "houseNumber": "19"
+      },
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Durlacher Allee 62",
+          "city": "Karlsruhe",
+          "postalCode": "76131",
+          "address": "Durlacher Allee 62, 76131 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/the_last_internationale"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-4c82641c40bd5a3c",
+          "title": "MENTAL CRUELTY",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/mental_cruelty"
         }
       ]
     },
