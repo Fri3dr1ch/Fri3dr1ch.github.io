@@ -26,6 +26,30 @@ class LocalCalendarTests(unittest.TestCase):
         self.assertEqual((event['startDate'],event['endDate']),('2026-11-25','2026-12-21'))
         self.assertTrue(event['longRunning']);self.assertEqual(event['endTime'],'21:00')
 
+    def test_durlach_typo3_list_preserves_existing_id_and_date_range(self):
+        listing = b'''<div class="frame-type-events2_list">
+          <div class="tx-events2"><div class="list scroll-container"><p>
+            <i class="fa-calendar-alt"></i> Mi.. 25.11.2026 -
+            <i class="fa-calendar-alt"></i> Mo.. 21.12.2026<br>
+            <a href="/durlacher-kalender/ereignis?tx_events2_list%5Bevent%5D=12026&amp;tx_events2_list%5Btimestamp%5D=1797548400">Mittelalterlicher Weihnachtsmarkt</a>
+          </p></div></div></div>
+          <div class="frame-type-events2_calendar"><div class="list scroll-container"></div></div>'''
+        legacy = next(e for e in imp.durlach_entries(self.fixture('durlach-list.html'))
+                      if e['recordId'] == '12026')
+        entry, = imp.durlach_entries(listing)
+        self.assertIn('timestamp', entry['url'])
+        self.assertEqual((entry['startDate'], entry['endDate']), ('2026-11-25', '2026-12-21'))
+        source = imp.SOURCES['durlach']
+        detail = self.fixture('durlach-range.html')
+        event = imp.event(source, imp.durlach_detail(detail, entry), STAMP)
+        self.assertEqual(event['id'], imp.event(source, imp.durlach_detail(detail, legacy), STAMP)['id'])
+        with self.assertRaisesRegex(ValueError, 'Veranstaltungs-ID'):
+            imp.durlach_entries(listing.replace(b'%5D=12026', b'%5D=12026&amp;tx_events2_list%5Bevent%5D=99'))
+        with self.assertRaisesRegex(ValueError, 'Unerwartetes Linkziel'):
+            imp.durlach_entries(listing.replace(b'href="/', b'href="https://example.org/'))
+        with self.assertRaisesRegex(ValueError, 'Durlacher Terminliste'):
+            imp.durlach_entries(listing + listing)
+
     def test_durlach_refresh_accepts_later_day_details_for_an_ongoing_event(self):
         listing = b'''<div class="nopaginator"><p>
         Mi. 25.11.2026 - Mo. 21.12.2026
