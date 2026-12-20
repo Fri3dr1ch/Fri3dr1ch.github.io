@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:14:02+00:00",
+  "generatedAt": "2026-12-20T09:46:46+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 623,
+    "venues": 622,
     "venueStatuses": {
       "missing": 11,
-      "review": 290,
+      "review": 294,
       "excluded": 6,
-      "queued": 7,
-      "resolved": 309
+      "queued": 3,
+      "resolved": 308
     },
-    "upcomingEvents": 2402,
+    "upcomingEvents": 2398,
     "eventStatuses": {
-      "resolved": 1577,
-      "queued": 11,
-      "review": 643,
+      "resolved": 1574,
+      "review": 647,
       "excluded": 17,
+      "queued": 6,
       "missing": 154
     }
   },
   "lookup": {
-    "requested": 12,
+    "requested": 4,
     "failures": []
   },
   "rows": [
@@ -5279,50 +5279,6 @@
       ]
     },
     {
-      "key": "venue-048569c1acc31d2db11f",
-      "location": "Kongresszentrum Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Festplatz 9",
-          "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Festplatz 9, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/die_welt_abba_show"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-b0028abeb36c5ba8",
-          "title": "Dschungelbuch - Das Musical",
-          "date": "2026-12-19",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/dschungelbuch_das_musical"
-        },
-        {
-          "id": "karlsruhe-76ae5a801602586d",
-          "title": "Drei Haselnüsse für Aschenbrödel",
-          "date": "2026-12-28",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/drei_haselnusse_fur_aschenbrodel"
-        }
-      ]
-    },
-    {
       "key": "venue-62d3a1f6dea03b653b60",
       "location": "Kursaal Waldbronn",
       "scope": "kleinsteinbach",
@@ -7715,8 +7671,8 @@
       "location": "DRK-Halle mit Vorplatz",
       "scope": "berghausen",
       "scopeLabel": "Pfinztal-Berghausen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -8932,8 +8888,8 @@
       "location": "Gaststätte TSV Berghausen",
       "scope": "berghausen",
       "scopeLabel": "Pfinztal-Berghausen",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -10052,6 +10008,44 @@
           "title": "Vortrag",
           "date": "2027-04-08",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=7"
+        }
+      ]
+    },
+    {
+      "key": "venue-048569c1acc31d2db11f",
+      "location": "Kongresszentrum Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "queued",
+      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Festplatz 9",
+          "city": "Karlsruhe",
+          "postalCode": "76133",
+          "address": "Festplatz 9, 76133 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/die_welt_abba_show"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-76ae5a801602586d",
+          "title": "Drei Haselnüsse für Aschenbrödel",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/drei_haselnusse_fur_aschenbrodel"
         }
       ]
     },
@@ -12243,8 +12237,8 @@
       "location": "TSV Clubhaus",
       "scope": "woeschbach",
       "scopeLabel": "Pfinztal-Wöschbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
       "method": null,
       "place": null,
       "candidates": [
@@ -14092,8 +14086,8 @@
       "location": "alle Ortsteile",
       "scope": "kleinsteinbach",
       "scopeLabel": "Pfinztal-Kleinsteinbach",
-      "status": "queued",
-      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
       "method": null,
       "place": null,
       "candidates": [],
@@ -19947,10 +19941,10 @@
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-7"
         },
         {
-          "id": "karlsruhe-aea6d977a8526ed1",
+          "id": "karlsruhe-099b9943ea903e8f",
           "title": "Show must go on",
           "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-8"
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6"
         }
       ]
     },
@@ -20451,132 +20445,6 @@
           "title": "Kartenvorverkauf Oktoberfest",
           "date": "2027-06-20",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3005"
-        }
-      ]
-    },
-    {
-      "key": "venue-ad93901dc1ea4849d8bf",
-      "location": "Zentrum für Kunst und Medien (ZKM)",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-224089410",
-        "name": "ZKM | Zentrum für Kunst und Medien",
-        "latitude": 49.0012852,
-        "longitude": 8.3836005,
-        "address": "Lorenzstraße 19, 76135 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/224089410",
-        "category": "amenity",
-        "type": "arts_centre",
-        "city": "Karlsruhe",
-        "district": "Südweststadt",
-        "locality": "Beiertheimer Feld",
-        "street": "Lorenzstraße",
-        "houseNumber": "19",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-224089410",
-          "name": "ZKM | Zentrum für Kunst und Medien",
-          "latitude": 49.0012852,
-          "longitude": 8.3836005,
-          "address": "Lorenzstraße 19, 76135 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/224089410",
-          "category": "amenity",
-          "type": "arts_centre",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Beiertheimer Feld",
-          "street": "Lorenzstraße",
-          "houseNumber": "19",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13669299089",
-          "name": "Staatliche Kunsthalle Karlsruhe",
-          "latitude": 49.00267,
-          "longitude": 8.3839704,
-          "address": "Lorenzstraße 19, 76135 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13669299089",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Beiertheimer Feld",
-          "street": "Lorenzstraße",
-          "houseNumber": "19",
-          "score": 0.302,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-656382769",
-          "name": "mint",
-          "latitude": 49.0011783,
-          "longitude": 8.3835916,
-          "address": "Lorenzstraße 19, 76135 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/656382769",
-          "category": "amenity",
-          "type": "restaurant",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Beiertheimer Feld",
-          "street": "Lorenzstraße",
-          "houseNumber": "19",
-          "score": 0.167,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 5,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Lorenzstraße 19",
-          "city": "Karlsruhe",
-          "postalCode": "76135",
-          "address": "Lorenzstraße 19, 76135 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/the_story_that_never_ends"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-7ffb4ebf333fdd7a",
-          "title": "The Story That Never Ends",
-          "date": "2025-04-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/the_story_that_never_ends"
-        },
-        {
-          "id": "karlsruhe-5ed6e638ac569555",
-          "title": "Der Fernseher als Galerie",
-          "date": "2026-05-30",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/der_fernseher_als_galerie"
-        },
-        {
-          "id": "karlsruhe-19afe66b9220f75c",
-          "title": "Silver Egg. Die Sinnlichkeit der Medienkunst",
-          "date": "2026-07-04",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/silver_egg_die_sinnlichkeit_der_medienkunst"
-        },
-        {
-          "id": "karlsruhe-84236b0f23200f32",
-          "title": "Hidden on Tape",
-          "date": "2026-11-28",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/hidden_on_tape"
         }
       ]
     },
@@ -22520,6 +22388,132 @@
           "title": "Sportfest",
           "date": "2027-07-18",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "key": "venue-ad93901dc1ea4849d8bf",
+      "location": "Zentrum für Kunst und Medien (ZKM)",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-224089410",
+        "name": "ZKM | Zentrum für Kunst und Medien",
+        "latitude": 49.0012852,
+        "longitude": 8.3836005,
+        "address": "Lorenzstraße 19, 76135 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/224089410",
+        "category": "amenity",
+        "type": "arts_centre",
+        "city": "Karlsruhe",
+        "district": "Südweststadt",
+        "locality": "Beiertheimer Feld",
+        "street": "Lorenzstraße",
+        "houseNumber": "19",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-224089410",
+          "name": "ZKM | Zentrum für Kunst und Medien",
+          "latitude": 49.0012852,
+          "longitude": 8.3836005,
+          "address": "Lorenzstraße 19, 76135 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/224089410",
+          "category": "amenity",
+          "type": "arts_centre",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Beiertheimer Feld",
+          "street": "Lorenzstraße",
+          "houseNumber": "19",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13669299089",
+          "name": "Staatliche Kunsthalle Karlsruhe",
+          "latitude": 49.00267,
+          "longitude": 8.3839704,
+          "address": "Lorenzstraße 19, 76135 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13669299089",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Beiertheimer Feld",
+          "street": "Lorenzstraße",
+          "houseNumber": "19",
+          "score": 0.302,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-656382769",
+          "name": "mint",
+          "latitude": 49.0011783,
+          "longitude": 8.3835916,
+          "address": "Lorenzstraße 19, 76135 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/656382769",
+          "category": "amenity",
+          "type": "restaurant",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Beiertheimer Feld",
+          "street": "Lorenzstraße",
+          "houseNumber": "19",
+          "score": 0.167,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 4,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Lorenzstraße 19",
+          "city": "Karlsruhe",
+          "postalCode": "76135",
+          "address": "Lorenzstraße 19, 76135 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/the_story_that_never_ends"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-7ffb4ebf333fdd7a",
+          "title": "The Story That Never Ends",
+          "date": "2025-04-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/the_story_that_never_ends"
+        },
+        {
+          "id": "karlsruhe-5ed6e638ac569555",
+          "title": "Der Fernseher als Galerie",
+          "date": "2026-05-30",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/der_fernseher_als_galerie"
+        },
+        {
+          "id": "karlsruhe-19afe66b9220f75c",
+          "title": "Silver Egg. Die Sinnlichkeit der Medienkunst",
+          "date": "2026-07-04",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/silver_egg_die_sinnlichkeit_der_medienkunst"
+        },
+        {
+          "id": "karlsruhe-84236b0f23200f32",
+          "title": "Hidden on Tape",
+          "date": "2026-11-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/hidden_on_tape"
         }
       ]
     },
@@ -27961,84 +27955,6 @@
       ]
     },
     {
-      "key": "venue-48dbd1ab7f8503a54ca8",
-      "location": "Werkraum Karlsruhe e.V.",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-7728635798",
-        "name": "Werkraum Karlsruhe e.V.",
-        "latitude": 49.0061346,
-        "longitude": 8.4293608,
-        "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/7728635798",
-        "category": "amenity",
-        "type": "theatre",
-        "city": "Karlsruhe",
-        "district": "Oststadt",
-        "locality": "Kreativpark Alter Schlachthof",
-        "street": "Alter Schlachthof",
-        "houseNumber": "1a",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-7728635798",
-          "name": "Werkraum Karlsruhe e.V.",
-          "latitude": 49.0061346,
-          "longitude": 8.4293608,
-          "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7728635798",
-          "category": "amenity",
-          "type": "theatre",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Kreativpark Alter Schlachthof",
-          "street": "Alter Schlachthof",
-          "houseNumber": "1a",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Alter Schlachthof 1a",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-9019fa6fff01a78f",
-          "title": "WIE DAS KUSCHELN ERFUNDEN WURDE",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde"
-        },
-        {
-          "id": "karlsruhe-9ece3998d31dc1fc",
-          "title": "WIE DAS KUSCHELN ERFUNDEN WURDE",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde-1"
-        }
-      ]
-    },
-    {
       "key": "venue-3b1f58c81e485c4a42ae",
       "location": "Wochenmarkt Berghausen",
       "scope": "berghausen",
@@ -30395,114 +30311,6 @@
           "title": "Violinabend",
           "date": "2026-12-22",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/violinabend"
-        }
-      ]
-    },
-    {
-      "key": "venue-a3d426e89dc556e698b3",
-      "location": "GEDOK Künstlerinnenforum",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-3686189863",
-        "name": "Gedok Künstlerinnenforum",
-        "latitude": 49.0078222,
-        "longitude": 8.4104745,
-        "address": "Markgrafenstraße 14, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/3686189863",
-        "category": "amenity",
-        "type": "arts_centre",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-Ost",
-        "locality": "Innenstadt-Ost Südwestlicher Teil",
-        "street": "Markgrafenstraße",
-        "houseNumber": "14",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-3686189863",
-          "name": "Gedok Künstlerinnenforum",
-          "latitude": 49.0078222,
-          "longitude": 8.4104745,
-          "address": "Markgrafenstraße 14, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3686189863",
-          "category": "amenity",
-          "type": "arts_centre",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Markgrafenstraße",
-          "houseNumber": "14",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-238175615",
-          "name": "Markgrafenstraße 14",
-          "latitude": 49.0078673,
-          "longitude": 8.4104912,
-          "address": "Markgrafenstraße 14, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/238175615",
-          "category": "building",
-          "type": "office",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Markgrafenstraße",
-          "houseNumber": "14",
-          "score": 0.273,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6009863968",
-          "name": "Lokale Agenda 21 e.V.",
-          "latitude": 49.007842,
-          "longitude": 8.4108001,
-          "address": "Markgrafenstraße 14, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6009863968",
-          "category": "club",
-          "type": "sustainability",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Markgrafenstraße",
-          "houseNumber": "14",
-          "score": 0.2,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Markgrafenstraße 14",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Markgrafenstraße 14, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/100_jahre_gedok_das_archiv_kunstlerinnen"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-cf09e4606cffd242",
-          "title": "100 Jahre GEDOK – Das Archiv Künstlerinnen Fotografie Medienkunst (AKFM)",
-          "date": "2026-11-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/100_jahre_gedok_das_archiv_kunstlerinnen"
         }
       ]
     },
@@ -38385,6 +38193,78 @@
           "title": "Wochenmarkt Werderplatz",
           "date": "2025-11-19",
           "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/wochenmarkt_werderplatz"
+        }
+      ]
+    },
+    {
+      "key": "venue-48dbd1ab7f8503a54ca8",
+      "location": "Werkraum Karlsruhe e.V.",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-7728635798",
+        "name": "Werkraum Karlsruhe e.V.",
+        "latitude": 49.0061346,
+        "longitude": 8.4293608,
+        "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/7728635798",
+        "category": "amenity",
+        "type": "theatre",
+        "city": "Karlsruhe",
+        "district": "Oststadt",
+        "locality": "Kreativpark Alter Schlachthof",
+        "street": "Alter Schlachthof",
+        "houseNumber": "1a",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-7728635798",
+          "name": "Werkraum Karlsruhe e.V.",
+          "latitude": 49.0061346,
+          "longitude": 8.4293608,
+          "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7728635798",
+          "category": "amenity",
+          "type": "theatre",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Kreativpark Alter Schlachthof",
+          "street": "Alter Schlachthof",
+          "houseNumber": "1a",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Alter Schlachthof 1a",
+          "city": "Karlsruhe",
+          "postalCode": "76131",
+          "address": "Alter Schlachthof 1a, 76131 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-9ece3998d31dc1fc",
+          "title": "WIE DAS KUSCHELN ERFUNDEN WURDE",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_das_kuscheln_erfunden_wurde-1"
         }
       ]
     },
