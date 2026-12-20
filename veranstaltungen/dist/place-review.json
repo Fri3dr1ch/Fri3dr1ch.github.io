@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T09:46:46+00:00",
+  "generatedAt": "2026-12-20T12:29:53+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -14,17 +14,17 @@
       "queued": 3,
       "resolved": 308
     },
-    "upcomingEvents": 2398,
+    "upcomingEvents": 2392,
     "eventStatuses": {
-      "resolved": 1574,
-      "review": 647,
+      "resolved": 1569,
+      "review": 646,
       "excluded": 17,
       "queued": 6,
       "missing": 154
     }
   },
   "lookup": {
-    "requested": 4,
+    "requested": 0,
     "failures": []
   },
   "rows": [
@@ -246,12 +246,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-f89779470b9a9993",
-          "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-2"
-        },
-        {
           "id": "karlsruhe-9eaf4a38ca7eb391",
           "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
           "date": "2026-12-20",
@@ -268,6 +262,12 @@
           "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
           "date": "2026-12-21",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-5"
+        },
+        {
+          "id": "karlsruhe-8e00c86bc748030c",
+          "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
+          "date": "2026-12-22",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-6"
         }
       ]
     },
@@ -682,54 +682,6 @@
       ]
     },
     {
-      "key": "venue-cd9948d954daad6a0ecb",
-      "location": "Clubhaus TG Stein",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "review",
-      "reason": "Kein ausreichend bestimmter Ortskontext.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 12,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "koenigsbach-stein"
-      ],
-      "sources": [
-        "Gemeinde Königsbach-Stein"
-      ],
-      "examples": [
-        {
-          "id": "koenigsbach-stein-listing-291753e4619e2c9d7da9",
-          "title": "Clubhausessen Januar",
-          "date": "2027-01-22",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=2"
-        },
-        {
-          "id": "koenigsbach-stein-listing-7af535f2cf755223243c",
-          "title": "Clubhausessen Februar",
-          "date": "2027-02-26",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=4"
-        },
-        {
-          "id": "koenigsbach-stein-listing-53b0d3f4a4ee89752268",
-          "title": "Vereinsvertretersitzung",
-          "date": "2027-03-04",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=4"
-        },
-        {
-          "id": "koenigsbach-stein-listing-bdad6d4fa251d64fe603",
-          "title": "Jahreshauptversammlung",
-          "date": "2027-03-05",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=5"
-        }
-      ]
-    },
-    {
       "key": "venue-8180125d6f1c8e20272d",
       "location": "Ev. Gemeindehaus Spöck",
       "scope": null,
@@ -870,6 +822,54 @@
           "title": "Seniorentreff",
           "date": "2027-04-20",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12889"
+        }
+      ]
+    },
+    {
+      "key": "venue-cd9948d954daad6a0ecb",
+      "location": "Clubhaus TG Stein",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "review",
+      "reason": "Kein ausreichend bestimmter Ortskontext.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 11,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "koenigsbach-stein"
+      ],
+      "sources": [
+        "Gemeinde Königsbach-Stein"
+      ],
+      "examples": [
+        {
+          "id": "koenigsbach-stein-listing-7af535f2cf755223243c",
+          "title": "Clubhausessen Februar",
+          "date": "2027-02-26",
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=3"
+        },
+        {
+          "id": "koenigsbach-stein-listing-53b0d3f4a4ee89752268",
+          "title": "Vereinsvertretersitzung",
+          "date": "2027-03-04",
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=4"
+        },
+        {
+          "id": "koenigsbach-stein-listing-bdad6d4fa251d64fe603",
+          "title": "Jahreshauptversammlung",
+          "date": "2027-03-05",
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=4"
+        },
+        {
+          "id": "koenigsbach-stein-listing-efc0c15d87f02efb4190",
+          "title": "Jahreshauptversammlung",
+          "date": "2027-03-12",
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=5"
         }
       ]
     },
@@ -1218,13 +1218,13 @@
           "id": "koenigsbach-stein-listing-bb1166da802ef8b4191c",
           "title": "Winterschnittkurs",
           "date": "2027-02-13",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=3"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=2"
         },
         {
           "id": "koenigsbach-stein-listing-bdb34c1f0069bec0aae6",
           "title": "Rosen- und Sträucherschnittkurs",
           "date": "2027-03-27",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=7"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=6"
         },
         {
           "id": "koenigsbach-stein-listing-f59c5d6d9c4992971ce9",
@@ -1411,13 +1411,13 @@
           "id": "koenigsbach-stein-listing-107787139ee835b3d7b4",
           "title": "Dressurturnier",
           "date": "2027-08-08",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=18"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=17"
         },
         {
           "id": "koenigsbach-stein-listing-78ddcac48de7a9ff876c",
           "title": "Reit- und Springturnier",
           "date": "2027-08-13",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=18"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=17"
         }
       ]
     },
@@ -1597,7 +1597,7 @@
           "id": "koenigsbach-stein-listing-e4a6889c58f0e7fd4cee",
           "title": "Jahreshauptversammlung",
           "date": "2027-02-19",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=3"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=2"
         },
         {
           "id": "koenigsbach-stein-listing-43477430efa93e29c0e8",
@@ -1693,7 +1693,7 @@
           "id": "koenigsbach-stein-listing-c53169ba0e9536099564",
           "title": "1. Maifest",
           "date": "2027-05-01",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=11"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=10"
         },
         {
           "id": "koenigsbach-stein-listing-57b05414b3465c5e8e73",
@@ -1837,13 +1837,13 @@
           "id": "koenigsbach-stein-listing-a899646bf1a5cecb2442",
           "title": "Vatertags-Hoffest",
           "date": "2027-05-06",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=12"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=11"
         },
         {
           "id": "koenigsbach-stein-listing-5cda807d9987eb58d9e8",
           "title": "Breitensportliche Reitertage",
           "date": "2027-09-25",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=20"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=19"
         },
         {
           "id": "koenigsbach-stein-listing-f60931069bbdc9342c6e",
@@ -2289,13 +2289,13 @@
           "id": "koenigsbach-stein-listing-069f49c5784bffdb66d8",
           "title": "Kelterbetrieb",
           "date": "2027-09-25",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=20"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=19"
         },
         {
           "id": "koenigsbach-stein-listing-4a84d2a9ab772f79f7de",
           "title": "Kelterbetrieb",
           "date": "2027-10-02",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=21"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=20"
         },
         {
           "id": "koenigsbach-stein-listing-5afa67fdcc3ad0962312",
@@ -3311,13 +3311,13 @@
           "id": "koenigsbach-stein-listing-ec4aeb7e691b843908a2",
           "title": "Sportfest",
           "date": "2027-07-24",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=17"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=16"
         },
         {
           "id": "koenigsbach-stein-listing-a94d3d7dd3762f7b6e27",
           "title": "Sportfest",
           "date": "2027-07-25",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=17"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=16"
         }
       ]
     },
@@ -3443,7 +3443,7 @@
           "id": "koenigsbach-stein-listing-701c5329d55998e5c995",
           "title": "Sportfest",
           "date": "2027-06-06",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=13"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=12"
         }
       ]
     },
@@ -3744,19 +3744,19 @@
           "id": "koenigsbach-stein-listing-2008f061bcdab53cfde6",
           "title": "Konfirmationen",
           "date": "2027-04-17",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=8"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=7"
         },
         {
           "id": "koenigsbach-stein-listing-a67d6a4daec2e4aa855f",
           "title": "Konfirmationen",
           "date": "2027-04-18",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=9"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=8"
         },
         {
           "id": "koenigsbach-stein-listing-6684498a3fbde7c98366",
           "title": "Konfirmationen",
           "date": "2027-04-25",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=10"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=9"
         }
       ]
     },
@@ -3786,13 +3786,13 @@
           "id": "koenigsbach-stein-listing-a3ba079d94687de5e605",
           "title": "Gartenschnittkurs",
           "date": "2027-03-13",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=6"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=5"
         },
         {
           "id": "koenigsbach-stein-listing-fe8a6368dd8769d890c1",
           "title": "Jahreshauptversammlung",
           "date": "2027-04-09",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=8"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=7"
         }
       ]
     },
@@ -3997,7 +3997,7 @@
           "id": "koenigsbach-stein-listing-39235b91ea910acce7d8",
           "title": "DRK-Blutspendeaktion",
           "date": "2027-04-21",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=9"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=8"
         },
         {
           "id": "koenigsbach-stein-listing-edabd83a7592b48a7043",
@@ -4801,7 +4801,7 @@
           "id": "koenigsbach-stein-listing-354ecc42175bfba5d1d0",
           "title": "Große Kleintierausstellung",
           "date": "2027-11-06",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=23"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=22"
         },
         {
           "id": "koenigsbach-stein-listing-885f1c8251115977b9bb",
@@ -5616,7 +5616,7 @@
           "id": "koenigsbach-stein-listing-43c42e2cc2bc5afe4107",
           "title": "Sommerfest",
           "date": "2027-07-10",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=15"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=14"
         }
       ]
     },
@@ -6134,7 +6134,7 @@
           "id": "koenigsbach-stein-listing-5d6c9b1c9346221d4e8c",
           "title": "Pflanzentauschbörse",
           "date": "2027-04-24",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=10"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=9"
         }
       ]
     },
@@ -6170,7 +6170,7 @@
           "id": "koenigsbach-stein-listing-97cc9b5325b18036f2a1",
           "title": "Stein mal anders",
           "date": "2027-03-25",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=7"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=6"
         }
       ]
     },
@@ -6662,7 +6662,7 @@
           "id": "koenigsbach-stein-listing-23cce7c7c6b42806db8f",
           "title": "Deckenflohmarkt",
           "date": "2027-06-12",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=13"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=12"
         }
       ]
     },
@@ -6752,7 +6752,7 @@
           "id": "koenigsbach-stein-listing-b6dc8ed68f81e4174f0a",
           "title": "Jahreshauptversammlung",
           "date": "2027-03-05",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=5"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=4"
         }
       ]
     },
@@ -7632,7 +7632,7 @@
           "id": "koenigsbach-stein-listing-ff1be3792d991e883911",
           "title": "Vereinsvertretersitzung",
           "date": "2027-10-06",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=21"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=20"
         }
       ]
     },
@@ -9819,7 +9819,7 @@
           "id": "koenigsbach-stein-listing-27b08a47aa5a3f22cccd",
           "title": "Mitternachtsturnier",
           "date": "2027-06-26",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=14"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=13"
         }
       ]
     },
@@ -11827,7 +11827,7 @@
           "id": "koenigsbach-stein-listing-a168de66d1561077a48e",
           "title": "Mitgliederversammlung",
           "date": "2027-02-27",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=4"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=3"
         }
       ]
     },
@@ -12228,7 +12228,7 @@
           "id": "koenigsbach-stein-listing-a1bcb4ba56756ffa621c",
           "title": "Tag der offenen Turnhalle / Sportfest",
           "date": "2027-07-17",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=16"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=15"
         }
       ]
     },
@@ -12332,7 +12332,7 @@
           "id": "koenigsbach-stein-listing-289f86c9c04ed5ed09a1",
           "title": "Schlachtfest",
           "date": "2027-11-06",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=23"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=22"
         }
       ]
     },
@@ -12452,7 +12452,7 @@
           "id": "koenigsbach-stein-listing-bf7e6a08d270bba001ac",
           "title": "Traisfest",
           "date": "2027-05-06",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=12"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=11"
         }
       ]
     },
@@ -12597,7 +12597,7 @@
           "id": "koenigsbach-stein-listing-30551228704db6623dea",
           "title": "Maiwanderung",
           "date": "2027-05-01",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=11"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=10"
         }
       ]
     },
@@ -14755,7 +14755,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 44,
+      "eventCount": 43,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -14776,12 +14776,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-c9ec7dc6f1ab11ba",
-          "title": "Die Weihnachtsgeschichte",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-16"
-        },
-        {
           "id": "karlsruhe-7d9b49c76572d65e",
           "title": "Stups, die kleine Sternschnuppe",
           "date": "2026-12-20",
@@ -14798,6 +14792,12 @@
           "title": "Der Stern von Bethlehem",
           "date": "2026-12-20",
           "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/der_stern_von_bethlehem-16"
+        },
+        {
+          "id": "karlsruhe-cfa45827f6fbb512",
+          "title": "Musik & Kosmos: \"Stars of Classic\"",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/musik_kosmos_stars_of_classic-60"
         }
       ]
     },
@@ -15883,7 +15883,7 @@
           "id": "koenigsbach-stein-listing-f79fcdf4b32aa0f5957a",
           "title": "DRK-Blutspendeaktion",
           "date": "2027-01-18",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=2"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/"
         },
         {
           "id": "koenigsbach-stein-listing-ca2cc30c6274002b3ec0",
@@ -15957,96 +15957,6 @@
           "title": "Offenes Cafe",
           "date": "2027-02-09",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2925"
-        }
-      ]
-    },
-    {
-      "key": "venue-ca00d1f8165b07393a28",
-      "location": "Das Sandkorn Theater & Mehr",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-289245508",
-        "name": "Sandkorn-Theater",
-        "latitude": 49.0099865,
-        "longitude": 8.3841087,
-        "address": "Kaiserallee, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/289245508",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Kaiserallee",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-289245508",
-          "name": "Sandkorn-Theater",
-          "latitude": 49.0099865,
-          "longitude": 8.3841087,
-          "address": "Kaiserallee, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/289245508",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Kaiserallee",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-4029945652",
-          "name": "Sandkorn Theater gGmbH",
-          "latitude": 49.010054,
-          "longitude": 8.3845843,
-          "address": "Kaiserallee 11b, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4029945652",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Kaiserallee",
-          "houseNumber": "11b",
-          "score": 0.745,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 15,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-4194b935d70f40fb",
-          "title": "\"Jazz & More for Kids\" (und ALLE unter 100) . Im SANDKORN",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/jazz_more_for_kids_und_alle_unter_100_im_sandkorn-5"
-        },
-        {
-          "id": "karlsruhe-5ea1285b0fe3fa99",
-          "title": "Jazz & More for Kids",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/jazz_more_for_kids"
-        },
-        {
-          "id": "karlsruhe-ffcde82c9a5c0790",
-          "title": "La-La-Lametta",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-5"
-        },
-        {
-          "id": "karlsruhe-3d3badbb22ee26af",
-          "title": "Buchi trifft...Cool Breeze.",
-          "date": "2026-12-23",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/buchi_trifftcool_breeze"
         }
       ]
     },
@@ -16415,6 +16325,96 @@
           "title": "Krippenspiel",
           "date": "2026-12-24",
           "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910865-krippenspiel/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
+      "key": "venue-ca00d1f8165b07393a28",
+      "location": "Das Sandkorn Theater & Mehr",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-289245508",
+        "name": "Sandkorn-Theater",
+        "latitude": 49.0099865,
+        "longitude": 8.3841087,
+        "address": "Kaiserallee, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/289245508",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Kaiserallee",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-node-289245508",
+          "name": "Sandkorn-Theater",
+          "latitude": 49.0099865,
+          "longitude": 8.3841087,
+          "address": "Kaiserallee, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/289245508",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Kaiserallee",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-4029945652",
+          "name": "Sandkorn Theater gGmbH",
+          "latitude": 49.010054,
+          "longitude": 8.3845843,
+          "address": "Kaiserallee 11b, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4029945652",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Kaiserallee",
+          "houseNumber": "11b",
+          "score": 0.745,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 13,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-ffcde82c9a5c0790",
+          "title": "La-La-Lametta",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-5"
+        },
+        {
+          "id": "karlsruhe-3d3badbb22ee26af",
+          "title": "Buchi trifft...Cool Breeze.",
+          "date": "2026-12-23",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/buchi_trifftcool_breeze"
+        },
+        {
+          "id": "karlsruhe-11f8c98a246e67b2",
+          "title": "La-La-Lametta",
+          "date": "2026-12-25",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-6"
+        },
+        {
+          "id": "karlsruhe-2a77154f93204300",
+          "title": "La-La-Lametta",
+          "date": "2026-12-25",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/la_la_lametta-7"
         }
       ]
     },
@@ -17193,283 +17193,6 @@
       ]
     },
     {
-      "key": "venue-d781d80b08ee72555a71",
-      "location": "Badisches Staatstheater, INSEL",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-91369026",
-        "name": "INSEL",
-        "latitude": 49.004719,
-        "longitude": 8.3957424,
-        "address": "Karlstraße 49b, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/91369026",
-        "category": "amenity",
-        "type": "theatre",
-        "city": "Karlsruhe",
-        "district": "Südweststadt",
-        "locality": "Südweststadt Östlicher Teil",
-        "street": "Karlstraße",
-        "houseNumber": "49b"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-91369026",
-          "name": "INSEL",
-          "latitude": 49.004719,
-          "longitude": 8.3957424,
-          "address": "Karlstraße 49b, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/91369026",
-          "category": "amenity",
-          "type": "theatre",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Südweststadt Östlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "49b",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.867,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.833,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.73,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 10,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-a9b8bd7730a4ec5c",
-          "title": "Your Turn!",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/your_turn"
-        },
-        {
-          "id": "karlsruhe-8582131a2818cb3e",
-          "title": "Bu sözler bizim – Die Worte gehören uns (Vorstellungsausfall)",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns"
-        },
-        {
-          "id": "karlsruhe-40f95a2b84ed5bc0",
-          "title": "Bu sözler bizim – Die Worte gehören uns",
-          "date": "2026-12-21",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns-11"
-        },
-        {
-          "id": "karlsruhe-2ba47c77d8b6be6f",
-          "title": "Robin Hood (Staatstheater entspannt)",
-          "date": "2026-12-23",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood_staatstheater_entspannt-2"
-        }
-      ]
-    },
-    {
-      "key": "venue-e97d27c69e39df33d545",
-      "location": "Badisches Staatstheater, Kleines Haus",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-4058925",
-        "name": "Badisches Staatstheater",
-        "latitude": 49.004712,
-        "longitude": 8.406662,
-        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4058925",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Hermann-Levi-Platz",
-        "houseNumber": "1",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.807,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3605775457",
-          "name": "Tages- & Abokasse Badisches Staatstheater",
-          "latitude": 49.0051947,
-          "longitude": 8.4042783,
-          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3605775457",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Ettlinger-Tor-Platz",
-          "houseNumber": "1a",
-          "score": 0.708,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 10,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-40d5eeb53c19db65",
-          "title": "1. Kammerkonzert Extra",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/1_kammerkonzert_extra"
-        },
-        {
-          "id": "karlsruhe-aee3025cf4e35664",
-          "title": "Macbeth",
-          "date": "2026-12-20",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/macbeth-3"
-        },
-        {
-          "id": "karlsruhe-48bcc06cf3aedf40",
-          "title": "Die Wut, die bleibt (Nur noch wenige Male)",
-          "date": "2026-12-23",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_nur_noch_wenige_male"
-        },
-        {
-          "id": "karlsruhe-dd0ec5a4cfd3023d",
-          "title": "Moskitos (Zum vorletzten Mal)",
-          "date": "2026-12-25",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/moskitos_zum_vorletzten_mal"
-        }
-      ]
-    },
-    {
       "key": "venue-8c620506a89d281deb33",
       "location": "Galerie Kunstfachwerk N6, Niddastraße 6, Grötzingen",
       "scope": "groetzingen",
@@ -17699,6 +17422,283 @@
           "title": "Musikverein Erlebnistag",
           "date": "2027-04-17",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/967/musikverein-erlebnistag"
+        }
+      ]
+    },
+    {
+      "key": "venue-d781d80b08ee72555a71",
+      "location": "Badisches Staatstheater, INSEL",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-91369026",
+        "name": "INSEL",
+        "latitude": 49.004719,
+        "longitude": 8.3957424,
+        "address": "Karlstraße 49b, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/91369026",
+        "category": "amenity",
+        "type": "theatre",
+        "city": "Karlsruhe",
+        "district": "Südweststadt",
+        "locality": "Südweststadt Östlicher Teil",
+        "street": "Karlstraße",
+        "houseNumber": "49b"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-91369026",
+          "name": "INSEL",
+          "latitude": 49.004719,
+          "longitude": 8.3957424,
+          "address": "Karlstraße 49b, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/91369026",
+          "category": "amenity",
+          "type": "theatre",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Südweststadt Östlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "49b",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.867,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.833,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.73,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 9,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-8582131a2818cb3e",
+          "title": "Bu sözler bizim – Die Worte gehören uns (Vorstellungsausfall)",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns"
+        },
+        {
+          "id": "karlsruhe-40f95a2b84ed5bc0",
+          "title": "Bu sözler bizim – Die Worte gehören uns",
+          "date": "2026-12-21",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/bu_sozler_bizim_die_worte_gehoren_uns-11"
+        },
+        {
+          "id": "karlsruhe-2ba47c77d8b6be6f",
+          "title": "Robin Hood (Staatstheater entspannt)",
+          "date": "2026-12-23",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood_staatstheater_entspannt-2"
+        },
+        {
+          "id": "karlsruhe-5c5ff988e1dfe736",
+          "title": "Stapeln (Staatstheater entspannt)",
+          "date": "2026-12-26",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/stapeln_staatstheater_entspannt-1"
+        }
+      ]
+    },
+    {
+      "key": "venue-e97d27c69e39df33d545",
+      "location": "Badisches Staatstheater, Kleines Haus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-4058925",
+        "name": "Badisches Staatstheater",
+        "latitude": 49.004712,
+        "longitude": 8.406662,
+        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/4058925",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Hermann-Levi-Platz",
+        "houseNumber": "1",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.807,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3605775457",
+          "name": "Tages- & Abokasse Badisches Staatstheater",
+          "latitude": 49.0051947,
+          "longitude": 8.4042783,
+          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3605775457",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Ettlinger-Tor-Platz",
+          "houseNumber": "1a",
+          "score": 0.708,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 9,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-aee3025cf4e35664",
+          "title": "Macbeth",
+          "date": "2026-12-20",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/macbeth-3"
+        },
+        {
+          "id": "karlsruhe-48bcc06cf3aedf40",
+          "title": "Die Wut, die bleibt (Nur noch wenige Male)",
+          "date": "2026-12-23",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_nur_noch_wenige_male"
+        },
+        {
+          "id": "karlsruhe-dd0ec5a4cfd3023d",
+          "title": "Moskitos (Zum vorletzten Mal)",
+          "date": "2026-12-25",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/moskitos_zum_vorletzten_mal"
+        },
+        {
+          "id": "karlsruhe-3acc852c0165edb7",
+          "title": "Geschichten aus dem Wiener Wald (Nur noch wenige Male)",
+          "date": "2026-12-26",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/geschichten_aus_dem_wiener_wald_nur_noch_wenige_male"
         }
       ]
     },
@@ -19941,10 +19941,10 @@
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-7"
         },
         {
-          "id": "karlsruhe-099b9943ea903e8f",
+          "id": "karlsruhe-aea6d977a8526ed1",
           "title": "Show must go on",
           "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6"
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-8"
         }
       ]
     },
@@ -24221,7 +24221,7 @@
           "id": "koenigsbach-stein-listing-556d831b04b0390de0f3",
           "title": "Serenadenabend",
           "date": "2027-07-10",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=15"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=14"
         },
         {
           "id": "koenigsbach-stein-listing-775adf808f288771d972",
@@ -27760,7 +27760,7 @@
           "id": "koenigsbach-stein-listing-6e3c0bfef8eadc5e106a",
           "title": "Weihnachtsfeier",
           "date": "2027-12-11",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=27"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=26"
         }
       ]
     },
@@ -28059,13 +28059,13 @@
           "id": "koenigsbach-stein-listing-a830aac395d5494a6b7b",
           "title": "Open-Air-Kino",
           "date": "2027-09-11",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=19"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=18"
         },
         {
           "id": "koenigsbach-stein-listing-164254590523dbb5cb2f",
           "title": "Adventskonzert",
           "date": "2027-12-04",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=26"
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=25"
         }
       ]
     },
