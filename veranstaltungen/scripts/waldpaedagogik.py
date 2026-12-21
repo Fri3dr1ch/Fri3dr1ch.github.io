@@ -36,8 +36,8 @@ def month_pages(raw, base):
     tree = document(raw)
     main = only(tree.xpath('//div[' + cls('dmHomeRespTmpl') + ']'), 'Waldpädagogik-Jahresprogramm')
     year = only([
-        match[1] for heading in main.xpath('.//h2')
-        if (match := re.fullmatch(r'Jahresprogramm\s+(\d{4})', clean(heading.text_content())))
+        match for heading in main.xpath('.//h2')
+        if (match := re.fullmatch(r'Jahresprogramm\s+(\d{4})(\s*[-–]\s*in Bearbeitung!?)?', clean(heading.text_content())))
     ], 'Waldpädagogik-Programmjahr')
     months = {}
     for href in main.xpath('.//a[contains(@href, "veranstaltungen-im-")]/@href'):
@@ -49,7 +49,7 @@ def month_pages(raw, base):
         months[MONTHS.index(month) + 1] = parts._replace(path=quote(path), fragment='').geturl()
     if not months:
         raise ValueError('Keine Waldpädagogik-Monatsseiten gefunden')
-    return int(year), sorted(months.items())
+    return int(year[1]), bool(year[2]), sorted(months.items())
 
 
 def clock(value):
@@ -114,7 +114,7 @@ def sold_out_for(lines, slot, multiple_slots):
     return None
 
 
-def month_records(raw, url, year, month):
+def month_records(raw, url, year, month, *, draft=False):
     main = only(document(raw).xpath('//div[' + cls('dmHomeRespTmpl') + ']'), 'Waldpädagogik-Monatsprogramm')
     records = []
     for col in main.xpath('./div/div/div[' + cls('dmRespCol') + ']'):
@@ -130,7 +130,7 @@ def month_records(raw, url, year, month):
             raise ValueError('Waldpädagogik-Termin ohne gültige Sprungmarke: ' + url)
         title = clean(' '.join(h.text_content() for h in headings)) if headings else lines[index + 1]
         start, end, slots, when, course, days = schedule(date_line, lines[index + 1:])
-        if (start.year, start.month) != (year, month):
+        if start.month != month or start.year not in ({year, year - 1} if draft else {year}):
             raise ValueError('Waldpädagogik-Termin liegt außerhalb seiner Monatsseite: ' + date_line)
         cancelled = any(CANCELLED.search(line) and not CONDITIONAL.search(line) for line in lines)
         record = {
@@ -157,15 +157,17 @@ def month_records(raw, url, year, month):
 
 def fetch_records(fetch):
     base = SOURCES['waldpaedagogik-karlsruhe']['url']
-    year, pages = month_pages(fetch(base), base)
+    year, draft, pages = month_pages(fetch(base), base)
 
     def load(page):
         month, url = page
-        return month_records(fetch(url), url, year, month)
+        return month_records(fetch(url), url, year, month, draft=draft)
 
     with ThreadPoolExecutor(max_workers=3) as pool:
         records = [record for month in pool.map(load, pages) for record in month]
-    return records, {
-        'pagesFetched': len(pages) + 1,
-        'coverageNote': f'Jahresprogramm {year} mit allen {len(pages)} verlinkten Monatsseiten.',
-    }
+    note = f'Jahresprogramm {year} mit allen {len(pages)} verlinkten Monatsseiten.'
+    if draft:
+        records = [record for record in records if record['startDate'].startswith(f'{year:04d}-')]
+        note = (f'Jahresprogramm {year} noch in Bearbeitung; bereits veröffentlichte Termine '
+                f'aus {len(pages)} verlinkten Monatsseiten, ohne Einträge aus dem Vorjahr.')
+    return records, {'pagesFetched': len(pages) + 1, 'coverageNote': note}

@@ -72,3 +72,22 @@ class WaldpaedagogikTests(unittest.TestCase):
         raw = month_html(column('100', 'Waldspaziergang', '<p>Samstag, 5. Dezember 2026 von 10 bis 12 Uhr</p>'))
         with self.assertRaisesRegex(ValueError, 'außerhalb seiner Monatsseite'):
             month_records(raw, DECEMBER, 2027, 12)
+
+    def test_draft_imports_new_dates_without_reimporting_previous_year(self):
+        pages = {
+            BASE: '<div class="dmHomeRespTmpl"><h2>Jahresprogramm 2027 - in Bearbeitung!</h2>'
+                  '<a href="/veranstaltungen-im-november">November</a>'
+                  '<a href="/veranstaltungen-im-dezember">Dezember</a></div>',
+            NOVEMBER: month_html(
+                column('100', 'Vorschau', '<p>Sonntag, 21. November 2027 von 14 bis 18 Uhr</p>'),
+                column('101', 'Alt', '<p>Samstag, 21. November 2026 von 14 bis 18 Uhr</p>'),
+            ),
+            DECEMBER: month_html(column('200', 'Vorjahr', '<p>Samstag, 5. Dezember 2026</p>')),
+        }
+        snapshot = fetch_source(SOURCE, '2026-12-21T15:00:00+00:00', pages.__getitem__)
+        self.assertEqual([e['startDate'] for e in snapshot['events']], ['2027-11-21'])
+        self.assertIn('in Bearbeitung', snapshot['source']['coverageNote'])
+        self.assertEqual(snapshot['source']['pagesFetched'], 3)
+        pages[DECEMBER] = month_html(column('200', 'Falscher Monat', '<p>21. November 2026</p>'))
+        with self.assertRaisesRegex(ValueError, 'außerhalb seiner Monatsseite'):
+            fetch_source(SOURCE, STAMP, pages.__getitem__)
