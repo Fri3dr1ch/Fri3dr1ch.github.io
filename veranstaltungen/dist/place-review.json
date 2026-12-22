@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T10:51:20+00:00",
+  "generatedAt": "2026-12-22T11:30:50+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 612,
+    "venues": 617,
     "venueStatuses": {
-      "missing": 11,
-      "review": 295,
+      "missing": 12,
+      "review": 298,
       "excluded": 6,
       "queued": 4,
-      "resolved": 296
+      "resolved": 297
     },
-    "upcomingEvents": 2375,
+    "upcomingEvents": 2382,
     "eventStatuses": {
-      "resolved": 1552,
+      "resolved": 1554,
       "queued": 5,
-      "missing": 154,
-      "review": 648,
+      "missing": 156,
+      "review": 651,
       "excluded": 16
     }
   },
   "lookup": {
-    "requested": 9,
+    "requested": 3,
     "failures": []
   },
   "rows": [
@@ -3737,6 +3737,42 @@
           "title": "Jahreshauptversammlung",
           "date": "2027-04-09",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=7"
+        }
+      ]
+    },
+    {
+      "key": "venue-403a16c01ab7c992f19e",
+      "location": "",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "missing",
+      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "waldpaedagogik-karlsruhe"
+      ],
+      "sources": [
+        "Waldpädagogik Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "waldpaedagogik-karlsruhe-1045314055-2027-03-24-1300",
+          "title": "Osterbastelwerkstatt",
+          "date": "2027-03-24",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1045314055"
+        },
+        {
+          "id": "waldpaedagogik-karlsruhe-1278510026-2027-03-30-0900",
+          "title": "Osterferienprogramm Kuckuck ruft´s aus dem Wald",
+          "date": "2027-03-30",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1278510026"
         }
       ]
     },
@@ -9089,6 +9125,67 @@
       ]
     },
     {
+      "key": "venue-a426727614a250a96874",
+      "location": "Grillstelle am Waldklassenzimmer",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-node-6396660259",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0282823,
+          "longitude": 8.4086356,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6396660259",
+          "category": "information",
+          "type": "map",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-135510435",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0286172,
+          "longitude": 8.4088693,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/135510435",
+          "category": "building",
+          "type": "yes",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "waldpaedagogik-karlsruhe"
+      ],
+      "sources": [
+        "Waldpädagogik Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "waldpaedagogik-karlsruhe-1845525021-2027-02-10-1430",
+          "title": "Winterpicknick am Lagerfeuer",
+          "date": "2027-02-10",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-februar#1845525021"
+        }
+      ]
+    },
+    {
       "key": "venue-751fc86ac7786ca7df01",
       "location": "Heynlinschule Stein",
       "scope": null,
@@ -10321,6 +10418,36 @@
           "title": "Vatertagswanderung",
           "date": "2027-05-06",
           "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "key": "venue-bd6c5e5f9bae7df3a16a",
+      "location": "Medersbuckel 1, HohenwettersbachStrecke? Rund 3 km mit 5 Genuss-Stationen",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "waldpaedagogik-karlsruhe"
+      ],
+      "sources": [
+        "Waldpädagogik Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "waldpaedagogik-karlsruhe-1041146895-2027-01-30-1500",
+          "title": "Winterwaldgenusswanderung mit Whisky-Verkostung unter Schwarzwaldriesen",
+          "date": "2027-01-30",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-januar#1041146895"
         }
       ]
     },
@@ -13291,6 +13418,67 @@
           "title": "Weihnachtssingen im Hof der Waldenserkirche Palmbach",
           "date": "2026-12-27",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/weihnachtssingen_im_hof_der_waldenserkirche_palmbach-1"
+        }
+      ]
+    },
+    {
+      "key": "venue-dbc8c8228d3fb8eda5e3",
+      "location": "Waldklassenzimmer am Baumhaus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-node-6396660259",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0282823,
+          "longitude": 8.4086356,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6396660259",
+          "category": "information",
+          "type": "map",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-135510435",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0286172,
+          "longitude": 8.4088693,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/135510435",
+          "category": "building",
+          "type": "yes",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "waldpaedagogik-karlsruhe"
+      ],
+      "sources": [
+        "Waldpädagogik Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "waldpaedagogik-karlsruhe-1920837998-2027-03-31-1430",
+          "title": "Regenwürmer",
+          "date": "2027-03-31",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1920837998"
         }
       ]
     },
@@ -23106,16 +23294,16 @@
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-7"
         },
         {
-          "id": "karlsruhe-aea6d977a8526ed1",
-          "title": "Show must go on",
-          "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-8"
-        },
-        {
           "id": "karlsruhe-099b9943ea903e8f",
           "title": "Show must go on",
           "date": "2026-12-29",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6"
+        },
+        {
+          "id": "karlsruhe-aea6d977a8526ed1",
+          "title": "Show must go on",
+          "date": "2026-12-29",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-8"
         }
       ]
     },
@@ -27490,6 +27678,84 @@
           "title": "Sommerfest 2027 Vogelpark Waldbrücke",
           "date": "2027-09-12",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1020/sommerfest-2027-vogelpark-waldbruecke"
+        }
+      ]
+    },
+    {
+      "key": "venue-1759dcd24969122d0cab",
+      "location": "Waldklassenzimmer",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-135510435",
+        "name": "Waldklassenzimmer",
+        "latitude": 49.0286172,
+        "longitude": 8.4088693,
+        "address": "Kanalweg, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/135510435",
+        "category": "building",
+        "type": "yes",
+        "street": "Kanalweg",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-way-135510435",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0286172,
+          "longitude": 8.4088693,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/135510435",
+          "category": "building",
+          "type": "yes",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-6396660259",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0282823,
+          "longitude": 8.4086356,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6396660259",
+          "category": "information",
+          "type": "map",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "waldpaedagogik-karlsruhe"
+      ],
+      "sources": [
+        "Waldpädagogik Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "waldpaedagogik-karlsruhe-1478465516-2027-02-10-1400",
+          "title": "Faschingsferien-Entdeckertag am Waldklassenzimmer",
+          "date": "2027-02-10",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-februar#1478465516"
+        },
+        {
+          "id": "waldpaedagogik-karlsruhe-1559393764-2027-03-31-1400",
+          "title": "Ferienentdeckertag am Waldklassenzimmer",
+          "date": "2027-03-31",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1559393764"
         }
       ]
     },
