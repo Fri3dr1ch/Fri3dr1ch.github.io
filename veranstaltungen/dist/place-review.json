@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:09:00+00:00",
+  "generatedAt": "2026-12-23T13:56:28+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 617,
+    "venues": 618,
     "venueStatuses": {
       "missing": 12,
-      "review": 298,
+      "review": 300,
       "excluded": 6,
       "queued": 4,
-      "resolved": 297
+      "resolved": 296
     },
-    "upcomingEvents": 2384,
+    "upcomingEvents": 2391,
     "eventStatuses": {
-      "resolved": 1553,
-      "missing": 159,
-      "review": 652,
+      "resolved": 1555,
+      "missing": 160,
       "queued": 4,
+      "review": 656,
       "excluded": 16
     }
   },
   "lookup": {
-    "requested": 0,
+    "requested": 3,
     "failures": []
   },
   "rows": [
@@ -225,7 +225,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 28,
+      "eventCount": 29,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -246,12 +246,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-af1a7c2aecaebc05",
-          "title": "Die Weihnachtsgeschichte (ab 5 Jahren)",
-          "date": "2026-12-23",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_weihnachtsgeschichte_ab_5_jahren-8"
-        },
-        {
           "id": "karlsruhe-e137a7a6bfa078ab",
           "title": "Weihnachten bei Opa Franz (ab 4 Jahren)",
           "date": "2026-12-24",
@@ -268,6 +262,12 @@
           "title": "Wie weihnachtelt man (ab 4 Jahren)",
           "date": "2026-12-25",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_weihnachtelt_man_ab_4_jahren"
+        },
+        {
+          "id": "karlsruhe-6b4855ddd59b26cd",
+          "title": "Wie weihnachtelt man (ab 4 Jahren)",
+          "date": "2026-12-26",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_weihnachtelt_man_ab_4_jahren-1"
         }
       ]
     },
@@ -1422,6 +1422,54 @@
       ]
     },
     {
+      "key": "venue-403a16c01ab7c992f19e",
+      "location": "",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "missing",
+      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 6,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "waldpaedagogik-karlsruhe"
+      ],
+      "sources": [
+        "Waldpädagogik Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "waldpaedagogik-karlsruhe-1654090897-2027-03-20-unknown",
+          "title": "Forest CleanUp Day Waldputztag im Karlsruher Stadtwald",
+          "date": "2027-03-20",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1654090897"
+        },
+        {
+          "id": "waldpaedagogik-karlsruhe-1045314055-2027-03-24-1300",
+          "title": "Osterbastelwerkstatt",
+          "date": "2027-03-24",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1045314055"
+        },
+        {
+          "id": "waldpaedagogik-karlsruhe-1278510026-2027-03-30-0900",
+          "title": "Osterferienprogramm Kuckuck ruft´s aus dem Wald",
+          "date": "2027-03-30",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1278510026"
+        },
+        {
+          "id": "waldpaedagogik-karlsruhe-1832529615-2027-04-08-0800",
+          "title": "Qi Gong – Kraft tanken am Morgen",
+          "date": "2027-04-08",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-april#1832529615"
+        }
+      ]
+    },
+    {
       "key": "venue-11f73586cf46c29f2a9d",
       "location": "Kath. Kirche St. Margaretha Wolfartsweier, Wolfartsweier",
       "scope": null,
@@ -1562,54 +1610,6 @@
           "title": "Kinderflohmarkt",
           "date": "2027-09-18",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12983"
-        }
-      ]
-    },
-    {
-      "key": "venue-403a16c01ab7c992f19e",
-      "location": "",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "missing",
-      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 5,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "waldpaedagogik-karlsruhe"
-      ],
-      "sources": [
-        "Waldpädagogik Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "waldpaedagogik-karlsruhe-1654090897-2027-03-20-unknown",
-          "title": "Forest CleanUp Day Waldputztag im Karlsruher Stadtwald",
-          "date": "2027-03-20",
-          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1654090897"
-        },
-        {
-          "id": "waldpaedagogik-karlsruhe-1045314055-2027-03-24-1300",
-          "title": "Osterbastelwerkstatt",
-          "date": "2027-03-24",
-          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1045314055"
-        },
-        {
-          "id": "waldpaedagogik-karlsruhe-1278510026-2027-03-30-0900",
-          "title": "Osterferienprogramm Kuckuck ruft´s aus dem Wald",
-          "date": "2027-03-30",
-          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1278510026"
-        },
-        {
-          "id": "waldpaedagogik-karlsruhe-1832529615-2027-04-08-0800",
-          "title": "Qi Gong – Kraft tanken am Morgen",
-          "date": "2027-04-08",
-          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-april#1832529615"
         }
       ]
     },
@@ -3310,6 +3310,139 @@
           "title": "Sportfest",
           "date": "2027-07-25",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=16"
+        }
+      ]
+    },
+    {
+      "key": "venue-38d75247ccd72aff37d5",
+      "location": "Schlossplatz - Karl-Friedrich-Denkmal",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-node-3770510516",
+          "name": "Schlossplatz",
+          "latitude": 48.9990005,
+          "longitude": 8.4740874,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3770510516",
+          "category": "place",
+          "type": "square",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-1234029143",
+          "name": "Schlossplatz",
+          "latitude": 49.0122214,
+          "longitude": 8.40416,
+          "address": "Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/1234029143",
+          "category": "place",
+          "type": "square",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-159916386",
+          "name": "Schlossplatz",
+          "latitude": 49.0107531,
+          "longitude": 8.4035356,
+          "address": "76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/159916386",
+          "category": "highway",
+          "type": "pedestrian",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-261420058",
+          "name": "Schlossplatz",
+          "latitude": 49.0115648,
+          "longitude": 8.4012131,
+          "address": "76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/261420058",
+          "category": "highway",
+          "type": "secondary",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-90620150",
+          "name": "Großherzog-Karl-Friedrich-Denkmal",
+          "latitude": 49.0109855,
+          "longitude": 8.404103,
+          "address": "Schlossplatz, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/90620150",
+          "category": "tourism",
+          "type": "artwork",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "Schlossplatz",
+          "houseNumber": "",
+          "score": 0.783,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 3,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-65086999a72250f1",
+          "title": "Rund um's Karlsruher Schloss - Hofgeschwätz und Gartenkunst",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/rund_ums_karlsruher_schloss_hofgeschwatz-2"
+        },
+        {
+          "id": "karlsruhe-102d819741451544",
+          "title": "Das gibt's doch gar nicht, oder doch?",
+          "date": "2027-01-03",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/das_gibts_doch_gar_nicht_oder_doch-2"
+        },
+        {
+          "id": "karlsruhe-66633a42a43e3924",
+          "title": "Im Namen des Volkes - Karlsruhe hat gesprochen",
+          "date": "2027-01-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/im_namen_des_volkes_karlsruhe_hat_gesprochen-5"
         }
       ]
     },
@@ -5442,133 +5575,6 @@
       ]
     },
     {
-      "key": "venue-38d75247ccd72aff37d5",
-      "location": "Schlossplatz - Karl-Friedrich-Denkmal",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "review",
-      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-node-3770510516",
-          "name": "Schlossplatz",
-          "latitude": 48.9990005,
-          "longitude": 8.4740874,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3770510516",
-          "category": "place",
-          "type": "square",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-1234029143",
-          "name": "Schlossplatz",
-          "latitude": 49.0122214,
-          "longitude": 8.40416,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/1234029143",
-          "category": "place",
-          "type": "square",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-159916386",
-          "name": "Schlossplatz",
-          "latitude": 49.0107531,
-          "longitude": 8.4035356,
-          "address": "76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/159916386",
-          "category": "highway",
-          "type": "pedestrian",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-261420058",
-          "name": "Schlossplatz",
-          "latitude": 49.0115648,
-          "longitude": 8.4012131,
-          "address": "76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/261420058",
-          "category": "highway",
-          "type": "secondary",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-90620150",
-          "name": "Großherzog-Karl-Friedrich-Denkmal",
-          "latitude": 49.0109855,
-          "longitude": 8.404103,
-          "address": "Schlossplatz, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/90620150",
-          "category": "tourism",
-          "type": "artwork",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Schlossplatz",
-          "houseNumber": "",
-          "score": 0.783,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-65086999a72250f1",
-          "title": "Rund um's Karlsruher Schloss - Hofgeschwätz und Gartenkunst",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/rund_ums_karlsruher_schloss_hofgeschwatz-2"
-        },
-        {
-          "id": "karlsruhe-102d819741451544",
-          "title": "Das gibt's doch gar nicht, oder doch?",
-          "date": "2027-01-03",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/das_gibts_doch_gar_nicht_oder_doch-2"
-        }
-      ]
-    },
-    {
       "key": "venue-4fa5ae1bf6ca0d6fc8f8",
       "location": "Sportgelände Plötzer",
       "scope": null,
@@ -6689,6 +6695,127 @@
       ]
     },
     {
+      "key": "venue-43706200a09e3cb2ad63",
+      "location": "Baggersee Grötzingen (Parkplatz)",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-node-13609780889",
+          "name": "Grötzinger Baggersee",
+          "latitude": 49.0285118,
+          "longitude": 8.5053947,
+          "address": "Im Stalbühl, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13609780889",
+          "category": "information",
+          "type": "board",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Im Stalbühl",
+          "houseNumber": "",
+          "score": 0.462,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13609786419",
+          "name": "Grötzinger Baggersee",
+          "latitude": 49.0270165,
+          "longitude": 8.5030218,
+          "address": "Im Stalbühl, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13609786419",
+          "category": "information",
+          "type": "board",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Im Stalbühl",
+          "houseNumber": "",
+          "score": 0.462,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-13609789401",
+          "name": "Grötzinger Baggersee",
+          "latitude": 49.0264668,
+          "longitude": 8.5012617,
+          "address": "Bruchwaldstraße, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/13609789401",
+          "category": "information",
+          "type": "board",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Bruchwaldstraße",
+          "houseNumber": "",
+          "score": 0.462,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-309275585",
+          "name": "Grötzinger Baggersee",
+          "latitude": 49.0309833,
+          "longitude": 8.502111,
+          "address": "Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/309275585",
+          "category": "water",
+          "type": "lake",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.462,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-296314001",
+          "name": "Badestelle Grötzinger Baggersee",
+          "latitude": 49.0276934,
+          "longitude": 8.5030588,
+          "address": "Im Stalbühl, 76229 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/296314001",
+          "category": "leisure",
+          "type": "swimming_area",
+          "city": "Karlsruhe",
+          "district": "Grötzingen",
+          "locality": "Nördlich der Pfinz",
+          "street": "Im Stalbühl",
+          "houseNumber": "",
+          "score": 0.36,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-1855031f45c72b86",
+          "title": "7. Malerdorflauf",
+          "date": "2027-01-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/7_malerdorflauf"
+        }
+      ]
+    },
+    {
       "key": "venue-d04ae24ab0f8ba687865",
       "location": "Baggersee Spöck",
       "scope": null,
@@ -7238,6 +7365,67 @@
           "title": "Grezzinger Mundart",
           "date": "2027-03-11",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "key": "venue-3ce2696832cbc628befd",
+      "location": "Chickeria am Waldklassenzimmer",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-node-6396660259",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0282823,
+          "longitude": 8.4086356,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6396660259",
+          "category": "information",
+          "type": "map",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-135510435",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0286172,
+          "longitude": 8.4088693,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/135510435",
+          "category": "building",
+          "type": "yes",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "waldpaedagogik-karlsruhe"
+      ],
+      "sources": [
+        "Waldpädagogik Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "waldpaedagogik-karlsruhe-1821460860-2027-05-26-1430",
+          "title": "In der Chickeria - Henwatching am Waldklassenzimmer",
+          "date": "2027-05-26",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-mai#1821460860"
         }
       ]
     },
@@ -14537,7 +14725,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 59,
+      "eventCount": 61,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -15620,113 +15808,6 @@
       ]
     },
     {
-      "key": "venue-ac6922d27c0ddaae0fe4",
-      "location": "Evangelische Kirche Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-150797686",
-        "name": "Evangelische Kirche Grötzingen",
-        "latitude": 49.003271,
-        "longitude": 8.4983825,
-        "address": "Kirchstraße 17, 76229 Karlsruhe-Grötzingen",
-        "url": "https://www.openstreetmap.org/way/150797686",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Kirchstraße",
-        "houseNumber": "17"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-298048732",
-          "name": "Evangelische Kirche",
-          "latitude": 49.1106628,
-          "longitude": 8.5138714,
-          "address": "Stutensee-Spöck",
-          "url": "https://www.openstreetmap.org/way/298048732",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        },
-        {
-          "id": "osm-way-319638926",
-          "name": "Evangelische Kirche",
-          "latitude": 49.0121634,
-          "longitude": 8.6109225,
-          "address": "Weinbrennerstraße 6, 75045 Wössingen",
-          "url": "https://www.openstreetmap.org/way/319638926",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "street": "Weinbrennerstraße",
-          "houseNumber": "6",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        },
-        {
-          "id": "osm-way-98775712",
-          "name": "Evangelische Kirche",
-          "latitude": 48.9651924,
-          "longitude": 8.4771339,
-          "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
-          "url": "https://www.openstreetmap.org/way/98775712",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "street": "Kirchplatz",
-          "houseNumber": "2",
-          "city": "Karlsruhe",
-          "district": "Hohenwettersbach",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        }
-      ],
-      "eventCount": 18,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "eki-groetzingen",
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Evangelische Kirche Grötzingen",
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "eki-groetzingen-1101397-2026-12-23-1100",
-          "title": "\"Weihnachtsgottesdienst mit der Kirchenmaus\"; für Familien mit Kleinkindern",
-          "date": "2026-12-23",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101397-weihnachtsgottesdienst-mit-der-kirchenmaus-fuer-familien-mit-kleinkindern/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101398-2026-12-24-1600",
-          "title": "Familiengottesdienst an Hl. Abend; mit Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101398-familiengottesdienst-an-hl-abend-mit-krippenspiel/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101400-2026-12-24-1800",
-          "title": "Christvesper; mit dem Posaunenchor",
-          "date": "2026-12-24",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101400-christvesper-mit-dem-posaunenchor/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101401-2026-12-24-2200",
-          "title": "Christmette mit festlicher Musik",
-          "date": "2026-12-24",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101401-christmette-mit-festlicher-musik/?vt=1&cb-id=118282"
-        }
-      ]
-    },
-    {
       "key": "venue-1c355d1e8fe5c8533a2a",
       "location": "Christuskapelle, Mühlstraße 9, Grötzingen",
       "scope": "groetzingen",
@@ -15877,6 +15958,113 @@
           "title": "Soulfood-Abend",
           "date": "2027-03-20",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "key": "venue-ac6922d27c0ddaae0fe4",
+      "location": "Evangelische Kirche Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-150797686",
+        "name": "Evangelische Kirche Grötzingen",
+        "latitude": 49.003271,
+        "longitude": 8.4983825,
+        "address": "Kirchstraße 17, 76229 Karlsruhe-Grötzingen",
+        "url": "https://www.openstreetmap.org/way/150797686",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Kirchstraße",
+        "houseNumber": "17"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-298048732",
+          "name": "Evangelische Kirche",
+          "latitude": 49.1106628,
+          "longitude": 8.5138714,
+          "address": "Stutensee-Spöck",
+          "url": "https://www.openstreetmap.org/way/298048732",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        },
+        {
+          "id": "osm-way-319638926",
+          "name": "Evangelische Kirche",
+          "latitude": 49.0121634,
+          "longitude": 8.6109225,
+          "address": "Weinbrennerstraße 6, 75045 Wössingen",
+          "url": "https://www.openstreetmap.org/way/319638926",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "street": "Weinbrennerstraße",
+          "houseNumber": "6",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        },
+        {
+          "id": "osm-way-98775712",
+          "name": "Evangelische Kirche",
+          "latitude": 48.9651924,
+          "longitude": 8.4771339,
+          "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
+          "url": "https://www.openstreetmap.org/way/98775712",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "street": "Kirchplatz",
+          "houseNumber": "2",
+          "city": "Karlsruhe",
+          "district": "Hohenwettersbach",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        }
+      ],
+      "eventCount": 17,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "eki-groetzingen",
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Evangelische Kirche Grötzingen",
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "eki-groetzingen-1101398-2026-12-24-1600",
+          "title": "Familiengottesdienst an Hl. Abend; mit Krippenspiel",
+          "date": "2026-12-24",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101398-familiengottesdienst-an-hl-abend-mit-krippenspiel/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101400-2026-12-24-1800",
+          "title": "Christvesper; mit dem Posaunenchor",
+          "date": "2026-12-24",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101400-christvesper-mit-dem-posaunenchor/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101401-2026-12-24-2200",
+          "title": "Christmette mit festlicher Musik",
+          "date": "2026-12-24",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101401-christmette-mit-festlicher-musik/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101402-2026-12-25-1030",
+          "title": "Gottesdienst am 1. Weihnachtsfeiertag mit Abendmahl; mit dem Kirchenchor und Instrumentalisten",
+          "date": "2026-12-25",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101402-gottesdienst-am-1-weihnachtsfeiertag-mit-abendmahl-mit-dem-kirchenchor-und-instrumentalisten/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -17585,147 +17773,6 @@
       ]
     },
     {
-      "key": "venue-d781d80b08ee72555a71",
-      "location": "Badisches Staatstheater, INSEL",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-91369026",
-        "name": "INSEL",
-        "latitude": 49.004719,
-        "longitude": 8.3957424,
-        "address": "Karlstraße 49b, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/91369026",
-        "category": "amenity",
-        "type": "theatre",
-        "city": "Karlsruhe",
-        "district": "Südweststadt",
-        "locality": "Südweststadt Östlicher Teil",
-        "street": "Karlstraße",
-        "houseNumber": "49b"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-91369026",
-          "name": "INSEL",
-          "latitude": 49.004719,
-          "longitude": 8.3957424,
-          "address": "Karlstraße 49b, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/91369026",
-          "category": "amenity",
-          "type": "theatre",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Südweststadt Östlicher Teil",
-          "street": "Karlstraße",
-          "houseNumber": "49b",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.867,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.833,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.73,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 9,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-2ba47c77d8b6be6f",
-          "title": "Robin Hood (Staatstheater entspannt)",
-          "date": "2026-12-23",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood_staatstheater_entspannt-2"
-        },
-        {
-          "id": "karlsruhe-5c5ff988e1dfe736",
-          "title": "Stapeln (Staatstheater entspannt)",
-          "date": "2026-12-26",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/stapeln_staatstheater_entspannt-1"
-        },
-        {
-          "id": "karlsruhe-ab1ce2f1c24b7628",
-          "title": "Robin Hood",
-          "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood-7"
-        },
-        {
-          "id": "karlsruhe-66b0bebce12a201e",
-          "title": "Der satanarchäolügenialkohöllische Wunschpunsch",
-          "date": "2026-12-30",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-16"
-        }
-      ]
-    },
-    {
       "key": "venue-e97d27c69e39df33d545",
       "location": "Badisches Staatstheater, Kleines Haus",
       "scope": "karlsruhe",
@@ -18500,6 +18547,147 @@
           "title": "Die Asiatische Hornisse - gekommen, um zu bleiben? - Vortrag von Heike Jung und Reiner Ewald",
           "date": "2027-03-04",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "key": "venue-d781d80b08ee72555a71",
+      "location": "Badisches Staatstheater, INSEL",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-91369026",
+        "name": "INSEL",
+        "latitude": 49.004719,
+        "longitude": 8.3957424,
+        "address": "Karlstraße 49b, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/91369026",
+        "category": "amenity",
+        "type": "theatre",
+        "city": "Karlsruhe",
+        "district": "Südweststadt",
+        "locality": "Südweststadt Östlicher Teil",
+        "street": "Karlstraße",
+        "houseNumber": "49b"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-91369026",
+          "name": "INSEL",
+          "latitude": 49.004719,
+          "longitude": 8.3957424,
+          "address": "Karlstraße 49b, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/91369026",
+          "category": "amenity",
+          "type": "theatre",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Südweststadt Östlicher Teil",
+          "street": "Karlstraße",
+          "houseNumber": "49b",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.867,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.833,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.73,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 8,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-5c5ff988e1dfe736",
+          "title": "Stapeln (Staatstheater entspannt)",
+          "date": "2026-12-26",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/stapeln_staatstheater_entspannt-1"
+        },
+        {
+          "id": "karlsruhe-ab1ce2f1c24b7628",
+          "title": "Robin Hood",
+          "date": "2026-12-29",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood-7"
+        },
+        {
+          "id": "karlsruhe-66b0bebce12a201e",
+          "title": "Der satanarchäolügenialkohöllische Wunschpunsch",
+          "date": "2026-12-30",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-16"
+        },
+        {
+          "id": "karlsruhe-c2fba8b0d4a37308",
+          "title": "Der satanarchäolügenialkohöllische Wunschpunsch",
+          "date": "2026-12-31",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_satanarchaolugenialkohollische_wunschpunsch-17"
         }
       ]
     },
@@ -19583,6 +19771,96 @@
           "title": "Sportfest beim TV Wössingen",
           "date": "2027-07-09",
           "url": "https://www.walzbachtal.de/veranstaltung/Sportfest-beim-TV-Woessingen-event-appointment5901"
+        }
+      ]
+    },
+    {
+      "key": "venue-1759dcd24969122d0cab",
+      "location": "Waldklassenzimmer",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-135510435",
+        "name": "Waldklassenzimmer",
+        "latitude": 49.0286172,
+        "longitude": 8.4088693,
+        "address": "Kanalweg, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/135510435",
+        "category": "building",
+        "type": "yes",
+        "street": "Kanalweg",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-way-135510435",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0286172,
+          "longitude": 8.4088693,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/135510435",
+          "category": "building",
+          "type": "yes",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-6396660259",
+          "name": "Waldklassenzimmer",
+          "latitude": 49.0282823,
+          "longitude": 8.4086356,
+          "address": "Kanalweg, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/6396660259",
+          "category": "information",
+          "type": "map",
+          "street": "Kanalweg",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 6,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "waldpaedagogik-karlsruhe"
+      ],
+      "sources": [
+        "Waldpädagogik Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "waldpaedagogik-karlsruhe-1478465516-2027-02-10-1400",
+          "title": "Faschingsferien-Entdeckertag am Waldklassenzimmer",
+          "date": "2027-02-10",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-februar#1478465516"
+        },
+        {
+          "id": "waldpaedagogik-karlsruhe-1559393764-2027-03-31-1400",
+          "title": "Ferienentdeckertag am Waldklassenzimmer",
+          "date": "2027-03-31",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1559393764"
+        },
+        {
+          "id": "waldpaedagogik-karlsruhe-1655611249-2027-04-03-1430",
+          "title": "MEIN WALDTAGEBUCH – Kleine Entdeckungen, große Naturmomente - am Waldklassenzimmer",
+          "date": "2027-04-03",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-april#1655611249"
+        },
+        {
+          "id": "waldpaedagogik-karlsruhe-1728567687-2027-05-19-1400",
+          "title": "Ferienentdeckertag am Waldklassenzimmer",
+          "date": "2027-05-19",
+          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-mai#1728567687"
         }
       ]
     },
@@ -27348,70 +27626,6 @@
       ]
     },
     {
-      "key": "venue-8d82ceee140fb91c2b76",
-      "location": "Stadtbibliothek Karlsruhe - Zentralbibliothek im Neuen Ständehaus - Sprechstunde",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-4525034596",
-        "name": "Stadtbibliothek im Neuen Ständehaus",
-        "latitude": 49.0088688,
-        "longitude": 8.4003289,
-        "address": "Ständehausstraße 2, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/4525034596",
-        "category": "amenity",
-        "type": "library",
-        "street": "Ständehausstraße",
-        "houseNumber": "2",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-4525034596",
-          "name": "Stadtbibliothek im Neuen Ständehaus",
-          "latitude": 49.0088688,
-          "longitude": 8.4003289,
-          "address": "Ständehausstraße 2, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4525034596",
-          "category": "amenity",
-          "type": "library",
-          "street": "Ständehausstraße",
-          "houseNumber": "2",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-e36236131697af62",
-          "title": "Onleihe Sprechstunde",
-          "date": "2026-12-23",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/onleihe_sprechstunde-132"
-        },
-        {
-          "id": "karlsruhe-96592c0699bd1644",
-          "title": "Buchclub „Über den Buchrand hinaus“",
-          "date": "2027-01-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/buchclub_uber_den_buchrand_hinaus-2"
-        }
-      ]
-    },
-    {
       "key": "venue-673b4d1cfcde0fd07011",
       "location": "Traubekeller, Spielberg",
       "scope": null,
@@ -27615,84 +27829,6 @@
           "title": "Sommerfest 2027 Vogelpark Waldbrücke",
           "date": "2027-09-12",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1020/sommerfest-2027-vogelpark-waldbruecke"
-        }
-      ]
-    },
-    {
-      "key": "venue-1759dcd24969122d0cab",
-      "location": "Waldklassenzimmer",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-135510435",
-        "name": "Waldklassenzimmer",
-        "latitude": 49.0286172,
-        "longitude": 8.4088693,
-        "address": "Kanalweg, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/135510435",
-        "category": "building",
-        "type": "yes",
-        "street": "Kanalweg",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-way-135510435",
-          "name": "Waldklassenzimmer",
-          "latitude": 49.0286172,
-          "longitude": 8.4088693,
-          "address": "Kanalweg, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/135510435",
-          "category": "building",
-          "type": "yes",
-          "street": "Kanalweg",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-6396660259",
-          "name": "Waldklassenzimmer",
-          "latitude": 49.0282823,
-          "longitude": 8.4086356,
-          "address": "Kanalweg, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/6396660259",
-          "category": "information",
-          "type": "map",
-          "street": "Kanalweg",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "waldpaedagogik-karlsruhe"
-      ],
-      "sources": [
-        "Waldpädagogik Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "waldpaedagogik-karlsruhe-1478465516-2027-02-10-1400",
-          "title": "Faschingsferien-Entdeckertag am Waldklassenzimmer",
-          "date": "2027-02-10",
-          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-februar#1478465516"
-        },
-        {
-          "id": "waldpaedagogik-karlsruhe-1559393764-2027-03-31-1400",
-          "title": "Ferienentdeckertag am Waldklassenzimmer",
-          "date": "2027-03-31",
-          "url": "https://www.waldpaedagogik-karlsruhe.de/veranstaltungen-im-m%C3%A4rz#1559393764"
         }
       ]
     },
@@ -32375,64 +32511,6 @@
       ]
     },
     {
-      "key": "venue-c5575bc5a8f17cbe3032",
-      "location": "Kirchplatz an der Bachbühne",
-      "scope": "weingarten",
-      "scopeLabel": "Weingarten (Baden)",
-      "status": "resolved",
-      "reason": "Koordinate ausdrücklich auf der Originalseite dieses Spielorts angegeben.",
-      "method": "publisher",
-      "place": {
-        "id": "weingarten-location-1104",
-        "name": "Kirchplatz an der Bachbühne",
-        "latitude": 49.051402,
-        "longitude": 8.5323891,
-        "address": "Kirchstraße  76356 Weingarten (Baden)",
-        "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-        "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-        "category": "publisher",
-        "type": "venue",
-        "provenance": "publisher",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "weingarten-location-1104",
-          "name": "Kirchplatz an der Bachbühne",
-          "latitude": 49.051402,
-          "longitude": 8.5323891,
-          "address": "Kirchstraße  76356 Weingarten (Baden)",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-          "eventUrl": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1104/weingartener-marktzeit",
-          "category": "publisher",
-          "type": "venue",
-          "provenance": "publisher",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "weingarten"
-      ],
-      "sources": [
-        "Gemeinde Weingarten (Baden)"
-      ],
-      "examples": [
-        {
-          "id": "weingarten-1106-2026-12-23-0800",
-          "title": "Weingartener Marktzeit",
-          "date": "2026-12-23",
-          "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1106/weingartener-marktzeit"
-        }
-      ]
-    },
-    {
       "key": "venue-7146e831d36842aef6a4",
       "location": "Kirchplatz hinter der St. Martin-Kirche am Wendelinusbrunnen",
       "scope": "walzbachtal",
@@ -35944,6 +36022,64 @@
           "title": "All das Schöne",
           "date": "2027-01-05",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/all_das_schone-2"
+        }
+      ]
+    },
+    {
+      "key": "venue-8d82ceee140fb91c2b76",
+      "location": "Stadtbibliothek Karlsruhe - Zentralbibliothek im Neuen Ständehaus - Buchclub",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-4525034596",
+        "name": "Stadtbibliothek im Neuen Ständehaus",
+        "latitude": 49.0088688,
+        "longitude": 8.4003289,
+        "address": "Ständehausstraße 2, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/4525034596",
+        "category": "amenity",
+        "type": "library",
+        "street": "Ständehausstraße",
+        "houseNumber": "2",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-4525034596",
+          "name": "Stadtbibliothek im Neuen Ständehaus",
+          "latitude": 49.0088688,
+          "longitude": 8.4003289,
+          "address": "Ständehausstraße 2, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4525034596",
+          "category": "amenity",
+          "type": "library",
+          "street": "Ständehausstraße",
+          "houseNumber": "2",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-96592c0699bd1644",
+          "title": "Buchclub „Über den Buchrand hinaus“",
+          "date": "2027-01-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/buchclub_uber_den_buchrand_hinaus-2"
         }
       ]
     },
