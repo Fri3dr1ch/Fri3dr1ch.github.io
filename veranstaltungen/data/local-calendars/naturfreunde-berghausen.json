@@ -4,8 +4,8 @@
     "name": "NaturFreunde Berghausen",
     "region": "Pfinztal-Berghausen",
     "url": "https://www.naturfreunde-berghausen.de/",
-    "status": "ok",
-    "lastAttemptAt": "2026-12-24T20:53:23+00:00",
+    "status": "error",
+    "lastAttemptAt": "2026-12-24T23:00:05+00:00",
     "lastSuccessAt": "2026-12-24T20:53:23+00:00",
     "refreshHours": 24,
     "recordCount": 2,
@@ -19,7 +19,9 @@
     "extractionMethod": "deterministic-html",
     "llmRequired": false,
     "coverageStart": "2026-12-29",
-    "coverageEnd": "2027-01-03"
+    "coverageEnd": "2027-01-03",
+    "lastError": "URLError: <urlopen error timed out>",
+    "retryableFailure": true
   },
   "events": [
     {

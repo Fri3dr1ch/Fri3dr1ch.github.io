@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:54:05+00:00",
+  "generatedAt": "2026-12-24T23:01:44+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 618,
+    "venues": 612,
     "venueStatuses": {
       "missing": 13,
-      "review": 299,
+      "review": 297,
       "excluded": 6,
       "queued": 2,
-      "resolved": 298
+      "resolved": 294
     },
-    "upcomingEvents": 2392,
+    "upcomingEvents": 2363,
     "eventStatuses": {
-      "resolved": 1560,
+      "resolved": 1534,
       "missing": 161,
-      "review": 653,
-      "excluded": 16,
-      "queued": 2
+      "review": 651,
+      "queued": 2,
+      "excluded": 15
     }
   },
   "lookup": {
@@ -2928,48 +2928,6 @@
       ]
     },
     {
-      "key": "venue-fb1a1f340736311d528d",
-      "location": "Im Ort",
-      "scope": "soellingen",
-      "scopeLabel": "Pfinztal-Söllingen",
-      "status": "excluded",
-      "reason": "Das Choralblasen ist mit „im Ort“ angekündigt. Ein einzelner Treffpunkt ist nicht angegeben.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "Nachprüfung: Kein einzelner fester Veranstaltungs- bzw. Treffpunkt aus der Ortsangabe ableitbar. Genauen Treffpunkt in der Originalquelle klären; keine Ortsmitte als Ersatz verwenden.",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "pfinztal-vereine"
-      ],
-      "sources": [
-        "Pfinztal · Vereinskalender"
-      ],
-      "examples": [
-        {
-          "id": "pfinztal-vereine-pdf-2026-söllingen-p05-r035-2026-12-24-unknown",
-          "title": "Choralblasen",
-          "date": "2026-12-24",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=5"
-        },
-        {
-          "id": "pfinztal-vereine-pdf-2027-söllingen-p03-r031-2027-01-06-unknown",
-          "title": "Sternsingeraktion",
-          "date": "2027-01-06",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=3"
-        },
-        {
-          "id": "pfinztal-vereine-pdf-2027-söllingen-p06-r025-2027-12-24-unknown",
-          "title": "Choralblasen",
-          "date": "2027-12-24",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=6"
-        }
-      ]
-    },
-    {
       "key": "venue-084dde686fde9839a381",
       "location": "Jahnhalle, Schelmenbuschhalle, Langensteinbach",
       "scope": null,
@@ -5017,6 +4975,42 @@
           "title": "Hoffest",
           "date": "2027-10-03",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3033"
+        }
+      ]
+    },
+    {
+      "key": "venue-fb1a1f340736311d528d",
+      "location": "Im Ort",
+      "scope": "soellingen",
+      "scopeLabel": "Pfinztal-Söllingen",
+      "status": "excluded",
+      "reason": "Das Choralblasen ist mit „im Ort“ angekündigt. Ein einzelner Treffpunkt ist nicht angegeben.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "Nachprüfung: Kein einzelner fester Veranstaltungs- bzw. Treffpunkt aus der Ortsangabe ableitbar. Genauen Treffpunkt in der Originalquelle klären; keine Ortsmitte als Ersatz verwenden.",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "pfinztal-vereine"
+      ],
+      "sources": [
+        "Pfinztal · Vereinskalender"
+      ],
+      "examples": [
+        {
+          "id": "pfinztal-vereine-pdf-2027-söllingen-p03-r031-2027-01-06-unknown",
+          "title": "Sternsingeraktion",
+          "date": "2027-01-06",
+          "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=3"
+        },
+        {
+          "id": "pfinztal-vereine-pdf-2027-söllingen-p06-r025-2027-12-24-unknown",
+          "title": "Choralblasen",
+          "date": "2027-12-24",
+          "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=6"
         }
       ]
     },
@@ -7864,121 +7858,6 @@
       ]
     },
     {
-      "key": "venue-d4aaa2531d3cc68208bb",
-      "location": "Evangelische Stadtkirche am Marktplatz Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "review",
-      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-node-10050527231",
-          "name": "Evangelische Stadtkirche am Marktplatz",
-          "latitude": 49.0085471,
-          "longitude": 8.4040855,
-          "address": "Karl-Friedrich-Straße, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/10050527231",
-          "category": "information",
-          "type": "board",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Karl-Friedrich-Straße",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-103361548",
-          "name": "Marktplatz",
-          "latitude": 48.9989945,
-          "longitude": 8.4714667,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/103361548",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-131567352",
-          "name": "Marktplatz",
-          "latitude": 48.9990209,
-          "longitude": 8.4714949,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/131567352",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-150797686",
-          "name": "Stadtkirche",
-          "latitude": 49.0032753,
-          "longitude": 8.4983684,
-          "address": "Kirchstraße 17, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/150797686",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Südlich der Pfinz",
-          "street": "Kirchstraße",
-          "houseNumber": "17",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-25000998",
-          "name": "Evangelische Stadtkirche",
-          "latitude": 48.9988594,
-          "longitude": 8.4713534,
-          "address": "Pfinztalstraße 31, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/25000998",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "31",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-62b81c3cf8fb0f12",
-          "title": "AKZENTE an Heiligabend - Die Nacht der Lichter",
-          "date": "2026-12-24",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/akzente_an_heiligabend_die_nacht_der_lichter"
-        }
-      ]
-    },
-    {
       "key": "venue-c8fbfc339edaada598ae",
       "location": "Evangelischen Kirche Grötzingen",
       "scope": "groetzingen",
@@ -9042,36 +8921,6 @@
           "title": "Frühjahrskonzert",
           "date": "2027-04-17",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=8"
-        }
-      ]
-    },
-    {
-      "key": "venue-ef2dad7582f27b43ee5f",
-      "location": "Gottesdienst an einem anderen Ort - siehe Ankündigung",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "review",
-      "reason": "Kein ausreichend bestimmter Ortskontext.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "Diese Angabe steht für wechselnde Orte. Das Friedensgebet am 19. Februar 2027 findet laut eigener Terminbeschreibung in St. Margaretha Wolfartsweier statt.",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-923541",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923541-krippenspiel/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -16279,113 +16128,6 @@
       ]
     },
     {
-      "key": "venue-ac6922d27c0ddaae0fe4",
-      "location": "Evangelische Kirche Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-150797686",
-        "name": "Evangelische Kirche Grötzingen",
-        "latitude": 49.003271,
-        "longitude": 8.4983825,
-        "address": "Kirchstraße 17, 76229 Karlsruhe-Grötzingen",
-        "url": "https://www.openstreetmap.org/way/150797686",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Kirchstraße",
-        "houseNumber": "17"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-298048732",
-          "name": "Evangelische Kirche",
-          "latitude": 49.1106628,
-          "longitude": 8.5138714,
-          "address": "Stutensee-Spöck",
-          "url": "https://www.openstreetmap.org/way/298048732",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        },
-        {
-          "id": "osm-way-319638926",
-          "name": "Evangelische Kirche",
-          "latitude": 49.0121634,
-          "longitude": 8.6109225,
-          "address": "Weinbrennerstraße 6, 75045 Wössingen",
-          "url": "https://www.openstreetmap.org/way/319638926",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "street": "Weinbrennerstraße",
-          "houseNumber": "6",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        },
-        {
-          "id": "osm-way-98775712",
-          "name": "Evangelische Kirche",
-          "latitude": 48.9651924,
-          "longitude": 8.4771339,
-          "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
-          "url": "https://www.openstreetmap.org/way/98775712",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "street": "Kirchplatz",
-          "houseNumber": "2",
-          "city": "Karlsruhe",
-          "district": "Hohenwettersbach",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        }
-      ],
-      "eventCount": 15,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "eki-groetzingen",
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Evangelische Kirche Grötzingen",
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "eki-groetzingen-1101401-2026-12-24-2200",
-          "title": "Christmette mit festlicher Musik",
-          "date": "2026-12-24",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101401-christmette-mit-festlicher-musik/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101402-2026-12-25-1030",
-          "title": "Gottesdienst am 1. Weihnachtsfeiertag mit Abendmahl; mit dem Kirchenchor und Instrumentalisten",
-          "date": "2026-12-25",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101402-gottesdienst-am-1-weihnachtsfeiertag-mit-abendmahl-mit-dem-kirchenchor-und-instrumentalisten/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101405-2026-12-27-1000",
-          "title": "Singgottesdienst mit gewünschten Liedern",
-          "date": "2026-12-27",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101405-singgottesdienst-mit-gewuenschten-liedern/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101406-2026-12-31-1700",
-          "title": "Andacht zum Jahresschluss mit Einzelsegnung",
-          "date": "2026-12-31",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101406-andacht-zum-jahresschluss-mit-einzelsegnung/?vt=1&cb-id=118282"
-        }
-      ]
-    },
-    {
       "key": "venue-faf18dd329cc3c2bf6b6",
       "location": "Jahnhalle Jöhlingen, Walzbachtal",
       "scope": "joehlingen",
@@ -16693,6 +16435,113 @@
       ]
     },
     {
+      "key": "venue-ac6922d27c0ddaae0fe4",
+      "location": "Evangelische Kirche Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-150797686",
+        "name": "Evangelische Kirche Grötzingen",
+        "latitude": 49.003271,
+        "longitude": 8.4983825,
+        "address": "Kirchstraße 17, 76229 Karlsruhe-Grötzingen",
+        "url": "https://www.openstreetmap.org/way/150797686",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Kirchstraße",
+        "houseNumber": "17"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-298048732",
+          "name": "Evangelische Kirche",
+          "latitude": 49.1106628,
+          "longitude": 8.5138714,
+          "address": "Stutensee-Spöck",
+          "url": "https://www.openstreetmap.org/way/298048732",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        },
+        {
+          "id": "osm-way-319638926",
+          "name": "Evangelische Kirche",
+          "latitude": 49.0121634,
+          "longitude": 8.6109225,
+          "address": "Weinbrennerstraße 6, 75045 Wössingen",
+          "url": "https://www.openstreetmap.org/way/319638926",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "street": "Weinbrennerstraße",
+          "houseNumber": "6",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        },
+        {
+          "id": "osm-way-98775712",
+          "name": "Evangelische Kirche",
+          "latitude": 48.9651924,
+          "longitude": 8.4771339,
+          "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
+          "url": "https://www.openstreetmap.org/way/98775712",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "street": "Kirchplatz",
+          "houseNumber": "2",
+          "city": "Karlsruhe",
+          "district": "Hohenwettersbach",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        }
+      ],
+      "eventCount": 14,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "eki-groetzingen",
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Evangelische Kirche Grötzingen",
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "eki-groetzingen-1101402-2026-12-25-1030",
+          "title": "Gottesdienst am 1. Weihnachtsfeiertag mit Abendmahl; mit dem Kirchenchor und Instrumentalisten",
+          "date": "2026-12-25",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101402-gottesdienst-am-1-weihnachtsfeiertag-mit-abendmahl-mit-dem-kirchenchor-und-instrumentalisten/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101405-2026-12-27-1000",
+          "title": "Singgottesdienst mit gewünschten Liedern",
+          "date": "2026-12-27",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101405-singgottesdienst-mit-gewuenschten-liedern/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101406-2026-12-31-1700",
+          "title": "Andacht zum Jahresschluss mit Einzelsegnung",
+          "date": "2026-12-31",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101406-andacht-zum-jahresschluss-mit-einzelsegnung/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101409-2027-01-03-1000",
+          "title": "Gottesdienst \"Auf dem Weg ins neue Jahr\"",
+          "date": "2027-01-03",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101409-gottesdienst-auf-dem-weg-ins-neue-jahr/?vt=1&cb-id=118282"
+        }
+      ]
+    },
+    {
       "key": "venue-acaf10b1317313ec992a",
       "location": "Evang. Gemeindezentrum Wolfartsweier, Wolfartsweier",
       "scope": null,
@@ -16906,67 +16755,6 @@
       ]
     },
     {
-      "key": "venue-a11102c52347b1f3cedb",
-      "location": "Ökumenisches Gemeindezentrum Bergwald, Bergwald",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-288808336",
-        "name": "Ökumenisches Gemeindezentrum",
-        "latitude": 48.9719649,
-        "longitude": 8.4668017,
-        "address": "Elsa-Brändström-Straße 18, 76228 Karlsruhe-Bergwald",
-        "url": "https://www.openstreetmap.org/way/288808336",
-        "category": "amenity",
-        "type": "community_centre",
-        "street": "Elsa-Brändström-Straße",
-        "houseNumber": "18",
-        "city": "Karlsruhe",
-        "district": "Bergwald"
-      },
-      "candidates": [],
-      "eventCount": 13,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-923537",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923537-krippenspiel/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-923547",
-          "title": "Gesamtgottesdienst",
-          "date": "2026-12-26",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923547-gesamtgottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1101038",
-          "title": "Ökumenischer Bibelgesprächskreis",
-          "date": "2027-01-14",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1101038-oekumenischer-bibelgespraechskreis/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075495",
-          "title": "Gottesdienst",
-          "date": "2027-01-17",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075495-gottesdienst/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
       "key": "venue-06c884f6510091293229",
       "location": "Bibelkonferenzzentrum Langensteinbacher Höhe, Langensteinbach",
       "scope": null,
@@ -17023,67 +16811,6 @@
           "title": "Winterspielplatz",
           "date": "2027-02-26",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12835"
-        }
-      ]
-    },
-    {
-      "key": "venue-e4daa9604584095f0306",
-      "location": "Jakobskirche, Wolfartsweier",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-103573224",
-        "name": "Evangelische Jakobskirche",
-        "latitude": 48.9755135,
-        "longitude": 8.4517825,
-        "address": "Wettersteinstraße 17, 76228 Karlsruhe-Wolfartsweier",
-        "url": "https://www.openstreetmap.org/way/103573224",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Wettersteinstraße",
-        "houseNumber": "17",
-        "city": "Karlsruhe",
-        "district": "Wolfartsweier"
-      },
-      "candidates": [],
-      "eventCount": 12,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-910865",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910865-krippenspiel/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-910844",
-          "title": "Christvesper",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910844-christvesper/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075407",
-          "title": "Gottesdienst mit Abendmahl",
-          "date": "2027-01-03",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075407-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1108419",
-          "title": "Genussvoll Glauben - Biblisches Whiskytasting",
-          "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1108419-genussvoll-glauben-biblisches-whiskytasting/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -17330,6 +17057,67 @@
       ]
     },
     {
+      "key": "venue-a11102c52347b1f3cedb",
+      "location": "Ökumenisches Gemeindezentrum Bergwald, Bergwald",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-288808336",
+        "name": "Ökumenisches Gemeindezentrum",
+        "latitude": 48.9719649,
+        "longitude": 8.4668017,
+        "address": "Elsa-Brändström-Straße 18, 76228 Karlsruhe-Bergwald",
+        "url": "https://www.openstreetmap.org/way/288808336",
+        "category": "amenity",
+        "type": "community_centre",
+        "street": "Elsa-Brändström-Straße",
+        "houseNumber": "18",
+        "city": "Karlsruhe",
+        "district": "Bergwald"
+      },
+      "candidates": [],
+      "eventCount": 12,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-923547",
+          "title": "Gesamtgottesdienst",
+          "date": "2026-12-26",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923547-gesamtgottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1101038",
+          "title": "Ökumenischer Bibelgesprächskreis",
+          "date": "2027-01-14",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1101038-oekumenischer-bibelgespraechskreis/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075495",
+          "title": "Gottesdienst",
+          "date": "2027-01-17",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075495-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1090233",
+          "title": "Ökumenische Bibelwoche",
+          "date": "2027-01-28",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1090233-oekumenische-bibelwoche/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
       "key": "venue-2847ff01cd34b63b5225",
       "location": "Backhaus hinter dem Rathaus, Mutschelbach",
       "scope": null,
@@ -17473,86 +17261,26 @@
       ]
     },
     {
-      "key": "venue-d48deb87aeacd522085c",
-      "location": "Ludwigskirche, Langensteinbach",
+      "key": "venue-e4daa9604584095f0306",
+      "location": "Jakobskirche, Wolfartsweier",
       "scope": null,
       "scopeLabel": "Ortskontext offen",
       "status": "resolved",
       "reason": "Einmalig bestätigte Zuordnung.",
       "method": "reviewed",
       "place": {
-        "id": "osm-way-110185918",
-        "name": "Ludwigskirche",
-        "latitude": 48.9170986,
-        "longitude": 8.5059461,
-        "address": "Weinbrennerstraße 2, 76307 Karlsbad-Langensteinbach",
-        "url": "https://www.openstreetmap.org/way/110185918",
+        "id": "osm-way-103573224",
+        "name": "Evangelische Jakobskirche",
+        "latitude": 48.9755135,
+        "longitude": 8.4517825,
+        "address": "Wettersteinstraße 17, 76228 Karlsruhe-Wolfartsweier",
+        "url": "https://www.openstreetmap.org/way/103573224",
         "category": "amenity",
         "type": "place_of_worship",
-        "street": "Weinbrennerstraße",
-        "houseNumber": "2",
-        "city": "Karlsbad"
-      },
-      "candidates": [],
-      "eventCount": 10,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-48e494eb-7ed8-3262-9079-d2abcb9eecf9",
-          "title": "Christvesper",
-          "date": "2026-12-24",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12568"
-        },
-        {
-          "id": "karlsbad-0ae3b5a3-e84f-37b9-8bf2-5112bc6bd592",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12567"
-        },
-        {
-          "id": "karlsbad-1c3a0d10-9a3c-3983-9d67-7136e8f3e689",
-          "title": "Gottesdienst zum Altjahresabend",
-          "date": "2026-12-31",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12573"
-        },
-        {
-          "id": "karlsbad-89b1f417-2da4-38fd-a3c0-74796d40fc27",
-          "title": "Ausstellung zur Jahreslosung",
-          "date": "2027-01-10",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12787"
-        }
-      ]
-    },
-    {
-      "key": "venue-c1425733d9e93a55d45a",
-      "location": "Waldenserkirche, Palmbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-100292905",
-        "name": "Waldenserkirche",
-        "latitude": 48.9458719,
-        "longitude": 8.4819152,
-        "address": "Talstraße 43a, 76228 Karlsruhe-Palmbach",
-        "url": "https://www.openstreetmap.org/way/100292905",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Talstraße",
-        "houseNumber": "43a",
+        "street": "Wettersteinstraße",
+        "houseNumber": "17",
         "city": "Karlsruhe",
-        "district": "Palmbach"
+        "district": "Wolfartsweier"
       },
       "candidates": [],
       "eventCount": 10,
@@ -17568,28 +17296,28 @@
       ],
       "examples": [
         {
-          "id": "bergdoerfer-910863",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910863-krippenspiel/?vt=1&cb-id=193413"
+          "id": "bergdoerfer-1075407",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-03",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075407-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
         },
         {
-          "id": "bergdoerfer-923543",
-          "title": "Christmette",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923543-christmette/?vt=1&cb-id=193413"
+          "id": "bergdoerfer-1108419",
+          "title": "Genussvoll Glauben - Biblisches Whiskytasting",
+          "date": "2027-01-10",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1108419-genussvoll-glauben-biblisches-whiskytasting/?vt=1&cb-id=193413"
         },
         {
-          "id": "bergdoerfer-910896",
-          "title": "Gesamtgottesdienst",
-          "date": "2026-12-25",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910896-gesamtgottesdienst/?vt=1&cb-id=193413"
+          "id": "bergdoerfer-988951",
+          "title": "Taizégebet",
+          "date": "2027-01-15",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988951-taizegebet/?vt=1&cb-id=193413"
         },
         {
-          "id": "bergdoerfer-1081063",
-          "title": "Abendgottesdienst",
-          "date": "2026-12-27",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1081063-abendgottesdienst/?vt=1&cb-id=193413"
+          "id": "bergdoerfer-988953",
+          "title": "Taizégebet",
+          "date": "2027-01-29",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988953-taizegebet/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -17821,128 +17549,6 @@
       ]
     },
     {
-      "key": "venue-a7d21209299b1a797126",
-      "location": "Evang. Kirche Grünwettersbach, Grünwettersbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-98319058",
-        "name": "Evangelische Kirche Grünwettersbach",
-        "latitude": 48.9585204,
-        "longitude": 8.4656313,
-        "address": "Am Steinhäusle 10, 76228 Karlsruhe-Grünwettersbach",
-        "url": "https://www.openstreetmap.org/way/98319058",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Am Steinhäusle",
-        "houseNumber": "10",
-        "city": "Karlsruhe",
-        "district": "Grünwettersbach"
-      },
-      "candidates": [],
-      "eventCount": 9,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-923539",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923539-krippenspiel/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1106257",
-          "title": "Christmette",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1106257-christmette/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075451",
-          "title": "Taufgottesdienst",
-          "date": "2027-01-09",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075451-taufgottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075427",
-          "title": "Gottesdienst",
-          "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075427-gottesdienst/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
-      "key": "venue-bab6179984b29f16edd2",
-      "location": "Evang. Kirche Hohenwettersbach, Hohenwettersbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-98775712",
-        "name": "Evangelische Kirche",
-        "latitude": 48.9651924,
-        "longitude": 8.4771339,
-        "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
-        "url": "https://www.openstreetmap.org/way/98775712",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Kirchplatz",
-        "houseNumber": "2",
-        "city": "Karlsruhe",
-        "district": "Hohenwettersbach"
-      },
-      "candidates": [],
-      "eventCount": 9,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-923535",
-          "title": "Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/923535-krippenspiel/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-910861",
-          "title": "Christvesper",
-          "date": "2026-12-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910861-christvesper/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1137586",
-          "title": "Gottesdienst",
-          "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1137586-gottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075515",
-          "title": "Gottesdienst",
-          "date": "2027-01-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075515-gottesdienst/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
       "key": "venue-89f7a932d34da20c55f4",
       "location": "Evangelische Kirche",
       "scope": "weingarten",
@@ -18074,67 +17680,6 @@
           "title": "Musik und Wort Das Kleine Konzert in der Evangelischen Kirche Weingarten",
           "date": "2027-06-27",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/947/musik-und-wort-das-kleine-konzert-in-der-evangelischen-kirche-weingarten"
-        }
-      ]
-    },
-    {
-      "key": "venue-c39de55996a3704ffd24",
-      "location": "Kath. Kirche St. Barbara, Langensteinbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-119212624",
-        "name": "St. Barbara",
-        "latitude": 48.918246,
-        "longitude": 8.5096521,
-        "address": "Wilferdinger Straße 28, 76307 Karlsbad-Langensteinbach",
-        "url": "https://www.openstreetmap.org/way/119212624",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Wilferdinger Straße",
-        "houseNumber": "28",
-        "city": "Karlsbad",
-        "district": "Langensteinbach"
-      },
-      "candidates": [],
-      "eventCount": 9,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-9010881c-f4e0-3151-9dc1-68021a224110",
-          "title": "Endlich Weihnachten, Weihnachtsgottesdienst mit Pop-Musik und frohen Gedanken-Anstößen",
-          "date": "2026-12-24",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12570"
-        },
-        {
-          "id": "karlsbad-5b8ee1dd-0970-36a7-aee1-80e62ee704b4",
-          "title": "Krippenfeier mit Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12569"
-        },
-        {
-          "id": "karlsbad-172de9a5-7f63-381b-9847-ac1ac1994dc8",
-          "title": "Karfreitagsliturgie",
-          "date": "2027-03-26",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12868"
-        },
-        {
-          "id": "karlsbad-47f441e9-8c95-3300-8187-de205cd7ec9a",
-          "title": "Feier der ökumenischen Osternacht",
-          "date": "2027-03-27",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12870"
         }
       ]
     },
@@ -18604,6 +18149,66 @@
       ]
     },
     {
+      "key": "venue-d48deb87aeacd522085c",
+      "location": "Ludwigskirche, Langensteinbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-110185918",
+        "name": "Ludwigskirche",
+        "latitude": 48.9170986,
+        "longitude": 8.5059461,
+        "address": "Weinbrennerstraße 2, 76307 Karlsbad-Langensteinbach",
+        "url": "https://www.openstreetmap.org/way/110185918",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Weinbrennerstraße",
+        "houseNumber": "2",
+        "city": "Karlsbad"
+      },
+      "candidates": [],
+      "eventCount": 8,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsbad"
+      ],
+      "sources": [
+        "Gemeinde Karlsbad"
+      ],
+      "examples": [
+        {
+          "id": "karlsbad-1c3a0d10-9a3c-3983-9d67-7136e8f3e689",
+          "title": "Gottesdienst zum Altjahresabend",
+          "date": "2026-12-31",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12573"
+        },
+        {
+          "id": "karlsbad-89b1f417-2da4-38fd-a3c0-74796d40fc27",
+          "title": "Ausstellung zur Jahreslosung",
+          "date": "2027-01-10",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12787"
+        },
+        {
+          "id": "karlsbad-612135bb-43da-3c3d-ac6f-29bd546c41bd",
+          "title": "Gottesdienst zur Jahreslosung mit Sektempfang",
+          "date": "2027-01-10",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12788"
+        },
+        {
+          "id": "karlsbad-77d04834-b98d-3e2e-84b0-f0d45862828e",
+          "title": "Konzert mit dem Motettenchor Pforzheim",
+          "date": "2027-03-07",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12849"
+        }
+      ]
+    },
+    {
       "key": "venue-a47fa453dd66b8d7f815",
       "location": "Martin-Luther-Haus, Grötzingen",
       "scope": "groetzingen",
@@ -18798,25 +18403,209 @@
       ]
     },
     {
-      "key": "venue-ea92dd1d11057576b1f0",
-      "location": "Evangelische Kirche, Ittersbach",
+      "key": "venue-c1425733d9e93a55d45a",
+      "location": "Waldenserkirche, Palmbach",
       "scope": null,
       "scopeLabel": "Ortskontext offen",
       "status": "resolved",
       "reason": "Einmalig bestätigte Zuordnung.",
       "method": "reviewed",
       "place": {
-        "id": "osm-way-212062170",
-        "name": "Dorfkirche Ittersbach",
-        "latitude": 48.8650506,
-        "longitude": 8.5047541,
-        "address": "Friedrich-Dietz-Straße 1, 76307 Karlsbad-Ittersbach",
-        "url": "https://www.openstreetmap.org/way/212062170",
+        "id": "osm-way-100292905",
+        "name": "Waldenserkirche",
+        "latitude": 48.9458719,
+        "longitude": 8.4819152,
+        "address": "Talstraße 43a, 76228 Karlsruhe-Palmbach",
+        "url": "https://www.openstreetmap.org/way/100292905",
         "category": "amenity",
         "type": "place_of_worship",
-        "street": "Friedrich-Dietz-Straße",
-        "houseNumber": "1",
-        "city": "Karlsbad"
+        "street": "Talstraße",
+        "houseNumber": "43a",
+        "city": "Karlsruhe",
+        "district": "Palmbach"
+      },
+      "candidates": [],
+      "eventCount": 8,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-910896",
+          "title": "Gesamtgottesdienst",
+          "date": "2026-12-25",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910896-gesamtgottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1081063",
+          "title": "Abendgottesdienst",
+          "date": "2026-12-27",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1081063-abendgottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-910932",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2026-12-31",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910932-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075485",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-17",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075485-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
+      "key": "venue-a7d21209299b1a797126",
+      "location": "Evang. Kirche Grünwettersbach, Grünwettersbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-98319058",
+        "name": "Evangelische Kirche Grünwettersbach",
+        "latitude": 48.9585204,
+        "longitude": 8.4656313,
+        "address": "Am Steinhäusle 10, 76228 Karlsruhe-Grünwettersbach",
+        "url": "https://www.openstreetmap.org/way/98319058",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Am Steinhäusle",
+        "houseNumber": "10",
+        "city": "Karlsruhe",
+        "district": "Grünwettersbach"
+      },
+      "candidates": [],
+      "eventCount": 7,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1075451",
+          "title": "Taufgottesdienst",
+          "date": "2027-01-09",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075451-taufgottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075427",
+          "title": "Gottesdienst",
+          "date": "2027-01-10",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075427-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1090232",
+          "title": "Ökumenische Bibelwoche",
+          "date": "2027-01-26",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1090232-oekumenische-bibelwoche/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075583",
+          "title": "Gottesdienst",
+          "date": "2027-01-31",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075583-gottesdienst/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
+      "key": "venue-bab6179984b29f16edd2",
+      "location": "Evang. Kirche Hohenwettersbach, Hohenwettersbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-98775712",
+        "name": "Evangelische Kirche",
+        "latitude": 48.9651924,
+        "longitude": 8.4771339,
+        "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
+        "url": "https://www.openstreetmap.org/way/98775712",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Kirchplatz",
+        "houseNumber": "2",
+        "city": "Karlsruhe",
+        "district": "Hohenwettersbach"
+      },
+      "candidates": [],
+      "eventCount": 7,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1137586",
+          "title": "Gottesdienst",
+          "date": "2027-01-10",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1137586-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075515",
+          "title": "Gottesdienst",
+          "date": "2027-01-24",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075515-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075559",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-31",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075559-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1093908",
+          "title": "Seniorennachmittag 65+ Hohenwettersbach-Bergwald",
+          "date": "2027-02-02",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1093908-seniorennachmittag-65-hohenwettersbach-bergwald/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
+      "key": "venue-c39de55996a3704ffd24",
+      "location": "Kath. Kirche St. Barbara, Langensteinbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-119212624",
+        "name": "St. Barbara",
+        "latitude": 48.918246,
+        "longitude": 8.5096521,
+        "address": "Wilferdinger Straße 28, 76307 Karlsbad-Langensteinbach",
+        "url": "https://www.openstreetmap.org/way/119212624",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Wilferdinger Straße",
+        "houseNumber": "28",
+        "city": "Karlsbad",
+        "district": "Langensteinbach"
       },
       "candidates": [],
       "eventCount": 7,
@@ -18832,28 +18621,28 @@
       ],
       "examples": [
         {
-          "id": "karlsbad-7d2b1db9-2f01-3c5c-96de-700cf0b5f22b",
-          "title": "Christvesper mit Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12565"
+          "id": "karlsbad-172de9a5-7f63-381b-9847-ac1ac1994dc8",
+          "title": "Karfreitagsliturgie",
+          "date": "2027-03-26",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12868"
         },
         {
-          "id": "karlsbad-6110a5ca-be74-351c-bf87-33846eb6089f",
-          "title": "Gottesdienst mit dem Kindergarten",
-          "date": "2027-03-07",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12846"
+          "id": "karlsbad-47f441e9-8c95-3300-8187-de205cd7ec9a",
+          "title": "Feier der ökumenischen Osternacht",
+          "date": "2027-03-27",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12870"
         },
         {
-          "id": "karlsbad-a15b9f31-9bf0-3ea7-a240-6e25d077f4ba",
-          "title": "Festgottesdienst zu Ostersonntag",
+          "id": "karlsbad-675cd161-c10a-3f38-805e-9cd74dfe6700",
+          "title": "Feierlicher Ostergottesdienst",
           "date": "2027-03-28",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12872"
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12871"
         },
         {
-          "id": "karlsbad-13c91d3d-7eae-3329-9475-059fb527aad5",
-          "title": "Gottesdienst mit Jubelkonfirmation",
-          "date": "2027-09-26",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12993"
+          "id": "karlsbad-9b44a132-1efd-3c5d-a686-55185df7feb7",
+          "title": "St. Martinsfeier mit Laternenumzug",
+          "date": "2027-11-14",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13042"
         }
       ]
     },
@@ -19224,6 +19013,66 @@
           "title": "Konzert des Gospelchors \"GetUp\"",
           "date": "2027-11-14",
           "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "key": "venue-ea92dd1d11057576b1f0",
+      "location": "Evangelische Kirche, Ittersbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-212062170",
+        "name": "Dorfkirche Ittersbach",
+        "latitude": 48.8650506,
+        "longitude": 8.5047541,
+        "address": "Friedrich-Dietz-Straße 1, 76307 Karlsbad-Ittersbach",
+        "url": "https://www.openstreetmap.org/way/212062170",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Friedrich-Dietz-Straße",
+        "houseNumber": "1",
+        "city": "Karlsbad"
+      },
+      "candidates": [],
+      "eventCount": 6,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsbad"
+      ],
+      "sources": [
+        "Gemeinde Karlsbad"
+      ],
+      "examples": [
+        {
+          "id": "karlsbad-6110a5ca-be74-351c-bf87-33846eb6089f",
+          "title": "Gottesdienst mit dem Kindergarten",
+          "date": "2027-03-07",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12846"
+        },
+        {
+          "id": "karlsbad-a15b9f31-9bf0-3ea7-a240-6e25d077f4ba",
+          "title": "Festgottesdienst zu Ostersonntag",
+          "date": "2027-03-28",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12872"
+        },
+        {
+          "id": "karlsbad-13c91d3d-7eae-3329-9475-059fb527aad5",
+          "title": "Gottesdienst mit Jubelkonfirmation",
+          "date": "2027-09-26",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12993"
+        },
+        {
+          "id": "karlsbad-f42f4e92-b74b-34aa-890b-7d3b4eb49c87",
+          "title": "Familiengottesdienst zu Erntedank",
+          "date": "2027-10-03",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12998"
         }
       ]
     },
@@ -22502,114 +22351,6 @@
       ]
     },
     {
-      "key": "venue-71aaa816c78b672538d6",
-      "location": "Stadtkirche Durlach (ev.) Marktplatz (Durlach) 76227 Karlsruhe",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-25000998",
-        "name": "Evangelische Stadtkirche",
-        "latitude": 48.9988594,
-        "longitude": 8.4713534,
-        "address": "Pfinztalstraße 31, 76227 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/25000998",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Pfinztalstraße",
-        "houseNumber": "31"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-103361548",
-          "name": "Marktplatz",
-          "latitude": 48.9989945,
-          "longitude": 8.4714667,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/103361548",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-131567352",
-          "name": "Marktplatz",
-          "latitude": 48.9990209,
-          "longitude": 8.4714949,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/131567352",
-          "category": "highway",
-          "type": "pedestrian",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-25000998",
-          "name": "Evangelische Stadtkirche",
-          "latitude": 48.9988594,
-          "longitude": 8.4713534,
-          "address": "Pfinztalstraße 31, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/25000998",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Alt-Durlach",
-          "street": "Pfinztalstraße",
-          "houseNumber": "31",
-          "score": 0.4,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 4,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-11641-2026-12-24-1500",
-          "title": "Familiengottesdienst mit Krippenspiel",
-          "date": "2026-12-24",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=11641&tx_events2_list%5Btimestamp%5D=1798120800&cHash=cb3e03fc134f4c5237910318c19115be"
-        },
-        {
-          "id": "durlach-11642-2026-12-24-1700",
-          "title": "Christvesper mit Kantorei und Bläserensemble",
-          "date": "2026-12-24",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=11642&tx_events2_list%5Btimestamp%5D=1798128000&cHash=403daefa409123fdb9ae2e6fb9878f4a"
-        },
-        {
-          "id": "durlach-11643-2026-12-24-2300",
-          "title": "Christmette mit Kantorei",
-          "date": "2026-12-24",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=11643&tx_events2_list%5Btimestamp%5D=1798149600&cHash=2e847724a051e7746e2524fcac7629fd"
-        },
-        {
-          "id": "durlach-11644-2026-12-26-1000",
-          "title": "Gottesdienst mit dem Gospelchor spirited voices",
-          "date": "2026-12-26",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=11644&tx_events2_list%5Btimestamp%5D=1798275600&cHash=23424587db136161688dc7c48474b47a"
-        }
-      ]
-    },
-    {
       "key": "venue-eb6354970c044db7a82c",
       "location": "Thomaskirche",
       "scope": "kleinsteinbach",
@@ -23130,57 +22871,6 @@
           "title": "Ehrenabend 100 Jahre FFW Söllingen",
           "date": "2027-10-16",
           "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=6"
-        }
-      ]
-    },
-    {
-      "key": "venue-4eeb84eddc67e2552436",
-      "location": "Friedhof Blankenloch",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-24765012",
-        "name": "Friedhof Blankenloch",
-        "latitude": 49.0636603,
-        "longitude": 8.4742339,
-        "address": "Stutensee-Blankenloch",
-        "url": "https://www.openstreetmap.org/way/24765012",
-        "category": "landuse",
-        "type": "cemetery"
-      },
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "stutensee"
-      ],
-      "sources": [
-        "Stadt Stutensee · Veranstaltungskalender"
-      ],
-      "examples": [
-        {
-          "id": "stutensee-2842",
-          "title": "Weihnachtslieder auf dem Friedhof",
-          "date": "2026-12-24",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2842"
-        },
-        {
-          "id": "stutensee-3041",
-          "title": "Allerheiligen Spiel",
-          "date": "2027-11-01",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3041"
-        },
-        {
-          "id": "stutensee-3062",
-          "title": "Weihnachtslieder spielen",
-          "date": "2027-12-24",
-          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3062"
         }
       ]
     },
@@ -24331,59 +24021,6 @@
           "title": "Blind Date mit einem Buch",
           "date": "2027-02-08",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/blind_date_mit_einem_buch"
-        }
-      ]
-    },
-    {
-      "key": "venue-0bb4aa3cc0b31f6d6ecb",
-      "location": "Stephanuskirche Stein",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-129587160",
-        "name": "Stephanuskirche",
-        "latitude": 48.9642612,
-        "longitude": 8.6430422,
-        "address": "Kirchplatz 1, Stein, Königsbach-Stein",
-        "url": "https://www.openstreetmap.org/way/129587160",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Kirchplatz",
-        "houseNumber": "1"
-      },
-      "candidates": [],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "koenigsbach-stein"
-      ],
-      "sources": [
-        "Gemeinde Königsbach-Stein"
-      ],
-      "examples": [
-        {
-          "id": "koenigsbach-stein-listing-cf029e93520f34395aa0",
-          "title": "Weihnachtsgottesdienst",
-          "date": "2026-12-24",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/"
-        },
-        {
-          "id": "koenigsbach-stein-listing-556d831b04b0390de0f3",
-          "title": "Serenadenabend",
-          "date": "2027-07-10",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=14"
-        },
-        {
-          "id": "koenigsbach-stein-listing-775adf808f288771d972",
-          "title": "Gottesdienst mit CVJM Stein",
-          "date": "2027-09-26",
-          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=20"
         }
       ]
     },
@@ -25937,80 +25574,47 @@
       ]
     },
     {
-      "key": "venue-48ee24995cb3fea145dc",
-      "location": "Friedhof",
-      "scope": "berghausen",
-      "scopeLabel": "Pfinztal-Berghausen",
+      "key": "venue-4eeb84eddc67e2552436",
+      "location": "Friedhof Blankenloch",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
       "status": "resolved",
       "reason": "Einmalig bestätigte Zuordnung.",
       "method": "reviewed",
       "place": {
-        "id": "osm-relation-6533850",
-        "name": "Friedhof Berghausen",
-        "latitude": 49.0012814,
-        "longitude": 8.5249331,
-        "address": "Berghausen",
-        "url": "https://www.openstreetmap.org/relation/6533850",
+        "id": "osm-way-24765012",
+        "name": "Friedhof Blankenloch",
+        "latitude": 49.0636603,
+        "longitude": 8.4742339,
+        "address": "Stutensee-Blankenloch",
+        "url": "https://www.openstreetmap.org/way/24765012",
         "category": "landuse",
-        "type": "cemetery",
-        "street": "",
-        "houseNumber": ""
+        "type": "cemetery"
       },
-      "candidates": [
-        {
-          "id": "osm-relation-6533850",
-          "name": "Friedhof Berghausen",
-          "latitude": 49.0012814,
-          "longitude": 8.5249331,
-          "address": "Berghausen",
-          "url": "https://www.openstreetmap.org/relation/6533850",
-          "category": "landuse",
-          "type": "cemetery",
-          "street": "",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-25737143",
-          "name": "Friedhofstraße",
-          "latitude": 49.0027614,
-          "longitude": 8.5277927,
-          "address": "76327 Berghausen",
-          "url": "https://www.openstreetmap.org/way/25737143",
-          "category": "highway",
-          "type": "residential",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.696,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
+      "candidates": [],
       "eventCount": 2,
       "reviewNote": "",
       "sourceAddresses": [],
-      "organizer": "Musikverein Freundschaft Berghausen",
+      "organizer": "",
       "sourceContext": null,
       "sourceIds": [
-        "pfinztal-vereine"
+        "stutensee"
       ],
       "sources": [
-        "Pfinztal · Vereinskalender"
+        "Stadt Stutensee · Veranstaltungskalender"
       ],
       "examples": [
         {
-          "id": "pfinztal-vereine-pdf-2026-berghausen-p03-r018-2026-12-24-1700",
-          "title": "Weihnachtsliederspielen",
-          "date": "2026-12-24",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/02/Kopie-von-Finaler-Veranstaltungskalender_2026_Stand_09.12.2025.pdf#page=3"
+          "id": "stutensee-3041",
+          "title": "Allerheiligen Spiel",
+          "date": "2027-11-01",
+          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3041"
         },
         {
-          "id": "pfinztal-vereine-pdf-2027-berghausen-p01-r012-2027-01-31-1200",
-          "title": "Totenehrung",
-          "date": "2027-01-31",
-          "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=1"
+          "id": "stutensee-3062",
+          "title": "Weihnachtslieder spielen",
+          "date": "2027-12-24",
+          "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3062"
         }
       ]
     },
@@ -26134,51 +25738,6 @@
           "title": "Weihnachtsklänge auf dem Friedhof",
           "date": "2027-12-24",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/962/weihnachtsklaenge-auf-dem-friedhof"
-        }
-      ]
-    },
-    {
-      "key": "venue-f2bd66e2fc2d117a581c",
-      "location": "Friedhof, Langensteinbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-25491563",
-        "name": "Friedhof Langensteinbach",
-        "latitude": 48.9128822,
-        "longitude": 8.5110041,
-        "address": "Karlsbad-Langensteinbach",
-        "url": "https://www.openstreetmap.org/way/25491563",
-        "category": "landuse",
-        "type": "cemetery"
-      },
-      "candidates": [],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-fc63bbcd-3f7c-34ef-ac4e-d581ec3b4b2c",
-          "title": "Weihnachtslieder auf dem Friedhof",
-          "date": "2026-12-24",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12566"
-        },
-        {
-          "id": "karlsbad-121d8720-4bc4-3729-b613-533b5acc25b1",
-          "title": "Weinachtsliederspielen",
-          "date": "2027-12-24",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13086"
         }
       ]
     },
@@ -27788,6 +27347,53 @@
       ]
     },
     {
+      "key": "venue-0bb4aa3cc0b31f6d6ecb",
+      "location": "Stephanuskirche Stein",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-129587160",
+        "name": "Stephanuskirche",
+        "latitude": 48.9642612,
+        "longitude": 8.6430422,
+        "address": "Kirchplatz 1, Stein, Königsbach-Stein",
+        "url": "https://www.openstreetmap.org/way/129587160",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Kirchplatz",
+        "houseNumber": "1"
+      },
+      "candidates": [],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "koenigsbach-stein"
+      ],
+      "sources": [
+        "Gemeinde Königsbach-Stein"
+      ],
+      "examples": [
+        {
+          "id": "koenigsbach-stein-listing-556d831b04b0390de0f3",
+          "title": "Serenadenabend",
+          "date": "2027-07-10",
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=14"
+        },
+        {
+          "id": "koenigsbach-stein-listing-775adf808f288771d972",
+          "title": "Gottesdienst mit CVJM Stein",
+          "date": "2027-09-26",
+          "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=20"
+        }
+      ]
+    },
+    {
       "key": "venue-673b4d1cfcde0fd07011",
       "location": "Traubekeller, Spielberg",
       "scope": null,
@@ -28578,64 +28184,6 @@
           "title": "Brand und Katastrophe – Zündeln und Löschen in Baden 1700-1900",
           "date": "2026-11-04",
           "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/brand_und_katastrophe_zundeln_und_loschen"
-        }
-      ]
-    },
-    {
-      "key": "venue-3021d7a8c37f5830f68e",
-      "location": "Bergfriedhof Durlach",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-37840999",
-        "name": "Bergfriedhof Durlach",
-        "latitude": 49.0016268,
-        "longitude": 8.4882677,
-        "address": "Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/37840999",
-        "category": "landuse",
-        "type": "cemetery",
-        "street": "",
-        "houseNumber": "",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-37840999",
-          "name": "Bergfriedhof Durlach",
-          "latitude": 49.0016268,
-          "longitude": 8.4882677,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/37840999",
-          "category": "landuse",
-          "type": "cemetery",
-          "street": "",
-          "houseNumber": "",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender"
-      ],
-      "examples": [
-        {
-          "id": "durlach-12171-2026-12-24-1600",
-          "title": "Weihnachtliche Feierstunde",
-          "date": "2026-12-24",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=12171&tx_events2_list%5Btimestamp%5D=1798124400&cHash=db800e888e605ee3832ab4402df56b72"
         }
       ]
     },
@@ -30127,54 +29675,53 @@
       ]
     },
     {
-      "key": "venue-c2a6455df9b9f8cd1e2d",
-      "location": "Friedhof Aue",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
+      "key": "venue-48ee24995cb3fea145dc",
+      "location": "Friedhof",
+      "scope": "berghausen",
+      "scopeLabel": "Pfinztal-Berghausen",
       "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
       "place": {
-        "id": "osm-way-4407030",
-        "name": "Friedhof Durlach-Aue",
-        "latitude": 48.9871792,
-        "longitude": 8.4545273,
-        "address": "Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4407030",
+        "id": "osm-relation-6533850",
+        "name": "Friedhof Berghausen",
+        "latitude": 49.0012814,
+        "longitude": 8.5249331,
+        "address": "Berghausen",
+        "url": "https://www.openstreetmap.org/relation/6533850",
         "category": "landuse",
         "type": "cemetery",
         "street": "",
-        "houseNumber": "",
-        "outsideContext": false
+        "houseNumber": ""
       },
       "candidates": [
         {
-          "id": "osm-way-4407030",
-          "name": "Friedhof Durlach-Aue",
-          "latitude": 48.9871792,
-          "longitude": 8.4545273,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4407030",
+          "id": "osm-relation-6533850",
+          "name": "Friedhof Berghausen",
+          "latitude": 49.0012814,
+          "longitude": 8.5249331,
+          "address": "Berghausen",
+          "url": "https://www.openstreetmap.org/relation/6533850",
           "category": "landuse",
           "type": "cemetery",
           "street": "",
           "houseNumber": "",
           "score": 1.0,
-          "exact": true,
+          "exact": false,
           "outsideContext": false
         },
         {
-          "id": "osm-way-23620535",
-          "name": "Friedhof Hagsfeld",
-          "latitude": 49.0275617,
-          "longitude": 8.4615124,
-          "address": "Schäferstraße, Karlsruhe-Hagsfeld",
-          "url": "https://www.openstreetmap.org/way/23620535",
-          "category": "landuse",
-          "type": "cemetery",
+          "id": "osm-way-25737143",
+          "name": "Friedhofstraße",
+          "latitude": 49.0027614,
+          "longitude": 8.5277927,
+          "address": "76327 Berghausen",
+          "url": "https://www.openstreetmap.org/way/25737143",
+          "category": "highway",
+          "type": "residential",
           "street": "",
           "houseNumber": "",
-          "score": 0.759,
+          "score": 0.696,
           "exact": false,
           "outsideContext": false
         }
@@ -30182,20 +29729,20 @@
       "eventCount": 1,
       "reviewNote": "",
       "sourceAddresses": [],
-      "organizer": "",
+      "organizer": "Musikverein Freundschaft Berghausen",
       "sourceContext": null,
       "sourceIds": [
-        "durlach"
+        "pfinztal-vereine"
       ],
       "sources": [
-        "Durlacher.de · Durlacher Kalender"
+        "Pfinztal · Vereinskalender"
       ],
       "examples": [
         {
-          "id": "durlach-11562-2026-12-24-1600",
-          "title": "Weihnachtliche Feierstunde (Aue)",
-          "date": "2026-12-24",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=11562&tx_events2_list%5Btimestamp%5D=1798124400&cHash=cf694f8b203b4e2104fc23864e6f642c"
+          "id": "pfinztal-vereine-pdf-2027-berghausen-p01-r012-2027-01-31-1200",
+          "title": "Totenehrung",
+          "date": "2027-01-31",
+          "url": "https://pfinztal.de/wp-content/uploads/2026/12/Kopie-von-Veranstaltungskalender_2027_final.pdf#page=1"
         }
       ]
     },
@@ -30278,6 +29825,45 @@
           "title": "Gedenkfeier für Verstorbene Jubelkonfirmanden",
           "date": "2027-04-10",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "key": "venue-f2bd66e2fc2d117a581c",
+      "location": "Friedhof, Langensteinbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-25491563",
+        "name": "Friedhof Langensteinbach",
+        "latitude": 48.9128822,
+        "longitude": 8.5110041,
+        "address": "Karlsbad-Langensteinbach",
+        "url": "https://www.openstreetmap.org/way/25491563",
+        "category": "landuse",
+        "type": "cemetery"
+      },
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsbad"
+      ],
+      "sources": [
+        "Gemeinde Karlsbad"
+      ],
+      "examples": [
+        {
+          "id": "karlsbad-121d8720-4bc4-3729-b613-533b5acc25b1",
+          "title": "Weinachtsliederspielen",
+          "date": "2027-12-24",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13086"
         }
       ]
     },
@@ -30686,47 +30272,6 @@
           "title": "Jahreshauptversammlung · TSV Grötzingen 1890 e.V.",
           "date": "2027-02-12",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=4"
-        }
-      ]
-    },
-    {
-      "key": "venue-c4c7dd27c64c02186253",
-      "location": "Hagsfelder Friedhof",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-23620535",
-        "name": "Friedhof Hagsfeld",
-        "latitude": 49.0275617,
-        "longitude": 8.4615124,
-        "address": "Schäferstraße, Karlsruhe-Hagsfeld",
-        "url": "https://www.openstreetmap.org/way/23620535",
-        "category": "landuse",
-        "type": "cemetery",
-        "street": "",
-        "houseNumber": ""
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "hagsfeld"
-      ],
-      "sources": [
-        "Bürgerkommission Hagsfeld"
-      ],
-      "examples": [
-        {
-          "id": "hagsfeld-Weihnachtssingen_auf_dem_Hagsfelder_Friedhof",
-          "title": "Weihnachtssingen auf dem Hagsfelder Friedhof",
-          "date": "2026-12-24",
-          "url": "https://www.hagsfeld.de/termine/Weihnachtssingen_auf_dem_Hagsfelder_Friedhof"
         }
       ]
     },
@@ -33071,47 +32616,6 @@
           "title": "Fotoausstellung „Struktur & Form“",
           "date": "2027-06-05",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=13"
-        }
-      ]
-    },
-    {
-      "key": "venue-7150afa2fecdca1a44ed",
-      "location": "Laurentiuskirche Hagsfeld",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-150781226",
-        "name": "Laurentiuskirche",
-        "latitude": 49.0278169,
-        "longitude": 8.4614735,
-        "address": "Schäferstraße 11, 76139 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/150781226",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Schäferstraße",
-        "houseNumber": "11"
-      },
-      "candidates": [],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "hagsfeld"
-      ],
-      "sources": [
-        "Bürgerkommission Hagsfeld"
-      ],
-      "examples": [
-        {
-          "id": "hagsfeld-weihnachtsmusical-endlich-mal-was-los-in-bethlehem-cvjm-und-gesangsverein-liederkranz-2",
-          "title": "Weihnachtsmusical \"Endlich mal was los in Bethlehem\" CVJM und Gesangsverein Liederkranz",
-          "date": "2026-12-24",
-          "url": "https://www.hagsfeld.de/termine/weihnachtsmusical-endlich-mal-was-los-in-bethlehem-cvjm-und-gesangsverein-liederkranz-2"
         }
       ]
     },
@@ -36054,6 +35558,96 @@
           "title": "Buchclub „Über den Buchrand hinaus“",
           "date": "2027-01-05",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/buchclub_uber_den_buchrand_hinaus-2"
+        }
+      ]
+    },
+    {
+      "key": "venue-71aaa816c78b672538d6",
+      "location": "Stadtkirche Durlach (ev.) Marktplatz (Durlach) 76227 Karlsruhe",
+      "scope": "durlach",
+      "scopeLabel": "Durlach",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-25000998",
+        "name": "Evangelische Stadtkirche",
+        "latitude": 48.9988594,
+        "longitude": 8.4713534,
+        "address": "Pfinztalstraße 31, 76227 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/25000998",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Pfinztalstraße",
+        "houseNumber": "31"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-103361548",
+          "name": "Marktplatz",
+          "latitude": 48.9989945,
+          "longitude": 8.4714667,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/103361548",
+          "category": "highway",
+          "type": "pedestrian",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-131567352",
+          "name": "Marktplatz",
+          "latitude": 48.9990209,
+          "longitude": 8.4714949,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/131567352",
+          "category": "highway",
+          "type": "pedestrian",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-25000998",
+          "name": "Evangelische Stadtkirche",
+          "latitude": 48.9988594,
+          "longitude": 8.4713534,
+          "address": "Pfinztalstraße 31, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/25000998",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "Alt-Durlach",
+          "street": "Pfinztalstraße",
+          "houseNumber": "31",
+          "score": 0.4,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "durlach"
+      ],
+      "sources": [
+        "Durlacher.de · Durlacher Kalender"
+      ],
+      "examples": [
+        {
+          "id": "durlach-11644-2026-12-26-1000",
+          "title": "Gottesdienst mit dem Gospelchor spirited voices",
+          "date": "2026-12-26",
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=11644&tx_events2_list%5Btimestamp%5D=1798275600&cHash=23424587db136161688dc7c48474b47a"
         }
       ]
     },
