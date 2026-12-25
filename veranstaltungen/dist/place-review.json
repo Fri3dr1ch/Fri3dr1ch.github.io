@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T06:13:11+00:00",
+  "generatedAt": "2026-12-25T13:57:20+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -14,11 +14,11 @@
       "queued": 2,
       "resolved": 294
     },
-    "upcomingEvents": 2365,
+    "upcomingEvents": 2367,
     "eventStatuses": {
-      "resolved": 1536,
+      "resolved": 1537,
       "missing": 161,
-      "review": 651,
+      "review": 652,
       "queued": 2,
       "excluded": 15
     }
@@ -225,7 +225,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 29,
+      "eventCount": 30,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -246,12 +246,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-ca317209bcbe2e33",
-          "title": "Wie weihnachtelt man (ab 4 Jahren)",
-          "date": "2026-12-25",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_weihnachtelt_man_ab_4_jahren"
-        },
-        {
           "id": "karlsruhe-6b4855ddd59b26cd",
           "title": "Wie weihnachtelt man (ab 4 Jahren)",
           "date": "2026-12-26",
@@ -268,6 +262,12 @@
           "title": "Furzipups, der Knatterdrache (ab 3 Jahren)",
           "date": "2026-12-27",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/furzipups_der_knatterdrache_ab_3_jahren-1"
+        },
+        {
+          "id": "karlsruhe-9ea9a982bbd82bcc",
+          "title": "Was man von hier aus sehen kann",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/was_man_von_hier_aus_sehen_kann-1"
         }
       ]
     },
@@ -14486,7 +14486,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 60,
+      "eventCount": 61,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -14507,12 +14507,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-2e49188583b74218",
-          "title": "Die Weihnachtsgeschichte",
-          "date": "2026-12-25",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/die_weihnachtsgeschichte-21"
-        },
-        {
           "id": "karlsruhe-df93bb3bf84adf70",
           "title": "Der Stern von Bethlehem",
           "date": "2026-12-25",
@@ -14529,6 +14523,12 @@
           "title": "Pink Floyd - The DARK SIDE of the MOON",
           "date": "2026-12-25",
           "url": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-63"
+        },
+        {
+          "id": "karlsruhe-7193333a8fa25357",
+          "title": "Lars - der kleine Eisbär",
+          "date": "2026-12-26",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/lars_der_kleine_eisbar-81"
         }
       ]
     },
@@ -16560,7 +16560,7 @@
           "outsideContext": true
         }
       ],
-      "eventCount": 14,
+      "eventCount": 13,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -16574,12 +16574,6 @@
         "Grötzingen · Jahresprogramm"
       ],
       "examples": [
-        {
-          "id": "eki-groetzingen-1101402-2026-12-25-1030",
-          "title": "Gottesdienst am 1. Weihnachtsfeiertag mit Abendmahl; mit dem Kirchenchor und Instrumentalisten",
-          "date": "2026-12-25",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101402-gottesdienst-am-1-weihnachtsfeiertag-mit-abendmahl-mit-dem-kirchenchor-und-instrumentalisten/?vt=1&cb-id=118282"
-        },
         {
           "id": "eki-groetzingen-1101405-2026-12-27-1000",
           "title": "Singgottesdienst mit gewünschten Liedern",
@@ -16597,6 +16591,12 @@
           "title": "Gottesdienst \"Auf dem Weg ins neue Jahr\"",
           "date": "2027-01-03",
           "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101409-gottesdienst-auf-dem-weg-ins-neue-jahr/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101411-2027-01-06-1800",
+          "title": "Taizé-Gottesdienst",
+          "date": "2027-01-06",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101411-taize-gottesdienst/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -26131,6 +26131,84 @@
       ]
     },
     {
+      "key": "venue-57fc2c451cd44a63b2e2",
+      "location": "Kleine Kirche Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-90034224",
+        "name": "Kleine Kirche",
+        "latitude": 49.0092404,
+        "longitude": 8.4053095,
+        "address": "Kaiserstraße 131, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/90034224",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "city": "Karlsruhe",
+        "district": "Innenstadt-Ost",
+        "locality": "Innenstadt-Ost Südwestlicher Teil",
+        "street": "Kaiserstraße",
+        "houseNumber": "131",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-90034224",
+          "name": "Kleine Kirche",
+          "latitude": 49.0092404,
+          "longitude": 8.4053095,
+          "address": "Kaiserstraße 131, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/90034224",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-Ost",
+          "locality": "Innenstadt-Ost Südwestlicher Teil",
+          "street": "Kaiserstraße",
+          "houseNumber": "131",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Kaiserstraße 131 nähe Marktplatz",
+          "city": "Karlsruhe",
+          "postalCode": "",
+          "address": "Kaiserstraße 131 nähe Marktplatz, Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-9"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-4d86d205b851beef",
+          "title": "Konzert zum Jahresausklang",
+          "date": "2026-12-31",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/konzert_zum_jahresausklang"
+        },
+        {
+          "id": "karlsruhe-d9e7795639e2d40e",
+          "title": "Mittagskonzert",
+          "date": "2027-01-08",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/mittagskonzert-4"
+        }
+      ]
+    },
+    {
       "key": "venue-b89ab2f313ad647de2b6",
       "location": "Kulturhalle",
       "scope": "berghausen",
@@ -32287,78 +32365,6 @@
           "title": "Fête de la Musique",
           "date": "2027-06-26",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1071/fete-de-la-musique"
-        }
-      ]
-    },
-    {
-      "key": "venue-57fc2c451cd44a63b2e2",
-      "location": "Kleine Kirche Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-90034224",
-        "name": "Kleine Kirche",
-        "latitude": 49.0092404,
-        "longitude": 8.4053095,
-        "address": "Kaiserstraße 131, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/90034224",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-Ost",
-        "locality": "Innenstadt-Ost Südwestlicher Teil",
-        "street": "Kaiserstraße",
-        "houseNumber": "131",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-90034224",
-          "name": "Kleine Kirche",
-          "latitude": 49.0092404,
-          "longitude": 8.4053095,
-          "address": "Kaiserstraße 131, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/90034224",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-Ost",
-          "locality": "Innenstadt-Ost Südwestlicher Teil",
-          "street": "Kaiserstraße",
-          "houseNumber": "131",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Kaiserstraße 131 nähe Marktplatz",
-          "city": "Karlsruhe",
-          "postalCode": "",
-          "address": "Kaiserstraße 131 nähe Marktplatz, Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/orgelpunkt-9"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-4d86d205b851beef",
-          "title": "Konzert zum Jahresausklang",
-          "date": "2026-12-31",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/konzert_zum_jahresausklang"
         }
       ]
     },
