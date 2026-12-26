@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T06:01:31+00:00",
+  "generatedAt": "2026-12-26T10:39:17+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 613,
+    "venues": 614,
     "venueStatuses": {
       "missing": 13,
       "review": 296,
       "excluded": 6,
       "queued": 2,
-      "resolved": 296
+      "resolved": 297
     },
-    "upcomingEvents": 2370,
+    "upcomingEvents": 2372,
     "eventStatuses": {
-      "resolved": 1541,
+      "resolved": 1543,
       "missing": 161,
-      "review": 651,
       "queued": 2,
+      "review": 651,
       "excluded": 15
     }
   },
@@ -246,12 +246,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-6b4855ddd59b26cd",
-          "title": "Wie weihnachtelt man (ab 4 Jahren)",
-          "date": "2026-12-26",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/wie_weihnachtelt_man_ab_4_jahren-1"
-        },
-        {
           "id": "karlsruhe-033b1bd33fb3988c",
           "title": "Furzipups, der Knatterdrache (ab 3 Jahren)",
           "date": "2026-12-27",
@@ -268,6 +262,12 @@
           "title": "Was man von hier aus sehen kann",
           "date": "2026-12-27",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/was_man_von_hier_aus_sehen_kann-1"
+        },
+        {
+          "id": "karlsruhe-3f92d3adb4fa30e2",
+          "title": "Der kleine Eisbär (ab 3)",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-1"
         }
       ]
     },
@@ -15177,7 +15177,7 @@
     },
     {
       "key": "venue-efd82466a882a2dada35",
-      "location": "Martin-Luther-Haus Grötzingen",
+      "location": "Martin-Luther-Haus",
       "scope": "groetzingen",
       "scopeLabel": "Grötzingen",
       "status": "resolved",
@@ -15251,7 +15251,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 26,
+      "eventCount": 25,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -15263,12 +15263,6 @@
         "Evangelische Kirche Grötzingen"
       ],
       "examples": [
-        {
-          "id": "eki-groetzingen-1101403-2026-12-26-1000",
-          "title": "Gottesdienst am 2. Weihnachtsfeiertag im Martin-Luther-Haus",
-          "date": "2026-12-26",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101403-gottesdienst-am-2-weihnachtsfeiertag-im-martin-luther-haus/?vt=1&cb-id=118282"
-        },
         {
           "id": "eki-groetzingen-1035639-2027-01-01-2000",
           "title": "Posaunenchor",
@@ -15286,6 +15280,12 @@
           "title": "Gottesdienst in der Predigtreihe \"Tatort Bibel\" (MLH)",
           "date": "2027-01-10",
           "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101412-gottesdienst-in-der-predigtreihe-tatort-bibel-mlh/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1035641-2027-01-15-2000",
+          "title": "Posaunenchor",
+          "date": "2027-01-15",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035641-posaunenchor/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -19405,6 +19405,96 @@
       ]
     },
     {
+      "key": "venue-8230e6fa2fc4947a2f61",
+      "location": "Kunstmuseum Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-224089407",
+        "name": "Kunstmuseum Karlsruhe",
+        "latitude": 49.0003577,
+        "longitude": 8.3834933,
+        "address": "Lorenzstraße 27, 76135 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/224089407",
+        "category": "tourism",
+        "type": "museum",
+        "city": "Karlsruhe",
+        "district": "Südweststadt",
+        "locality": "Beiertheimer Feld",
+        "street": "Lorenzstraße",
+        "houseNumber": "27",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-224089407",
+          "name": "Kunstmuseum Karlsruhe",
+          "latitude": 49.0003577,
+          "longitude": 8.3834933,
+          "address": "Lorenzstraße 27, 76135 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/224089407",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Südweststadt",
+          "locality": "Beiertheimer Feld",
+          "street": "Lorenzstraße",
+          "houseNumber": "27",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 6,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Lorenzstraße 27, Städtische Galerie Karlsruhe",
+          "city": "Karlsruhe",
+          "postalCode": "76135",
+          "address": "Lorenzstraße 27, Städtische Galerie Karlsruhe, 76135 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kanguru_tour_mit_baby_in_die_ausstellung-19"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-2e0bc714df2bfb63",
+          "title": "Kinderwerkstatt „Im Feuerwerk der Farben und Formen – Wir gestalten Neujahrsgrüße“",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kinderwerkstatt_im_feuerwerk_der_farben-1"
+        },
+        {
+          "id": "karlsruhe-1634f2cd94935df9",
+          "title": "Führung „Martin Parr. Parrathon“",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-8"
+        },
+        {
+          "id": "karlsruhe-ea0a14fbda750ab3",
+          "title": "Kinderwerkstatt „Mit der Taube auf dem Kopf – Witzige Fotocollagen“",
+          "date": "2027-01-03",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kinderwerkstatt_mit_der_taube_auf_dem-1"
+        },
+        {
+          "id": "karlsruhe-d78626c9ee63d9dd",
+          "title": "Führung „Martin Parr. Parrathon“",
+          "date": "2027-01-03",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-9"
+        }
+      ]
+    },
+    {
       "key": "venue-99f28e8dc10d5541f1ed",
       "location": "Lehrgarten",
       "scope": "woeschbach",
@@ -19930,96 +20020,6 @@
           "title": "Gemeindefest",
           "date": "2027-08-01",
           "url": "https://www.walzbachtal.de/veranstaltung/Gemeindefest-event-appointment5772"
-        }
-      ]
-    },
-    {
-      "key": "venue-8230e6fa2fc4947a2f61",
-      "location": "Kunstmuseum Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-224089407",
-        "name": "Kunstmuseum Karlsruhe",
-        "latitude": 49.0003577,
-        "longitude": 8.3834933,
-        "address": "Lorenzstraße 27, 76135 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/224089407",
-        "category": "tourism",
-        "type": "museum",
-        "city": "Karlsruhe",
-        "district": "Südweststadt",
-        "locality": "Beiertheimer Feld",
-        "street": "Lorenzstraße",
-        "houseNumber": "27",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-224089407",
-          "name": "Kunstmuseum Karlsruhe",
-          "latitude": 49.0003577,
-          "longitude": 8.3834933,
-          "address": "Lorenzstraße 27, 76135 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/224089407",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Südweststadt",
-          "locality": "Beiertheimer Feld",
-          "street": "Lorenzstraße",
-          "houseNumber": "27",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 5,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Lorenzstraße 27, Städtische Galerie Karlsruhe",
-          "city": "Karlsruhe",
-          "postalCode": "76135",
-          "address": "Lorenzstraße 27, Städtische Galerie Karlsruhe, 76135 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kanguru_tour_mit_baby_in_die_ausstellung-19"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-2e0bc714df2bfb63",
-          "title": "Kinderwerkstatt „Im Feuerwerk der Farben und Formen – Wir gestalten Neujahrsgrüße“",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kinderwerkstatt_im_feuerwerk_der_farben-1"
-        },
-        {
-          "id": "karlsruhe-1634f2cd94935df9",
-          "title": "Führung „Martin Parr. Parrathon“",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-8"
-        },
-        {
-          "id": "karlsruhe-ea0a14fbda750ab3",
-          "title": "Kinderwerkstatt „Mit der Taube auf dem Kopf – Witzige Fotocollagen“",
-          "date": "2027-01-03",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/kinderwerkstatt_mit_der_taube_auf_dem-1"
-        },
-        {
-          "id": "karlsruhe-d78626c9ee63d9dd",
-          "title": "Führung „Martin Parr. Parrathon“",
-          "date": "2027-01-03",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/fuhrung_martin_parr_parrathon-9"
         }
       ]
     },
@@ -27515,6 +27515,70 @@
       ]
     },
     {
+      "key": "venue-8d82ceee140fb91c2b76",
+      "location": "Stadtbibliothek Karlsruhe - Zentralbibliothek im Neuen Ständehaus - Buchclub",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-4525034596",
+        "name": "Stadtbibliothek im Neuen Ständehaus",
+        "latitude": 49.0088688,
+        "longitude": 8.4003289,
+        "address": "Ständehausstraße 2, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/4525034596",
+        "category": "amenity",
+        "type": "library",
+        "street": "Ständehausstraße",
+        "houseNumber": "2",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-4525034596",
+          "name": "Stadtbibliothek im Neuen Ständehaus",
+          "latitude": 49.0088688,
+          "longitude": 8.4003289,
+          "address": "Ständehausstraße 2, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4525034596",
+          "category": "amenity",
+          "type": "library",
+          "street": "Ständehausstraße",
+          "houseNumber": "2",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-96592c0699bd1644",
+          "title": "Buchclub „Über den Buchrand hinaus“",
+          "date": "2027-01-05",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/buchclub_uber_den_buchrand_hinaus-2"
+        },
+        {
+          "id": "karlsruhe-89923e6c6dba26b9",
+          "title": "Puzzletreff",
+          "date": "2027-01-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/puzzletreff-8"
+        }
+      ]
+    },
+    {
       "key": "venue-0bb4aa3cc0b31f6d6ecb",
       "location": "Stephanuskirche Stein",
       "scope": null,
@@ -30656,6 +30720,127 @@
           "title": "Museumsfest im Heimatmuseum",
           "date": "2027-09-26",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1118/museumsfest-im-heimatmuseum"
+        }
+      ]
+    },
+    {
+      "key": "venue-81d2389d84b46a5b820f",
+      "location": "Hochschule für Musik, Genuit-Saal",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Bestätigtes Veranstaltungsgebäude; Kartenpunkt gilt für das Gebäude, nicht den einzelnen Saal.",
+      "method": "building",
+      "place": {
+        "id": "osm-way-258679943",
+        "name": "Hochschule für Musik Karlsruhe",
+        "latitude": 49.0045681,
+        "longitude": 8.4265554,
+        "address": "Schlachthausstraße, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/258679943",
+        "category": "amenity",
+        "type": "university",
+        "street": "Schlachthausstraße",
+        "houseNumber": "",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-258679943",
+          "name": "Hochschule für Musik Karlsruhe",
+          "latitude": 49.0045681,
+          "longitude": 8.4265554,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/258679943",
+          "category": "amenity",
+          "type": "university",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-relation-7011483",
+          "name": "Hochschule Karlsruhe",
+          "latitude": 49.0164075,
+          "longitude": 8.3908688,
+          "address": "Moltkestraße 30, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/relation/7011483",
+          "category": "amenity",
+          "type": "school",
+          "city": "Karlsruhe",
+          "district": "Weststadt",
+          "locality": "Weststadt Mittlerer Teil",
+          "street": "Moltkestraße",
+          "houseNumber": "30",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1828938324",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.0036286,
+          "longitude": 8.4278537,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1828938324",
+          "category": "railway",
+          "type": "stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-1828938325",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.003645,
+          "longitude": 8.4268782,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/1828938325",
+          "category": "railway",
+          "type": "stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3111073167",
+          "name": "Schloss Gottesaue/Hochschule für Musik",
+          "latitude": 49.0036387,
+          "longitude": 8.4274462,
+          "address": "Schlachthausstraße, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3111073167",
+          "category": "railway",
+          "type": "tram_stop",
+          "street": "Schlachthausstraße",
+          "houseNumber": "",
+          "score": 0.69,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-797233e7714580e3",
+          "title": "Internationaler Händel-Jugendwettbewerb 2027",
+          "date": "2027-01-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/internationaler_handel_jugendwettbewerb2027n"
         }
       ]
     },
@@ -35447,64 +35632,6 @@
           "title": "Musikhock im Sohl",
           "date": "2027-05-01",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/966/musikhock-im-sohl"
-        }
-      ]
-    },
-    {
-      "key": "venue-8d82ceee140fb91c2b76",
-      "location": "Stadtbibliothek Karlsruhe - Zentralbibliothek im Neuen Ständehaus - Buchclub",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-4525034596",
-        "name": "Stadtbibliothek im Neuen Ständehaus",
-        "latitude": 49.0088688,
-        "longitude": 8.4003289,
-        "address": "Ständehausstraße 2, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/4525034596",
-        "category": "amenity",
-        "type": "library",
-        "street": "Ständehausstraße",
-        "houseNumber": "2",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-4525034596",
-          "name": "Stadtbibliothek im Neuen Ständehaus",
-          "latitude": 49.0088688,
-          "longitude": 8.4003289,
-          "address": "Ständehausstraße 2, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4525034596",
-          "category": "amenity",
-          "type": "library",
-          "street": "Ständehausstraße",
-          "houseNumber": "2",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-96592c0699bd1644",
-          "title": "Buchclub „Über den Buchrand hinaus“",
-          "date": "2027-01-05",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/buchclub_uber_den_buchrand_hinaus-2"
         }
       ]
     },
