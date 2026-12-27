@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:54:59+00:00",
+  "generatedAt": "2026-12-27T10:45:37+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -14,11 +14,11 @@
       "queued": 1,
       "resolved": 297
     },
-    "upcomingEvents": 2373,
+    "upcomingEvents": 2379,
     "eventStatuses": {
-      "resolved": 1543,
+      "resolved": 1550,
       "missing": 161,
-      "review": 653,
+      "review": 652,
       "queued": 1,
       "excluded": 15
     }
@@ -198,12 +198,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-033b1bd33fb3988c",
-          "title": "Furzipups, der Knatterdrache (ab 3 Jahren)",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/furzipups_der_knatterdrache_ab_3_jahren"
-        },
-        {
           "id": "karlsruhe-e4d4e9c71070180d",
           "title": "Furzipups, der Knatterdrache (ab 3 Jahren)",
           "date": "2026-12-27",
@@ -220,6 +214,12 @@
           "title": "Der kleine Eisbär (ab 3)",
           "date": "2026-12-28",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-1"
+        },
+        {
+          "id": "karlsruhe-9c8af1ec4108c463",
+          "title": "Der kleine Eisbär (ab 3)",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-2"
         }
       ]
     },
@@ -3272,139 +3272,6 @@
       ]
     },
     {
-      "key": "venue-38d75247ccd72aff37d5",
-      "location": "Schlossplatz - Karl-Friedrich-Denkmal",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "review",
-      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-node-3770510516",
-          "name": "Schlossplatz",
-          "latitude": 48.9990005,
-          "longitude": 8.4740874,
-          "address": "76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3770510516",
-          "category": "place",
-          "type": "square",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-1234029143",
-          "name": "Schlossplatz",
-          "latitude": 49.0122214,
-          "longitude": 8.40416,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/1234029143",
-          "category": "place",
-          "type": "square",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-159916386",
-          "name": "Schlossplatz",
-          "latitude": 49.0107531,
-          "longitude": 8.4035356,
-          "address": "76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/159916386",
-          "category": "highway",
-          "type": "pedestrian",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-261420058",
-          "name": "Schlossplatz",
-          "latitude": 49.0115648,
-          "longitude": 8.4012131,
-          "address": "76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/261420058",
-          "category": "highway",
-          "type": "secondary",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-90620150",
-          "name": "Großherzog-Karl-Friedrich-Denkmal",
-          "latitude": 49.0109855,
-          "longitude": 8.404103,
-          "address": "Schlossplatz, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/90620150",
-          "category": "tourism",
-          "type": "artwork",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Schlossplatz",
-          "houseNumber": "",
-          "score": 0.783,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 3,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-65086999a72250f1",
-          "title": "Rund um's Karlsruher Schloss - Hofgeschwätz und Gartenkunst",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/rund_ums_karlsruher_schloss_hofgeschwatz-2"
-        },
-        {
-          "id": "karlsruhe-102d819741451544",
-          "title": "Das gibt's doch gar nicht, oder doch?",
-          "date": "2027-01-03",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/das_gibts_doch_gar_nicht_oder_doch-2"
-        },
-        {
-          "id": "karlsruhe-66633a42a43e3924",
-          "title": "Im Namen des Volkes - Karlsruhe hat gesprochen",
-          "date": "2027-01-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/im_namen_des_volkes_karlsruhe_hat_gesprochen-5"
-        }
-      ]
-    },
-    {
       "key": "venue-6819cf8784de0dd2dff9",
       "location": "Sommerfesthalle, Mutschelbach",
       "scope": null,
@@ -5529,6 +5396,133 @@
           "title": "Internationaler U11-Cup",
           "date": "2027-09-11",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12974"
+        }
+      ]
+    },
+    {
+      "key": "venue-38d75247ccd72aff37d5",
+      "location": "Schlossplatz - Karl-Friedrich-Denkmal",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "review",
+      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
+      "method": null,
+      "place": null,
+      "candidates": [
+        {
+          "id": "osm-node-3770510516",
+          "name": "Schlossplatz",
+          "latitude": 48.9990005,
+          "longitude": 8.4740874,
+          "address": "76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3770510516",
+          "category": "place",
+          "type": "square",
+          "city": "Karlsruhe",
+          "district": "Durlach",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-1234029143",
+          "name": "Schlossplatz",
+          "latitude": 49.0122214,
+          "longitude": 8.40416,
+          "address": "Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/1234029143",
+          "category": "place",
+          "type": "square",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-159916386",
+          "name": "Schlossplatz",
+          "latitude": 49.0107531,
+          "longitude": 8.4035356,
+          "address": "76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/159916386",
+          "category": "highway",
+          "type": "pedestrian",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-261420058",
+          "name": "Schlossplatz",
+          "latitude": 49.0115648,
+          "longitude": 8.4012131,
+          "address": "76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/261420058",
+          "category": "highway",
+          "type": "secondary",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-90620150",
+          "name": "Großherzog-Karl-Friedrich-Denkmal",
+          "latitude": 49.0109855,
+          "longitude": 8.404103,
+          "address": "Schlossplatz, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/90620150",
+          "category": "tourism",
+          "type": "artwork",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "Schlossplatz",
+          "houseNumber": "",
+          "score": 0.783,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 2,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-102d819741451544",
+          "title": "Das gibt's doch gar nicht, oder doch?",
+          "date": "2027-01-03",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/das_gibts_doch_gar_nicht_oder_doch-2"
+        },
+        {
+          "id": "karlsruhe-66633a42a43e3924",
+          "title": "Im Namen des Volkes - Karlsruhe hat gesprochen",
+          "date": "2027-01-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/im_namen_des_volkes_karlsruhe_hat_gesprochen-5"
         }
       ]
     },
@@ -14439,12 +14433,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-9694c5047d82f11d",
-          "title": "NEU: Fritz Fliege fliegt ins Weltall",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/neu_fritz_fliege_fliegt_ins_weltall-15"
-        },
-        {
           "id": "karlsruhe-2e39918a5c0d0ee1",
           "title": "Stups, die kleine Sternschnuppe",
           "date": "2026-12-27",
@@ -14461,6 +14449,12 @@
           "title": "Black Marble - Die Erde bei Nacht aus dem All",
           "date": "2026-12-27",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/black_marble_die_erde_bei_nacht_aus_dem_all"
+        },
+        {
+          "id": "karlsruhe-3d47923bc260d8bc",
+          "title": "Zeitreise - Vom Urknall zum Menschen",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/zeitreise_vom_urknall_zum_menschen-106"
         }
       ]
     },
@@ -15773,6 +15767,142 @@
       ]
     },
     {
+      "key": "venue-ccdff0c1206ea48ea121",
+      "location": "Badisches Staatstheater, Großes Haus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-4058925",
+        "name": "Badisches Staatstheater",
+        "latitude": 49.004712,
+        "longitude": 8.406662,
+        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/4058925",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Hermann-Levi-Platz",
+        "houseNumber": "1",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.807,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3605775457",
+          "name": "Tages- & Abokasse Badisches Staatstheater",
+          "latitude": 49.0051947,
+          "longitude": 8.4042783,
+          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3605775457",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Ettlinger-Tor-Platz",
+          "houseNumber": "1a",
+          "score": 0.708,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 15,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-1e6a8f164b2c510e",
+          "title": "Die Comedian Harmonists (Zum 25. Mal)",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_comedian_harmonists_zum_25_mal"
+        },
+        {
+          "id": "karlsruhe-68d400f7a52e2f4c",
+          "title": "Der Zauberer von Oz",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-17"
+        },
+        {
+          "id": "karlsruhe-7cb63aa105f1fcba",
+          "title": "Die tote Stadt",
+          "date": "2026-12-29",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_tote_stadt-1"
+        },
+        {
+          "id": "karlsruhe-3de71549c06901f2",
+          "title": "Hänsel und Gretel",
+          "date": "2026-12-30",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel-1"
+        }
+      ]
+    },
+    {
       "key": "venue-6f24757dc655b7239fe5",
       "location": "Begegnungszentrum Regenbogen",
       "scope": null,
@@ -15830,6 +15960,96 @@
           "title": "Offenes Cafe",
           "date": "2027-02-09",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2925"
+        }
+      ]
+    },
+    {
+      "key": "venue-ca00d1f8165b07393a28",
+      "location": "Das Sandkorn Theater & Mehr",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-node-289245508",
+        "name": "Sandkorn-Theater",
+        "latitude": 49.0099865,
+        "longitude": 8.3841087,
+        "address": "Kaiserallee, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/289245508",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Kaiserallee",
+        "houseNumber": ""
+      },
+      "candidates": [
+        {
+          "id": "osm-node-289245508",
+          "name": "Sandkorn-Theater",
+          "latitude": 49.0099865,
+          "longitude": 8.3841087,
+          "address": "Kaiserallee, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/289245508",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Kaiserallee",
+          "houseNumber": "",
+          "score": 0.93,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-4029945652",
+          "name": "Sandkorn Theater gGmbH",
+          "latitude": 49.010054,
+          "longitude": 8.3845843,
+          "address": "Kaiserallee 11b, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/4029945652",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Kaiserallee",
+          "houseNumber": "11b",
+          "score": 0.745,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 15,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-f852a0d478a1414d",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-27",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-78"
+        },
+        {
+          "id": "karlsruhe-69f557612985e303",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-79"
+        },
+        {
+          "id": "karlsruhe-ff6192cfc8cd9da8",
+          "title": "Disco Queen - Im Fieber der 70er",
+          "date": "2026-12-29",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-80"
+        },
+        {
+          "id": "karlsruhe-35ffcf0135d06fe0",
+          "title": "Love Letters",
+          "date": "2026-12-30",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/love_letters-9"
         }
       ]
     },
@@ -16090,142 +16310,6 @@
       ]
     },
     {
-      "key": "venue-ccdff0c1206ea48ea121",
-      "location": "Badisches Staatstheater, Großes Haus",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-4058925",
-        "name": "Badisches Staatstheater",
-        "latitude": 49.004712,
-        "longitude": 8.406662,
-        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4058925",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Hermann-Levi-Platz",
-        "houseNumber": "1",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.807,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3605775457",
-          "name": "Tages- & Abokasse Badisches Staatstheater",
-          "latitude": 49.0051947,
-          "longitude": 8.4042783,
-          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3605775457",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Ettlinger-Tor-Platz",
-          "houseNumber": "1a",
-          "score": 0.708,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 14,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-1e6a8f164b2c510e",
-          "title": "Die Comedian Harmonists (Zum 25. Mal)",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_comedian_harmonists_zum_25_mal"
-        },
-        {
-          "id": "karlsruhe-68d400f7a52e2f4c",
-          "title": "Der Zauberer von Oz",
-          "date": "2026-12-28",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-17"
-        },
-        {
-          "id": "karlsruhe-7cb63aa105f1fcba",
-          "title": "Die tote Stadt",
-          "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_tote_stadt-1"
-        },
-        {
-          "id": "karlsruhe-3de71549c06901f2",
-          "title": "Hänsel und Gretel",
-          "date": "2026-12-30",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel-1"
-        }
-      ]
-    },
-    {
       "key": "venue-b74313ce24bc73733284",
       "location": "Begegnungsstätte Grötzingen",
       "scope": "groetzingen",
@@ -16332,203 +16416,6 @@
           "title": "23. Grötzinger Fotoausstellung",
           "date": "2026-12-31",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/Programm_Kulturbroschuere_2_HJ_2026_26-0485_Digitalversion.end.pdf#page=1"
-        }
-      ]
-    },
-    {
-      "key": "venue-ca00d1f8165b07393a28",
-      "location": "Das Sandkorn Theater & Mehr",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-node-289245508",
-        "name": "Sandkorn-Theater",
-        "latitude": 49.0099865,
-        "longitude": 8.3841087,
-        "address": "Kaiserallee, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/289245508",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Kaiserallee",
-        "houseNumber": ""
-      },
-      "candidates": [
-        {
-          "id": "osm-node-289245508",
-          "name": "Sandkorn-Theater",
-          "latitude": 49.0099865,
-          "longitude": 8.3841087,
-          "address": "Kaiserallee, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/289245508",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Kaiserallee",
-          "houseNumber": "",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-4029945652",
-          "name": "Sandkorn Theater gGmbH",
-          "latitude": 49.010054,
-          "longitude": 8.3845843,
-          "address": "Kaiserallee 11b, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/4029945652",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Kaiserallee",
-          "houseNumber": "11b",
-          "score": 0.745,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 13,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-f852a0d478a1414d",
-          "title": "Disco Queen - Im Fieber der 70er",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-78"
-        },
-        {
-          "id": "karlsruhe-69f557612985e303",
-          "title": "Disco Queen - Im Fieber der 70er",
-          "date": "2026-12-28",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-79"
-        },
-        {
-          "id": "karlsruhe-ff6192cfc8cd9da8",
-          "title": "Disco Queen - Im Fieber der 70er",
-          "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/disco_queen_im_fieber_der_70er-80"
-        },
-        {
-          "id": "karlsruhe-35ffcf0135d06fe0",
-          "title": "Love Letters",
-          "date": "2026-12-30",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/love_letters-9"
-        }
-      ]
-    },
-    {
-      "key": "venue-ac6922d27c0ddaae0fe4",
-      "location": "Evangelische Kirche Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-150797686",
-        "name": "Evangelische Kirche Grötzingen",
-        "latitude": 49.003271,
-        "longitude": 8.4983825,
-        "address": "Kirchstraße 17, 76229 Karlsruhe-Grötzingen",
-        "url": "https://www.openstreetmap.org/way/150797686",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Kirchstraße",
-        "houseNumber": "17"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-298048732",
-          "name": "Evangelische Kirche",
-          "latitude": 49.1106628,
-          "longitude": 8.5138714,
-          "address": "Stutensee-Spöck",
-          "url": "https://www.openstreetmap.org/way/298048732",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        },
-        {
-          "id": "osm-way-319638926",
-          "name": "Evangelische Kirche",
-          "latitude": 49.0121634,
-          "longitude": 8.6109225,
-          "address": "Weinbrennerstraße 6, 75045 Wössingen",
-          "url": "https://www.openstreetmap.org/way/319638926",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "street": "Weinbrennerstraße",
-          "houseNumber": "6",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        },
-        {
-          "id": "osm-way-98775712",
-          "name": "Evangelische Kirche",
-          "latitude": 48.9651924,
-          "longitude": 8.4771339,
-          "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
-          "url": "https://www.openstreetmap.org/way/98775712",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "street": "Kirchplatz",
-          "houseNumber": "2",
-          "city": "Karlsruhe",
-          "district": "Hohenwettersbach",
-          "score": 1.0,
-          "exact": false,
-          "outsideContext": true
-        }
-      ],
-      "eventCount": 13,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "eki-groetzingen",
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Evangelische Kirche Grötzingen",
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "eki-groetzingen-1101405-2026-12-27-1000",
-          "title": "Singgottesdienst mit gewünschten Liedern",
-          "date": "2026-12-27",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101405-singgottesdienst-mit-gewuenschten-liedern/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101406-2026-12-31-1700",
-          "title": "Andacht zum Jahresschluss mit Einzelsegnung",
-          "date": "2026-12-31",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101406-andacht-zum-jahresschluss-mit-einzelsegnung/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101409-2027-01-03-1000",
-          "title": "Gottesdienst \"Auf dem Weg ins neue Jahr\"",
-          "date": "2027-01-03",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101409-gottesdienst-auf-dem-weg-ins-neue-jahr/?vt=1&cb-id=118282"
-        },
-        {
-          "id": "eki-groetzingen-1101411-2027-01-06-1800",
-          "title": "Taizé-Gottesdienst",
-          "date": "2027-01-06",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101411-taize-gottesdienst/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -16743,6 +16630,113 @@
           "title": "Winterspielplatz",
           "date": "2027-02-26",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12835"
+        }
+      ]
+    },
+    {
+      "key": "venue-ac6922d27c0ddaae0fe4",
+      "location": "Evangelische Kirche Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-150797686",
+        "name": "Evangelische Kirche Grötzingen",
+        "latitude": 49.003271,
+        "longitude": 8.4983825,
+        "address": "Kirchstraße 17, 76229 Karlsruhe-Grötzingen",
+        "url": "https://www.openstreetmap.org/way/150797686",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Kirchstraße",
+        "houseNumber": "17"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-298048732",
+          "name": "Evangelische Kirche",
+          "latitude": 49.1106628,
+          "longitude": 8.5138714,
+          "address": "Stutensee-Spöck",
+          "url": "https://www.openstreetmap.org/way/298048732",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        },
+        {
+          "id": "osm-way-319638926",
+          "name": "Evangelische Kirche",
+          "latitude": 49.0121634,
+          "longitude": 8.6109225,
+          "address": "Weinbrennerstraße 6, 75045 Wössingen",
+          "url": "https://www.openstreetmap.org/way/319638926",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "street": "Weinbrennerstraße",
+          "houseNumber": "6",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        },
+        {
+          "id": "osm-way-98775712",
+          "name": "Evangelische Kirche",
+          "latitude": 48.9651924,
+          "longitude": 8.4771339,
+          "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
+          "url": "https://www.openstreetmap.org/way/98775712",
+          "category": "amenity",
+          "type": "place_of_worship",
+          "street": "Kirchplatz",
+          "houseNumber": "2",
+          "city": "Karlsruhe",
+          "district": "Hohenwettersbach",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        }
+      ],
+      "eventCount": 12,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "eki-groetzingen",
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Evangelische Kirche Grötzingen",
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "eki-groetzingen-1101406-2026-12-31-1700",
+          "title": "Andacht zum Jahresschluss mit Einzelsegnung",
+          "date": "2026-12-31",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101406-andacht-zum-jahresschluss-mit-einzelsegnung/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101409-2027-01-03-1000",
+          "title": "Gottesdienst \"Auf dem Weg ins neue Jahr\"",
+          "date": "2027-01-03",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101409-gottesdienst-auf-dem-weg-ins-neue-jahr/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1101411-2027-01-06-1800",
+          "title": "Taizé-Gottesdienst",
+          "date": "2027-01-06",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101411-taize-gottesdienst/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "groetzingen-jahresprogramm-annual-2027-079",
+          "title": "Musik und Passion",
+          "date": "2027-03-19",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=8"
         }
       ]
     },
@@ -17050,6 +17044,67 @@
       ]
     },
     {
+      "key": "venue-e4daa9604584095f0306",
+      "location": "Jakobskirche, Wolfartsweier",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-103573224",
+        "name": "Evangelische Jakobskirche",
+        "latitude": 48.9755135,
+        "longitude": 8.4517825,
+        "address": "Wettersteinstraße 17, 76228 Karlsruhe-Wolfartsweier",
+        "url": "https://www.openstreetmap.org/way/103573224",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Wettersteinstraße",
+        "houseNumber": "17",
+        "city": "Karlsruhe",
+        "district": "Wolfartsweier"
+      },
+      "candidates": [],
+      "eventCount": 11,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1075407",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-03",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075407-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1108419",
+          "title": "Genussvoll Glauben - Biblisches Whiskytasting",
+          "date": "2027-01-10",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1108419-genussvoll-glauben-biblisches-whiskytasting/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-988951",
+          "title": "Taizégebet",
+          "date": "2027-01-15",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988951-taizegebet/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-988953",
+          "title": "Taizégebet",
+          "date": "2027-01-29",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988953-taizegebet/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
       "key": "venue-a11102c52347b1f3cedb",
       "location": "Ökumenisches Gemeindezentrum Bergwald, Bergwald",
       "scope": null,
@@ -17189,67 +17244,6 @@
           "title": "Ausstellung Steininger-Fitterer",
           "date": "2027-01-31",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=3"
-        }
-      ]
-    },
-    {
-      "key": "venue-e4daa9604584095f0306",
-      "location": "Jakobskirche, Wolfartsweier",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-103573224",
-        "name": "Evangelische Jakobskirche",
-        "latitude": 48.9755135,
-        "longitude": 8.4517825,
-        "address": "Wettersteinstraße 17, 76228 Karlsruhe-Wolfartsweier",
-        "url": "https://www.openstreetmap.org/way/103573224",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Wettersteinstraße",
-        "houseNumber": "17",
-        "city": "Karlsruhe",
-        "district": "Wolfartsweier"
-      },
-      "candidates": [],
-      "eventCount": 10,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1075407",
-          "title": "Gottesdienst mit Abendmahl",
-          "date": "2027-01-03",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075407-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1108419",
-          "title": "Genussvoll Glauben - Biblisches Whiskytasting",
-          "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1108419-genussvoll-glauben-biblisches-whiskytasting/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-988951",
-          "title": "Taizégebet",
-          "date": "2027-01-15",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988951-taizegebet/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-988953",
-          "title": "Taizégebet",
-          "date": "2027-01-29",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988953-taizegebet/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -17618,6 +17612,67 @@
           "title": "Die Wut, die bleibt (Zum vorletzten Mal in dieser Spielzeit)",
           "date": "2027-01-01",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/die_wut_die_bleibt_zum_vorletzten_mal"
+        }
+      ]
+    },
+    {
+      "key": "venue-bab6179984b29f16edd2",
+      "location": "Evang. Kirche Hohenwettersbach, Hohenwettersbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-98775712",
+        "name": "Evangelische Kirche",
+        "latitude": 48.9651924,
+        "longitude": 8.4771339,
+        "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
+        "url": "https://www.openstreetmap.org/way/98775712",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Kirchplatz",
+        "houseNumber": "2",
+        "city": "Karlsruhe",
+        "district": "Hohenwettersbach"
+      },
+      "candidates": [],
+      "eventCount": 9,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1137586",
+          "title": "Gottesdienst",
+          "date": "2027-01-10",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1137586-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075515",
+          "title": "Gottesdienst",
+          "date": "2027-01-24",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075515-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075559",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-31",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075559-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1093908",
+          "title": "Seniorennachmittag 65+ Hohenwettersbach-Bergwald",
+          "date": "2027-02-02",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1093908-seniorennachmittag-65-hohenwettersbach-bergwald/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -18207,26 +18262,26 @@
       ]
     },
     {
-      "key": "venue-bab6179984b29f16edd2",
-      "location": "Evang. Kirche Hohenwettersbach, Hohenwettersbach",
+      "key": "venue-a7d21209299b1a797126",
+      "location": "Evang. Kirche Grünwettersbach, Grünwettersbach",
       "scope": null,
       "scopeLabel": "Ortskontext offen",
       "status": "resolved",
       "reason": "Einmalig bestätigte Zuordnung.",
       "method": "reviewed",
       "place": {
-        "id": "osm-way-98775712",
-        "name": "Evangelische Kirche",
-        "latitude": 48.9651924,
-        "longitude": 8.4771339,
-        "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
-        "url": "https://www.openstreetmap.org/way/98775712",
+        "id": "osm-way-98319058",
+        "name": "Evangelische Kirche Grünwettersbach",
+        "latitude": 48.9585204,
+        "longitude": 8.4656313,
+        "address": "Am Steinhäusle 10, 76228 Karlsruhe-Grünwettersbach",
+        "url": "https://www.openstreetmap.org/way/98319058",
         "category": "amenity",
         "type": "place_of_worship",
-        "street": "Kirchplatz",
-        "houseNumber": "2",
+        "street": "Am Steinhäusle",
+        "houseNumber": "10",
         "city": "Karlsruhe",
-        "district": "Hohenwettersbach"
+        "district": "Grünwettersbach"
       },
       "candidates": [],
       "eventCount": 8,
@@ -18242,28 +18297,28 @@
       ],
       "examples": [
         {
-          "id": "bergdoerfer-1137586",
+          "id": "bergdoerfer-1075451",
+          "title": "Taufgottesdienst",
+          "date": "2027-01-09",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075451-taufgottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075427",
           "title": "Gottesdienst",
           "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1137586-gottesdienst/?vt=1&cb-id=193413"
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075427-gottesdienst/?vt=1&cb-id=193413"
         },
         {
-          "id": "bergdoerfer-1075515",
+          "id": "bergdoerfer-1090232",
+          "title": "Ökumenische Bibelwoche",
+          "date": "2027-01-26",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1090232-oekumenische-bibelwoche/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075583",
           "title": "Gottesdienst",
-          "date": "2027-01-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075515-gottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075559",
-          "title": "Gottesdienst mit Abendmahl",
           "date": "2027-01-31",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075559-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1093908",
-          "title": "Seniorennachmittag 65+ Hohenwettersbach-Bergwald",
-          "date": "2027-02-02",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1093908-seniorennachmittag-65-hohenwettersbach-bergwald/?vt=1&cb-id=193413"
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075583-gottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -18522,29 +18577,29 @@
       ]
     },
     {
-      "key": "venue-a7d21209299b1a797126",
-      "location": "Evang. Kirche Grünwettersbach, Grünwettersbach",
+      "key": "venue-c1425733d9e93a55d45a",
+      "location": "Waldenserkirche, Palmbach",
       "scope": null,
       "scopeLabel": "Ortskontext offen",
       "status": "resolved",
       "reason": "Einmalig bestätigte Zuordnung.",
       "method": "reviewed",
       "place": {
-        "id": "osm-way-98319058",
-        "name": "Evangelische Kirche Grünwettersbach",
-        "latitude": 48.9585204,
-        "longitude": 8.4656313,
-        "address": "Am Steinhäusle 10, 76228 Karlsruhe-Grünwettersbach",
-        "url": "https://www.openstreetmap.org/way/98319058",
+        "id": "osm-way-100292905",
+        "name": "Waldenserkirche",
+        "latitude": 48.9458719,
+        "longitude": 8.4819152,
+        "address": "Talstraße 43a, 76228 Karlsruhe-Palmbach",
+        "url": "https://www.openstreetmap.org/way/100292905",
         "category": "amenity",
         "type": "place_of_worship",
-        "street": "Am Steinhäusle",
-        "houseNumber": "10",
+        "street": "Talstraße",
+        "houseNumber": "43a",
         "city": "Karlsruhe",
-        "district": "Grünwettersbach"
+        "district": "Palmbach"
       },
       "candidates": [],
-      "eventCount": 7,
+      "eventCount": 8,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -18557,28 +18612,28 @@
       ],
       "examples": [
         {
-          "id": "bergdoerfer-1075451",
-          "title": "Taufgottesdienst",
-          "date": "2027-01-09",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075451-taufgottesdienst/?vt=1&cb-id=193413"
+          "id": "bergdoerfer-1081063",
+          "title": "Abendgottesdienst",
+          "date": "2026-12-27",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1081063-abendgottesdienst/?vt=1&cb-id=193413"
         },
         {
-          "id": "bergdoerfer-1075427",
-          "title": "Gottesdienst",
-          "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075427-gottesdienst/?vt=1&cb-id=193413"
+          "id": "bergdoerfer-910932",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2026-12-31",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910932-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
         },
         {
-          "id": "bergdoerfer-1090232",
-          "title": "Ökumenische Bibelwoche",
-          "date": "2027-01-26",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1090232-oekumenische-bibelwoche/?vt=1&cb-id=193413"
+          "id": "bergdoerfer-1075485",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-17",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075485-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
         },
         {
-          "id": "bergdoerfer-1075583",
-          "title": "Gottesdienst",
+          "id": "bergdoerfer-1075573",
+          "title": "Abendgottesdienst",
           "date": "2027-01-31",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075583-gottesdienst/?vt=1&cb-id=193413"
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075573-abendgottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -19063,67 +19118,6 @@
           "title": "Konzert Kinder und Erwachsene",
           "date": "2027-10-23",
           "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13017"
-        }
-      ]
-    },
-    {
-      "key": "venue-c1425733d9e93a55d45a",
-      "location": "Waldenserkirche, Palmbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-100292905",
-        "name": "Waldenserkirche",
-        "latitude": 48.9458719,
-        "longitude": 8.4819152,
-        "address": "Talstraße 43a, 76228 Karlsruhe-Palmbach",
-        "url": "https://www.openstreetmap.org/way/100292905",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Talstraße",
-        "houseNumber": "43a",
-        "city": "Karlsruhe",
-        "district": "Palmbach"
-      },
-      "candidates": [],
-      "eventCount": 7,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1081063",
-          "title": "Abendgottesdienst",
-          "date": "2026-12-27",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1081063-abendgottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-910932",
-          "title": "Gottesdienst mit Abendmahl",
-          "date": "2026-12-31",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910932-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075485",
-          "title": "Gottesdienst mit Abendmahl",
-          "date": "2027-01-17",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075485-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075573",
-          "title": "Abendgottesdienst",
-          "date": "2027-01-31",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075573-abendgottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -20424,6 +20418,132 @@
           "title": "Walzbachtaler Weihnachtsmarkt 2027 - Rund um den Speyerer Hof",
           "date": "2027-11-27",
           "url": "https://www.walzbachtal.de/veranstaltung/Walzbachtaler-Weihnachtsmarkt-2027-Rund-um-den-Speyerer-Hof-event-appointment6136"
+        }
+      ]
+    },
+    {
+      "key": "venue-a881ffcee73f90200662",
+      "location": "Staatliches Museum für Naturkunde Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-way-431433884",
+        "name": "Staatliches Museum für Naturkunde",
+        "latitude": 49.0069855,
+        "longitude": 8.400144,
+        "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/431433884",
+        "category": "tourism",
+        "type": "museum",
+        "city": "Karlsruhe",
+        "district": "Innenstadt-West",
+        "locality": "Innenstadt-West Östlicher Teil",
+        "street": "Erbprinzenstraße",
+        "houseNumber": "13",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-431433884",
+          "name": "Staatliches Museum für Naturkunde",
+          "latitude": 49.0069855,
+          "longitude": 8.400144,
+          "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/431433884",
+          "category": "tourism",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "Erbprinzenstraße",
+          "houseNumber": "13",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-8022619493",
+          "name": "Bibliothek des Staatlichen Museums für Naturkunde Karlsruhe",
+          "latitude": 49.0069553,
+          "longitude": 8.3995595,
+          "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/8022619493",
+          "category": "amenity",
+          "type": "library",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "Erbprinzenstraße",
+          "houseNumber": "13",
+          "score": 0.78,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-4058954",
+          "name": "Erbprinzenstraße 13",
+          "latitude": 49.0070646,
+          "longitude": 8.4002293,
+          "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058954",
+          "category": "building",
+          "type": "museum",
+          "city": "Karlsruhe",
+          "district": "Innenstadt-West",
+          "locality": "Innenstadt-West Östlicher Teil",
+          "street": "Erbprinzenstraße",
+          "houseNumber": "13",
+          "score": 0.264,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 5,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Erbprinzenstraße 13",
+          "city": "Karlsruhe",
+          "postalCode": "76133",
+          "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/workshop_6_7_jahre_spuren_der_urmenschen-1"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-35c1500ce4435857",
+          "title": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+          "date": "2027-01-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience"
+        },
+        {
+          "id": "karlsruhe-b78b58a8f6d6d15e",
+          "title": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+          "date": "2027-01-06",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-7"
+        },
+        {
+          "id": "karlsruhe-f883276f99ec2cb4",
+          "title": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+          "date": "2027-01-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-8"
+        },
+        {
+          "id": "karlsruhe-34a4c8255c3b5d4e",
+          "title": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
+          "date": "2027-01-09",
+          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-9"
         }
       ]
     },
@@ -22199,132 +22319,6 @@
           "title": "Wein- und Straßenfest",
           "date": "2027-07-18",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1042/wein-und-strassenfest"
-        }
-      ]
-    },
-    {
-      "key": "venue-a881ffcee73f90200662",
-      "location": "Staatliches Museum für Naturkunde Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-way-431433884",
-        "name": "Staatliches Museum für Naturkunde",
-        "latitude": 49.0069855,
-        "longitude": 8.400144,
-        "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/431433884",
-        "category": "tourism",
-        "type": "museum",
-        "city": "Karlsruhe",
-        "district": "Innenstadt-West",
-        "locality": "Innenstadt-West Östlicher Teil",
-        "street": "Erbprinzenstraße",
-        "houseNumber": "13",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-431433884",
-          "name": "Staatliches Museum für Naturkunde",
-          "latitude": 49.0069855,
-          "longitude": 8.400144,
-          "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/431433884",
-          "category": "tourism",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Erbprinzenstraße",
-          "houseNumber": "13",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-8022619493",
-          "name": "Bibliothek des Staatlichen Museums für Naturkunde Karlsruhe",
-          "latitude": 49.0069553,
-          "longitude": 8.3995595,
-          "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/8022619493",
-          "category": "amenity",
-          "type": "library",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Erbprinzenstraße",
-          "houseNumber": "13",
-          "score": 0.78,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-4058954",
-          "name": "Erbprinzenstraße 13",
-          "latitude": 49.0070646,
-          "longitude": 8.4002293,
-          "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058954",
-          "category": "building",
-          "type": "museum",
-          "city": "Karlsruhe",
-          "district": "Innenstadt-West",
-          "locality": "Innenstadt-West Östlicher Teil",
-          "street": "Erbprinzenstraße",
-          "houseNumber": "13",
-          "score": 0.264,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 4,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Erbprinzenstraße 13",
-          "city": "Karlsruhe",
-          "postalCode": "76133",
-          "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/workshop_6_7_jahre_spuren_der_urmenschen-1"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-35c1500ce4435857",
-          "title": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
-          "date": "2027-01-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience"
-        },
-        {
-          "id": "karlsruhe-b78b58a8f6d6d15e",
-          "title": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
-          "date": "2027-01-06",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-7"
-        },
-        {
-          "id": "karlsruhe-f883276f99ec2cb4",
-          "title": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
-          "date": "2027-01-09",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-8"
-        },
-        {
-          "id": "karlsruhe-34a4c8255c3b5d4e",
-          "title": "Karneval der Tiere - Eine XR-Experience über das Verschwinden",
-          "date": "2027-01-09",
-          "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/karneval_der_tiere_eine_xr_experience-9"
         }
       ]
     },
