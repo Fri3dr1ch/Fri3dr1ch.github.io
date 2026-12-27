@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T10:45:37+00:00",
+  "generatedAt": "2026-12-27T13:27:53+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
   },
   "stats": {
-    "venues": 613,
+    "venues": 614,
     "venueStatuses": {
       "missing": 13,
       "review": 296,
       "excluded": 6,
       "queued": 1,
-      "resolved": 297
+      "resolved": 298
     },
-    "upcomingEvents": 2379,
+    "upcomingEvents": 2380,
     "eventStatuses": {
-      "resolved": 1550,
+      "resolved": 1551,
       "missing": 161,
       "review": 652,
       "queued": 1,
@@ -198,12 +198,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-e4d4e9c71070180d",
-          "title": "Furzipups, der Knatterdrache (ab 3 Jahren)",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/furzipups_der_knatterdrache_ab_3_jahren-1"
-        },
-        {
           "id": "karlsruhe-9ea9a982bbd82bcc",
           "title": "Was man von hier aus sehen kann",
           "date": "2026-12-27",
@@ -220,6 +214,12 @@
           "title": "Der kleine Eisbär (ab 3)",
           "date": "2026-12-28",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-2"
+        },
+        {
+          "id": "karlsruhe-130a3e4cb33a5fe0",
+          "title": "Adams Äpfel",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/adams_apfel-4"
         }
       ]
     },
@@ -14433,12 +14433,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-2e39918a5c0d0ee1",
-          "title": "Stups, die kleine Sternschnuppe",
-          "date": "2026-12-27",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/stups_die_kleine_sternschnuppe-68"
-        },
-        {
           "id": "karlsruhe-e7d099162ec5cfda",
           "title": "Zeitreise - Vom Urknall zum Menschen",
           "date": "2026-12-27",
@@ -14455,6 +14449,12 @@
           "title": "Zeitreise - Vom Urknall zum Menschen",
           "date": "2026-12-28",
           "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/zeitreise_vom_urknall_zum_menschen-106"
+        },
+        {
+          "id": "karlsruhe-211db83ab179ebb1",
+          "title": "Polaris & das Rätsel der Polarnacht",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-2"
         }
       ]
     },
@@ -28458,6 +28458,96 @@
           "title": "Osterkonzert",
           "date": "2027-03-28",
           "url": "https://www.walzbachtal.de/veranstaltung/Osterkonzert-event-appointment6129"
+        }
+      ]
+    },
+    {
+      "key": "venue-8b302084bc8e689a1d22",
+      "location": "Bürgerzentrum Südwerk Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-4050982",
+        "name": "Bürgerzentrum Südstadt",
+        "latitude": 49.0027915,
+        "longitude": 8.4139281,
+        "address": "Henriette-Obermüller-Straße 10, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/4050982",
+        "category": "amenity",
+        "type": "community_centre",
+        "street": "Henriette-Obermüller-Straße",
+        "houseNumber": "10"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4050982",
+          "name": "Bürgerzentrum Südstadt",
+          "latitude": 49.0027915,
+          "longitude": 8.4139281,
+          "address": "Henriette-Obermüller-Straße 10, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4050982",
+          "category": "amenity",
+          "type": "community_centre",
+          "street": "Henriette-Obermüller-Straße",
+          "houseNumber": "10",
+          "score": 0.791,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-777277359",
+          "name": "Bürgerzentrum Mühlburg",
+          "latitude": 49.0099393,
+          "longitude": 8.3604239,
+          "address": "Weinbrennerstraße 79a, 76185 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/777277359",
+          "category": "amenity",
+          "type": "community_centre",
+          "city": "Karlsruhe",
+          "district": "Mühlburg",
+          "locality": "Mühlburger Feld",
+          "street": "Weinbrennerstraße",
+          "houseNumber": "79a",
+          "score": 0.744,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-12486337679",
+          "name": "Bürgerzentrum Daxlanden",
+          "latitude": 49.0047899,
+          "longitude": 8.3232832,
+          "address": "Waidweg, 76189 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12486337679",
+          "category": "amenity",
+          "type": "community_centre",
+          "street": "Waidweg",
+          "houseNumber": "",
+          "score": 0.727,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-7c5bc9c308841b35",
+          "title": "Marionettentheater: PIPPI LANGSTRUMPF IN DER VILLA KUNTERBUNT",
+          "date": "2027-01-10",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/marionettentheater_pippi_langstrumpf-3"
         }
       ]
     },
