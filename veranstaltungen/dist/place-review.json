@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T06:47:34+00:00",
+  "generatedAt": "2026-12-28T12:33:19+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -9,15 +9,15 @@
     "venues": 613,
     "venueStatuses": {
       "missing": 13,
-      "review": 295,
+      "review": 294,
       "excluded": 6,
-      "resolved": 299
+      "resolved": 300
     },
-    "upcomingEvents": 2373,
+    "upcomingEvents": 2398,
     "eventStatuses": {
-      "resolved": 1548,
-      "missing": 160,
-      "review": 650,
+      "resolved": 1561,
+      "missing": 174,
+      "review": 648,
       "excluded": 15
     }
   },
@@ -223,7 +223,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 31,
+      "eventCount": 30,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -244,12 +244,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-3f92d3adb4fa30e2",
-          "title": "Der kleine Eisbär (ab 3)",
-          "date": "2026-12-28",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_eisbar_ab3n-1"
-        },
-        {
           "id": "karlsruhe-9c8af1ec4108c463",
           "title": "Der kleine Eisbär (ab 3)",
           "date": "2026-12-28",
@@ -266,6 +260,60 @@
           "title": "Peter und der Wolf (ab 4 Jahren)",
           "date": "2026-12-29",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/peter_und_der_wolf_ab_4_jahren"
+        },
+        {
+          "id": "karlsruhe-0c5dd871613c5dee",
+          "title": "Peter und der Wolf (ab 4 Jahren)",
+          "date": "2026-12-29",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/peter_und_der_wolf_ab_4_jahren-1"
+        }
+      ]
+    },
+    {
+      "key": "venue-33272c81e316f845c40e",
+      "location": "",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "missing",
+      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 23,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsbad"
+      ],
+      "sources": [
+        "Gemeinde Karlsbad"
+      ],
+      "examples": [
+        {
+          "id": "karlsbad-47e221d8-e573-331d-a03e-63c2fabc9c57",
+          "title": "Wanderung: Engelweg Keltern",
+          "date": "2027-01-10",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13244"
+        },
+        {
+          "id": "karlsbad-a5be4c6c-c374-314d-b5e6-c1c265079a0f",
+          "title": "Wanderung: Bocksbachtal Runde",
+          "date": "2027-03-14",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13246"
+        },
+        {
+          "id": "karlsbad-cebf1e47-423b-359c-a894-feaf10089540",
+          "title": "Vortrag \\\"Pflege zu Hause - was sich mit der Pflegereform für Sie ändert\\\"",
+          "date": "2027-03-19",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12861"
+        },
+        {
+          "id": "karlsbad-2253b9e0-8d12-33db-b2f5-c06f83055d2e",
+          "title": "Busausflug nach Straßburg mit Besuch des europ. Parlaments",
+          "date": "2027-04-03",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12874"
         }
       ]
     },
@@ -964,54 +1012,6 @@
           "title": "Badischer Verbandspokal Damen und Erwachsene",
           "date": "2027-04-04",
           "url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2970"
-        }
-      ]
-    },
-    {
-      "key": "venue-33272c81e316f845c40e",
-      "location": "",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "missing",
-      "reason": "Die Quelle nennt keinen Veranstaltungsort. Keine Zuordnung aus dem Herausgeber ableiten.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 9,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsbad"
-      ],
-      "sources": [
-        "Gemeinde Karlsbad"
-      ],
-      "examples": [
-        {
-          "id": "karlsbad-cebf1e47-423b-359c-a894-feaf10089540",
-          "title": "Vortrag \\\"Pflege zu Hause - was sich mit der Pflegereform für Sie ändert\\\"",
-          "date": "2027-03-19",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12861"
-        },
-        {
-          "id": "karlsbad-2253b9e0-8d12-33db-b2f5-c06f83055d2e",
-          "title": "Busausflug nach Straßburg mit Besuch des europ. Parlaments",
-          "date": "2027-04-03",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12874"
-        },
-        {
-          "id": "karlsbad-2c53ea18-ebd6-36dd-bc14-d3d9b1e11cdb",
-          "title": "Frühlingsfest",
-          "date": "2027-04-11",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12883"
-        },
-        {
-          "id": "karlsbad-daf2a5af-d1cd-3ea6-a55e-cfd4a71f7f7f",
-          "title": "Vortrag \\\"Künstliche Intelligenz im Alltag: Chancen, Nutzen und kritische Grenzen\\\"",
-          "date": "2027-04-23",
-          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=12890"
         }
       ]
     },
@@ -11563,55 +11563,6 @@
       ]
     },
     {
-      "key": "venue-055489518527f393eb35",
-      "location": "Schranke neben der Pforte des Bundesverfassungsgerichts",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "review",
-      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-way-1252366805",
-          "name": "Die Autobahn GmbH des Bundes, Autobahnmeisterei Karlsruhe-Durlach",
-          "latitude": 49.0050838,
-          "longitude": 8.4568477,
-          "address": "Alte Karlsruher Straße 40, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/1252366805",
-          "category": "building",
-          "type": "office",
-          "city": "Karlsruhe",
-          "district": "Durlach",
-          "locality": "Untermühlsiedlung",
-          "street": "Alte Karlsruher Straße",
-          "houseNumber": "40",
-          "score": 0.385,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-38f73f140664432a",
-          "title": "Gentlemenräuber, Geiselgangster, Glatteisspion - Verbrechen in Karlsruhe",
-          "date": "2026-12-28",
-          "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/gentlemenrauber_geiselgangster_glatteisspion-3"
-        }
-      ]
-    },
-    {
       "key": "venue-bda0caeb06b550fcf621",
       "location": "Schulküche Berghausen",
       "scope": "berghausen",
@@ -15380,6 +15331,142 @@
       ]
     },
     {
+      "key": "venue-ccdff0c1206ea48ea121",
+      "location": "Badisches Staatstheater, Großes Haus",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-4058925",
+        "name": "Badisches Staatstheater",
+        "latitude": 49.004712,
+        "longitude": 8.406662,
+        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+        "url": "https://www.openstreetmap.org/way/4058925",
+        "category": "amenity",
+        "type": "theatre",
+        "street": "Hermann-Levi-Platz",
+        "houseNumber": "1",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-way-4058925",
+          "name": "Badisches Staatstheater",
+          "latitude": 49.004712,
+          "longitude": 8.406662,
+          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/4058925",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Hermann-Levi-Platz",
+          "houseNumber": "1",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3761433995",
+          "name": "Badisches Staatstheater - Ergotti",
+          "latitude": 49.0038133,
+          "longitude": 8.4056186,
+          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3761433995",
+          "category": "amenity",
+          "type": "theatre",
+          "street": "Wilhelmstraße",
+          "houseNumber": "1",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119619142",
+          "name": "Badisches Staatstheater - Magazin",
+          "latitude": 48.9941316,
+          "longitude": 8.4396203,
+          "address": "Wachhausstraße 22, 76227 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119619142",
+          "category": "building",
+          "type": "commercial",
+          "street": "Wachhausstraße",
+          "houseNumber": "22",
+          "score": 0.852,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-7682318266",
+          "name": "Probebühne Badisches Staatstheater",
+          "latitude": 49.0018985,
+          "longitude": 8.400047,
+          "address": "Festplatz, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/7682318266",
+          "category": "amenity",
+          "type": "stage",
+          "street": "Festplatz",
+          "houseNumber": "",
+          "score": 0.807,
+          "exact": false,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-node-3605775457",
+          "name": "Tages- & Abokasse Badisches Staatstheater",
+          "latitude": 49.0051947,
+          "longitude": 8.4042783,
+          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/3605775457",
+          "category": "shop",
+          "type": "ticket",
+          "street": "Ettlinger-Tor-Platz",
+          "houseNumber": "1a",
+          "score": 0.708,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 17,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-68d400f7a52e2f4c",
+          "title": "Der Zauberer von Oz",
+          "date": "2026-12-28",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-17"
+        },
+        {
+          "id": "karlsruhe-7cb63aa105f1fcba",
+          "title": "Die tote Stadt",
+          "date": "2026-12-29",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_tote_stadt-1"
+        },
+        {
+          "id": "karlsruhe-3de71549c06901f2",
+          "title": "Hänsel und Gretel",
+          "date": "2026-12-30",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel-1"
+        },
+        {
+          "id": "karlsruhe-14025106630fbe6b",
+          "title": "Sunset Boulevard",
+          "date": "2026-12-31",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/sunset_boulevard-6"
+        }
+      ]
+    },
+    {
       "key": "venue-1c355d1e8fe5c8533a2a",
       "location": "Christuskapelle, Mühlstraße 9, Grötzingen",
       "scope": "groetzingen",
@@ -15648,142 +15735,6 @@
           "title": "DRK-Blutspendeaktion",
           "date": "2027-07-05",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=14"
-        }
-      ]
-    },
-    {
-      "key": "venue-ccdff0c1206ea48ea121",
-      "location": "Badisches Staatstheater, Großes Haus",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-4058925",
-        "name": "Badisches Staatstheater",
-        "latitude": 49.004712,
-        "longitude": 8.406662,
-        "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-        "url": "https://www.openstreetmap.org/way/4058925",
-        "category": "amenity",
-        "type": "theatre",
-        "street": "Hermann-Levi-Platz",
-        "houseNumber": "1",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-way-4058925",
-          "name": "Badisches Staatstheater",
-          "latitude": 49.004712,
-          "longitude": 8.406662,
-          "address": "Hermann-Levi-Platz 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/4058925",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Hermann-Levi-Platz",
-          "houseNumber": "1",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3761433995",
-          "name": "Badisches Staatstheater - Ergotti",
-          "latitude": 49.0038133,
-          "longitude": 8.4056186,
-          "address": "Wilhelmstraße 1, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3761433995",
-          "category": "amenity",
-          "type": "theatre",
-          "street": "Wilhelmstraße",
-          "houseNumber": "1",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119619142",
-          "name": "Badisches Staatstheater - Magazin",
-          "latitude": 48.9941316,
-          "longitude": 8.4396203,
-          "address": "Wachhausstraße 22, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119619142",
-          "category": "building",
-          "type": "commercial",
-          "street": "Wachhausstraße",
-          "houseNumber": "22",
-          "score": 0.852,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-7682318266",
-          "name": "Probebühne Badisches Staatstheater",
-          "latitude": 49.0018985,
-          "longitude": 8.400047,
-          "address": "Festplatz, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/7682318266",
-          "category": "amenity",
-          "type": "stage",
-          "street": "Festplatz",
-          "houseNumber": "",
-          "score": 0.807,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-3605775457",
-          "name": "Tages- & Abokasse Badisches Staatstheater",
-          "latitude": 49.0051947,
-          "longitude": 8.4042783,
-          "address": "Ettlinger-Tor-Platz 1a, 76137 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/3605775457",
-          "category": "shop",
-          "type": "ticket",
-          "street": "Ettlinger-Tor-Platz",
-          "houseNumber": "1a",
-          "score": 0.708,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 15,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-68d400f7a52e2f4c",
-          "title": "Der Zauberer von Oz",
-          "date": "2026-12-28",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/der_zauberer_von_oz-17"
-        },
-        {
-          "id": "karlsruhe-7cb63aa105f1fcba",
-          "title": "Die tote Stadt",
-          "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/die_tote_stadt-1"
-        },
-        {
-          "id": "karlsruhe-3de71549c06901f2",
-          "title": "Hänsel und Gretel",
-          "date": "2026-12-30",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/hansel_und_gretel-1"
-        },
-        {
-          "id": "karlsruhe-14025106630fbe6b",
-          "title": "Sunset Boulevard",
-          "date": "2026-12-31",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/sunset_boulevard-6"
         }
       ]
     },
@@ -16986,6 +16937,66 @@
           "title": "Taizégebet",
           "date": "2027-01-29",
           "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988953-taizegebet/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
+      "key": "venue-a2395784604302990249",
+      "location": "Lohwäldle Ittersbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-180311620",
+        "name": "Vereinsheim am Lohwäldle",
+        "latitude": 48.8709745,
+        "longitude": 8.518153,
+        "address": "Lohwäldle, 76307 Karlsbad-Ittersbach",
+        "url": "https://www.openstreetmap.org/way/180311620",
+        "category": "amenity",
+        "type": "community_centre",
+        "street": "Lohwäldle",
+        "city": "Karlsbad",
+        "district": "Ittersbach"
+      },
+      "candidates": [],
+      "eventCount": 11,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsbad"
+      ],
+      "sources": [
+        "Gemeinde Karlsbad"
+      ],
+      "examples": [
+        {
+          "id": "karlsbad-b2d7bfce-afed-3930-af78-83e7e783f667",
+          "title": "Spieleabend im Lohwäldle",
+          "date": "2027-01-25",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13247"
+        },
+        {
+          "id": "karlsbad-15208020-703d-3579-9a97-352899bc3bed",
+          "title": "Spieleabend im Lohwäldle",
+          "date": "2027-02-22",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13248"
+        },
+        {
+          "id": "karlsbad-e23910f9-71b2-394e-ae52-6365999f8bd9",
+          "title": "Spieleabend im Lohwäldle",
+          "date": "2027-03-29",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13249"
+        },
+        {
+          "id": "karlsbad-d31e6a9f-86da-3e7f-a195-8967398ef25d",
+          "title": "Spieleabend im Lohwäldle",
+          "date": "2027-04-26",
+          "url": "https://www.karlsbad.de/eventcalendar?calendar=1&action=view_event&event_id=13252"
         }
       ]
     },
