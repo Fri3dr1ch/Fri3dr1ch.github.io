@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T19:38:59+00:00",
+  "generatedAt": "2026-12-30T21:42:32+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -13,16 +13,16 @@
       "excluded": 6,
       "resolved": 305
     },
-    "upcomingEvents": 2389,
+    "upcomingEvents": 2392,
     "eventStatuses": {
-      "resolved": 1564,
+      "resolved": 1567,
       "missing": 172,
       "review": 638,
       "excluded": 15
     }
   },
   "lookup": {
-    "requested": 1,
+    "requested": 0,
     "failures": []
   },
   "rows": [
@@ -14289,114 +14289,6 @@
       ]
     },
     {
-      "key": "venue-2b0c0373c265a66eb63a",
-      "location": "PLANET KA Planetarium Karlsruhe",
-      "scope": "karlsruhe",
-      "scopeLabel": "Karlsruhe und Umgebung",
-      "status": "resolved",
-      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
-      "method": "automatic",
-      "place": {
-        "id": "osm-node-12813379988",
-        "name": "PLANET KA",
-        "latitude": 49.0039247,
-        "longitude": 8.4304598,
-        "address": "Alter Schlachthof 4, 76131 Karlsruhe",
-        "url": "https://www.openstreetmap.org/node/12813379988",
-        "category": "amenity",
-        "type": "planetarium",
-        "city": "Karlsruhe",
-        "district": "Oststadt",
-        "locality": "Oststadt Südlicher Teil",
-        "street": "Alter Schlachthof",
-        "houseNumber": "4",
-        "outsideContext": false
-      },
-      "candidates": [
-        {
-          "id": "osm-node-12813379988",
-          "name": "PLANET KA",
-          "latitude": 49.0039247,
-          "longitude": 8.4304598,
-          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/12813379988",
-          "category": "amenity",
-          "type": "planetarium",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Oststadt Südlicher Teil",
-          "street": "Alter Schlachthof",
-          "houseNumber": "4",
-          "score": 1.0,
-          "exact": true,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-119746318",
-          "name": "Alter Schlachthof 4",
-          "latitude": 49.0039151,
-          "longitude": 8.4304661,
-          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/119746318",
-          "category": "building",
-          "type": "industrial",
-          "city": "Karlsruhe",
-          "district": "Oststadt",
-          "locality": "Oststadt Südlicher Teil",
-          "street": "Alter Schlachthof",
-          "houseNumber": "4",
-          "score": 0.286,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 48,
-      "reviewNote": "",
-      "sourceAddresses": [
-        {
-          "street": "Alter Schlachthof 4",
-          "city": "Karlsruhe",
-          "postalCode": "76131",
-          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
-          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/cosmic_flow_yoga_unter_sternen-5"
-        }
-      ],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "karlsruhe"
-      ],
-      "sources": [
-        "Stadt Karlsruhe"
-      ],
-      "examples": [
-        {
-          "id": "karlsruhe-4da2dc66bc649291",
-          "title": "Polaris & das Rätsel der Polarnacht",
-          "date": "2026-12-31",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/polaris_das_ratsel_der_polarnacht-5"
-        },
-        {
-          "id": "karlsruhe-305cb084d8ab4acf",
-          "title": "3-2-1 Liftoff!",
-          "date": "2026-12-31",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/3_2_1_liftoff-15"
-        },
-        {
-          "id": "karlsruhe-a0a820219087537f",
-          "title": "Zeitreise - Vom Urknall zum Menschen",
-          "date": "2026-12-31",
-          "url": "https://kalender.karlsruhe.de/db/termine/literatur/zeitreise_vom_urknall_zum_menschen-108"
-        },
-        {
-          "id": "karlsruhe-92584a4736bb18da",
-          "title": "Aurora - Wunder des Nordlichts",
-          "date": "2026-12-31",
-          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-137"
-        }
-      ]
-    },
-    {
       "key": "venue-310ab22f33af1f3663a7",
       "location": "Pfinztalblick",
       "scope": "soellingen",
@@ -14551,6 +14443,114 @@
           "title": "Trauercafé im Bürgertreff Jöhlingen",
           "date": "2027-01-31",
           "url": "https://www.walzbachtal.de/veranstaltung/Trauercafe-im-Buergertreff-Joehlingen-event-appointment6004"
+        }
+      ]
+    },
+    {
+      "key": "venue-2b0c0373c265a66eb63a",
+      "location": "PLANET KA Planetarium Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Eindeutiger Name bzw. vollständige Adresse im passenden Ortskontext.",
+      "method": "automatic",
+      "place": {
+        "id": "osm-node-12813379988",
+        "name": "PLANET KA",
+        "latitude": 49.0039247,
+        "longitude": 8.4304598,
+        "address": "Alter Schlachthof 4, 76131 Karlsruhe",
+        "url": "https://www.openstreetmap.org/node/12813379988",
+        "category": "amenity",
+        "type": "planetarium",
+        "city": "Karlsruhe",
+        "district": "Oststadt",
+        "locality": "Oststadt Südlicher Teil",
+        "street": "Alter Schlachthof",
+        "houseNumber": "4",
+        "outsideContext": false
+      },
+      "candidates": [
+        {
+          "id": "osm-node-12813379988",
+          "name": "PLANET KA",
+          "latitude": 49.0039247,
+          "longitude": 8.4304598,
+          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/node/12813379988",
+          "category": "amenity",
+          "type": "planetarium",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Oststadt Südlicher Teil",
+          "street": "Alter Schlachthof",
+          "houseNumber": "4",
+          "score": 1.0,
+          "exact": true,
+          "outsideContext": false
+        },
+        {
+          "id": "osm-way-119746318",
+          "name": "Alter Schlachthof 4",
+          "latitude": 49.0039151,
+          "longitude": 8.4304661,
+          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
+          "url": "https://www.openstreetmap.org/way/119746318",
+          "category": "building",
+          "type": "industrial",
+          "city": "Karlsruhe",
+          "district": "Oststadt",
+          "locality": "Oststadt Südlicher Teil",
+          "street": "Alter Schlachthof",
+          "houseNumber": "4",
+          "score": 0.286,
+          "exact": false,
+          "outsideContext": false
+        }
+      ],
+      "eventCount": 47,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Alter Schlachthof 4",
+          "city": "Karlsruhe",
+          "postalCode": "76131",
+          "address": "Alter Schlachthof 4, 76131 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/sportveranstaltung/cosmic_flow_yoga_unter_sternen-5"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-305cb084d8ab4acf",
+          "title": "3-2-1 Liftoff!",
+          "date": "2026-12-31",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/3_2_1_liftoff-15"
+        },
+        {
+          "id": "karlsruhe-a0a820219087537f",
+          "title": "Zeitreise - Vom Urknall zum Menschen",
+          "date": "2026-12-31",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/zeitreise_vom_urknall_zum_menschen-108"
+        },
+        {
+          "id": "karlsruhe-92584a4736bb18da",
+          "title": "Aurora - Wunder des Nordlichts",
+          "date": "2026-12-31",
+          "url": "https://kalender.karlsruhe.de/db/termine/wirtschaft/aurora_wunder_des_nordlichts-137"
+        },
+        {
+          "id": "karlsruhe-cb88b6b58f7035b8",
+          "title": "Musik & Kosmos: \"Stars of Classic\"",
+          "date": "2026-12-31",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/musik_kosmos_stars_of_classic-63"
         }
       ]
     },
@@ -16187,6 +16187,67 @@
       ]
     },
     {
+      "key": "venue-e4daa9604584095f0306",
+      "location": "Jakobskirche, Wolfartsweier",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-103573224",
+        "name": "Evangelische Jakobskirche",
+        "latitude": 48.9755135,
+        "longitude": 8.4517825,
+        "address": "Wettersteinstraße 17, 76228 Karlsruhe-Wolfartsweier",
+        "url": "https://www.openstreetmap.org/way/103573224",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Wettersteinstraße",
+        "houseNumber": "17",
+        "city": "Karlsruhe",
+        "district": "Wolfartsweier"
+      },
+      "candidates": [],
+      "eventCount": 13,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1075407",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-03",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075407-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1108419",
+          "title": "Genussvoll Glauben - Biblisches Whiskytasting",
+          "date": "2027-01-10",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1108419-genussvoll-glauben-biblisches-whiskytasting/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-988951",
+          "title": "Taizégebet",
+          "date": "2027-01-15",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988951-taizegebet/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-988953",
+          "title": "Taizégebet",
+          "date": "2027-01-29",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988953-taizegebet/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
       "key": "venue-9acdf7c05c7ed74f5b02",
       "location": "Löwensaal Nöttingen",
       "scope": "remchingen",
@@ -16508,67 +16569,6 @@
       ]
     },
     {
-      "key": "venue-e4daa9604584095f0306",
-      "location": "Jakobskirche, Wolfartsweier",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-103573224",
-        "name": "Evangelische Jakobskirche",
-        "latitude": 48.9755135,
-        "longitude": 8.4517825,
-        "address": "Wettersteinstraße 17, 76228 Karlsruhe-Wolfartsweier",
-        "url": "https://www.openstreetmap.org/way/103573224",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Wettersteinstraße",
-        "houseNumber": "17",
-        "city": "Karlsruhe",
-        "district": "Wolfartsweier"
-      },
-      "candidates": [],
-      "eventCount": 12,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1075407",
-          "title": "Gottesdienst mit Abendmahl",
-          "date": "2027-01-03",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075407-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1108419",
-          "title": "Genussvoll Glauben - Biblisches Whiskytasting",
-          "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1108419-genussvoll-glauben-biblisches-whiskytasting/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-988951",
-          "title": "Taizégebet",
-          "date": "2027-01-15",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988951-taizegebet/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-988953",
-          "title": "Taizégebet",
-          "date": "2027-01-29",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/988953-taizegebet/?vt=1&cb-id=193413"
-        }
-      ]
-    },
-    {
       "key": "venue-990d989f75d480926f5e",
       "location": "Rathausplatz Grötzingen",
       "scope": "groetzingen",
@@ -16872,6 +16872,67 @@
       ]
     },
     {
+      "key": "venue-bab6179984b29f16edd2",
+      "location": "Evang. Kirche Hohenwettersbach, Hohenwettersbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-98775712",
+        "name": "Evangelische Kirche",
+        "latitude": 48.9651924,
+        "longitude": 8.4771339,
+        "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
+        "url": "https://www.openstreetmap.org/way/98775712",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Kirchplatz",
+        "houseNumber": "2",
+        "city": "Karlsruhe",
+        "district": "Hohenwettersbach"
+      },
+      "candidates": [],
+      "eventCount": 11,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-1137586",
+          "title": "Gottesdienst",
+          "date": "2027-01-10",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1137586-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075515",
+          "title": "Gottesdienst",
+          "date": "2027-01-24",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075515-gottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075559",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-31",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075559-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1093908",
+          "title": "Seniorennachmittag 65+ Hohenwettersbach-Bergwald",
+          "date": "2027-02-02",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1093908-seniorennachmittag-65-hohenwettersbach-bergwald/?vt=1&cb-id=193413"
+        }
+      ]
+    },
+    {
       "key": "venue-a2395784604302990249",
       "location": "Lohwäldle Ittersbach",
       "scope": null,
@@ -17129,26 +17190,26 @@
       ]
     },
     {
-      "key": "venue-bab6179984b29f16edd2",
-      "location": "Evang. Kirche Hohenwettersbach, Hohenwettersbach",
+      "key": "venue-a7d21209299b1a797126",
+      "location": "Evang. Kirche Grünwettersbach, Grünwettersbach",
       "scope": null,
       "scopeLabel": "Ortskontext offen",
       "status": "resolved",
       "reason": "Einmalig bestätigte Zuordnung.",
       "method": "reviewed",
       "place": {
-        "id": "osm-way-98775712",
-        "name": "Evangelische Kirche",
-        "latitude": 48.9651924,
-        "longitude": 8.4771339,
-        "address": "Kirchplatz 2, 76228 Karlsruhe-Hohenwettersbach",
-        "url": "https://www.openstreetmap.org/way/98775712",
+        "id": "osm-way-98319058",
+        "name": "Evangelische Kirche Grünwettersbach",
+        "latitude": 48.9585204,
+        "longitude": 8.4656313,
+        "address": "Am Steinhäusle 10, 76228 Karlsruhe-Grünwettersbach",
+        "url": "https://www.openstreetmap.org/way/98319058",
         "category": "amenity",
         "type": "place_of_worship",
-        "street": "Kirchplatz",
-        "houseNumber": "2",
+        "street": "Am Steinhäusle",
+        "houseNumber": "10",
         "city": "Karlsruhe",
-        "district": "Hohenwettersbach"
+        "district": "Grünwettersbach"
       },
       "candidates": [],
       "eventCount": 10,
@@ -17164,28 +17225,28 @@
       ],
       "examples": [
         {
-          "id": "bergdoerfer-1137586",
+          "id": "bergdoerfer-1075451",
+          "title": "Taufgottesdienst",
+          "date": "2027-01-09",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075451-taufgottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075427",
           "title": "Gottesdienst",
           "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1137586-gottesdienst/?vt=1&cb-id=193413"
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075427-gottesdienst/?vt=1&cb-id=193413"
         },
         {
-          "id": "bergdoerfer-1075515",
+          "id": "bergdoerfer-1090232",
+          "title": "Ökumenische Bibelwoche",
+          "date": "2027-01-26",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1090232-oekumenische-bibelwoche/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075583",
           "title": "Gottesdienst",
-          "date": "2027-01-24",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075515-gottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075559",
-          "title": "Gottesdienst mit Abendmahl",
           "date": "2027-01-31",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075559-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1093908",
-          "title": "Seniorennachmittag 65+ Hohenwettersbach-Bergwald",
-          "date": "2027-02-02",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1093908-seniorennachmittag-65-hohenwettersbach-bergwald/?vt=1&cb-id=193413"
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075583-gottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -17535,67 +17596,6 @@
           "title": "Robin Hood",
           "date": "2027-01-03",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/robin_hood-4"
-        }
-      ]
-    },
-    {
-      "key": "venue-a7d21209299b1a797126",
-      "location": "Evang. Kirche Grünwettersbach, Grünwettersbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-98319058",
-        "name": "Evangelische Kirche Grünwettersbach",
-        "latitude": 48.9585204,
-        "longitude": 8.4656313,
-        "address": "Am Steinhäusle 10, 76228 Karlsruhe-Grünwettersbach",
-        "url": "https://www.openstreetmap.org/way/98319058",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Am Steinhäusle",
-        "houseNumber": "10",
-        "city": "Karlsruhe",
-        "district": "Grünwettersbach"
-      },
-      "candidates": [],
-      "eventCount": 9,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1075451",
-          "title": "Taufgottesdienst",
-          "date": "2027-01-09",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075451-taufgottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075427",
-          "title": "Gottesdienst",
-          "date": "2027-01-10",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075427-gottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1090232",
-          "title": "Ökumenische Bibelwoche",
-          "date": "2027-01-26",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1090232-oekumenische-bibelwoche/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075583",
-          "title": "Gottesdienst",
-          "date": "2027-01-31",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075583-gottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -18055,6 +18055,67 @@
           "title": "Die Asiatische Hornisse - gekommen, um zu bleiben? - Vortrag von Heike Jung und Reiner Ewald",
           "date": "2027-03-04",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "key": "venue-c1425733d9e93a55d45a",
+      "location": "Waldenserkirche, Palmbach",
+      "scope": null,
+      "scopeLabel": "Ortskontext offen",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-100292905",
+        "name": "Waldenserkirche",
+        "latitude": 48.9458719,
+        "longitude": 8.4819152,
+        "address": "Talstraße 43a, 76228 Karlsruhe-Palmbach",
+        "url": "https://www.openstreetmap.org/way/100292905",
+        "category": "amenity",
+        "type": "place_of_worship",
+        "street": "Talstraße",
+        "houseNumber": "43a",
+        "city": "Karlsruhe",
+        "district": "Palmbach"
+      },
+      "candidates": [],
+      "eventCount": 9,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "bergdoerfer"
+      ],
+      "sources": [
+        "Evangelische Gemeinde Bergdörfer"
+      ],
+      "examples": [
+        {
+          "id": "bergdoerfer-910932",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2026-12-31",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910932-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075485",
+          "title": "Gottesdienst mit Abendmahl",
+          "date": "2027-01-17",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075485-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075573",
+          "title": "Abendgottesdienst",
+          "date": "2027-01-31",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075573-abendgottesdienst/?vt=1&cb-id=193413"
+        },
+        {
+          "id": "bergdoerfer-1075705",
+          "title": "Gottesdienst",
+          "date": "2027-02-21",
+          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075705-gottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
@@ -18662,67 +18723,6 @@
           "title": "FC-Jugencamp 2027",
           "date": "2027-08-02",
           "url": "https://www.walzbachtal.de/veranstaltung/FC-Jugencamp-2027-event-appointment5839"
-        }
-      ]
-    },
-    {
-      "key": "venue-c1425733d9e93a55d45a",
-      "location": "Waldenserkirche, Palmbach",
-      "scope": null,
-      "scopeLabel": "Ortskontext offen",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-100292905",
-        "name": "Waldenserkirche",
-        "latitude": 48.9458719,
-        "longitude": 8.4819152,
-        "address": "Talstraße 43a, 76228 Karlsruhe-Palmbach",
-        "url": "https://www.openstreetmap.org/way/100292905",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Talstraße",
-        "houseNumber": "43a",
-        "city": "Karlsruhe",
-        "district": "Palmbach"
-      },
-      "candidates": [],
-      "eventCount": 8,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-910932",
-          "title": "Gottesdienst mit Abendmahl",
-          "date": "2026-12-31",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/910932-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075485",
-          "title": "Gottesdienst mit Abendmahl",
-          "date": "2027-01-17",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075485-gottesdienst-mit-abendmahl/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075573",
-          "title": "Abendgottesdienst",
-          "date": "2027-01-31",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075573-abendgottesdienst/?vt=1&cb-id=193413"
-        },
-        {
-          "id": "bergdoerfer-1075705",
-          "title": "Gottesdienst",
-          "date": "2027-02-21",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1075705-gottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
