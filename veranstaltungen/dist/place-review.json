@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T19:57:11+00:00",
+  "generatedAt": "2027-01-02T06:34:13+00:00",
   "attribution": {
     "text": "© OpenStreetMap contributors · ODbL",
     "url": "https://www.openstreetmap.org/copyright"
@@ -9,20 +9,22 @@
     "venues": 623,
     "venueStatuses": {
       "missing": 13,
-      "review": 293,
+      "review": 292,
       "excluded": 6,
+      "queued": 1,
       "resolved": 311
     },
-    "upcomingEvents": 2398,
+    "upcomingEvents": 2394,
     "eventStatuses": {
-      "resolved": 1574,
+      "resolved": 1572,
       "missing": 173,
-      "review": 636,
-      "excluded": 15
+      "review": 633,
+      "excluded": 15,
+      "queued": 1
     }
   },
   "lookup": {
-    "requested": 5,
+    "requested": 2,
     "failures": []
   },
   "rows": [
@@ -217,7 +219,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 20,
+      "eventCount": 19,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -229,12 +231,6 @@
         "Grötzingen · Jahresprogramm"
       ],
       "examples": [
-        {
-          "id": "groetzingen-jahresprogramm-annual-2027-002",
-          "title": "23. Grötzinger Fotoausstellung",
-          "date": "2027-01-01",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=1"
-        },
         {
           "id": "groetzingen-jahresprogramm-annual-2027-003",
           "title": "23. Grötzinger Fotoausstellung",
@@ -251,6 +247,12 @@
           "id": "groetzingen-jahresprogramm-annual-2027-005",
           "title": "23. Grötzinger Fotoausstellung",
           "date": "2027-01-04",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=1"
+        },
+        {
+          "id": "groetzingen-jahresprogramm-annual-2027-006",
+          "title": "23. Grötzinger Fotoausstellung",
+          "date": "2027-01-05",
           "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=1"
         }
       ]
@@ -4770,44 +4772,6 @@
       ]
     },
     {
-      "key": "venue-f4b738b1858395a9f44d",
-      "location": "Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "review",
-      "reason": "Kein eindeutig passender Spielort gefunden.",
-      "method": null,
-      "place": null,
-      "candidates": [],
-      "eventCount": 2,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "durlach",
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Durlacher.de · Durlacher Kalender",
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "durlach-12176-2027-01-01-1400",
-          "title": "Neujahrsschwimmen der DLRG",
-          "date": "2027-01-01",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=12176&tx_events2_list%5Btimestamp%5D=1798808400&cHash=4b155adc06c0882580196b6cb36fd446"
-        },
-        {
-          "id": "groetzingen-jahresprogramm-annual-2027-012",
-          "title": "Christbaumsammlung",
-          "date": "2027-01-09",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=2"
-        }
-      ]
-    },
-    {
       "key": "venue-c3c528aa3b8a5964f34a",
       "location": "Hof der \"Alten Schule\" Spöck",
       "scope": null,
@@ -6176,7 +6140,7 @@
           "id": "durlach-10424-2026-12-23-unknown",
           "title": "Weihnachtsferien",
           "date": "2026-12-23",
-          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=10424&tx_events2_list%5Btimestamp%5D=1798758000&cHash=04c34b052b083a0ff39f63a597963c68"
+          "url": "https://www.durlacher.de/durlacher-kalender/ereignis?tx_events2_list%5Baction%5D=show&tx_events2_list%5Bcontroller%5D=Day&tx_events2_list%5Bevent%5D=10424&tx_events2_list%5Btimestamp%5D=1798844400&cHash=f5c2a373ac0f42c4560ecfb4767f76c3"
         }
       ]
     },
@@ -6484,127 +6448,6 @@
           "title": "Jahreshauptversammlung",
           "date": "2027-03-05",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=4"
-        }
-      ]
-    },
-    {
-      "key": "venue-5a2360d6b7c5beb95e1d",
-      "location": "Badestrand, Baggersee Grötzingen",
-      "scope": "groetzingen",
-      "scopeLabel": "Grötzingen",
-      "status": "review",
-      "reason": "Nur ähnliche Namen gefunden; Vorschlag bitte prüfen.",
-      "method": null,
-      "place": null,
-      "candidates": [
-        {
-          "id": "osm-way-296314001",
-          "name": "Badestelle Grötzinger Baggersee",
-          "latitude": 49.0276934,
-          "longitude": 8.5030588,
-          "address": "Im Stalbühl, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/296314001",
-          "category": "leisure",
-          "type": "swimming_area",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Im Stalbühl",
-          "houseNumber": "",
-          "score": 0.706,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13609780889",
-          "name": "Grötzinger Baggersee",
-          "latitude": 49.0285118,
-          "longitude": 8.5053947,
-          "address": "Im Stalbühl, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13609780889",
-          "category": "information",
-          "type": "board",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Im Stalbühl",
-          "houseNumber": "",
-          "score": 0.6,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13609786419",
-          "name": "Grötzinger Baggersee",
-          "latitude": 49.0270165,
-          "longitude": 8.5030218,
-          "address": "Im Stalbühl, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13609786419",
-          "category": "information",
-          "type": "board",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Im Stalbühl",
-          "houseNumber": "",
-          "score": 0.6,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-node-13609789401",
-          "name": "Grötzinger Baggersee",
-          "latitude": 49.0264668,
-          "longitude": 8.5012617,
-          "address": "Bruchwaldstraße, 76229 Karlsruhe",
-          "url": "https://www.openstreetmap.org/node/13609789401",
-          "category": "information",
-          "type": "board",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "Nördlich der Pfinz",
-          "street": "Bruchwaldstraße",
-          "houseNumber": "",
-          "score": 0.6,
-          "exact": false,
-          "outsideContext": false
-        },
-        {
-          "id": "osm-way-309275585",
-          "name": "Grötzinger Baggersee",
-          "latitude": 49.0309833,
-          "longitude": 8.502111,
-          "address": "Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/309275585",
-          "category": "water",
-          "type": "lake",
-          "city": "Karlsruhe",
-          "district": "Grötzingen",
-          "locality": "",
-          "street": "",
-          "houseNumber": "",
-          "score": 0.6,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "groetzingen-jahresprogramm"
-      ],
-      "sources": [
-        "Grötzingen · Jahresprogramm"
-      ],
-      "examples": [
-        {
-          "id": "groetzingen-jahresprogramm-annual-2027-001",
-          "title": "Neujahrsschwimmen",
-          "date": "2027-01-01",
-          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=1"
         }
       ]
     },
@@ -9030,6 +8873,36 @@
       ]
     },
     {
+      "key": "venue-f4b738b1858395a9f44d",
+      "location": "Grötzingen",
+      "scope": "groetzingen",
+      "scopeLabel": "Grötzingen",
+      "status": "review",
+      "reason": "Kein eindeutig passender Spielort gefunden.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "groetzingen-jahresprogramm"
+      ],
+      "sources": [
+        "Grötzingen · Jahresprogramm"
+      ],
+      "examples": [
+        {
+          "id": "groetzingen-jahresprogramm-annual-2027-012",
+          "title": "Christbaumsammlung",
+          "date": "2027-01-09",
+          "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/017_Stadtteile_und_Umgebung/Groetzingen/2026-10_Jahresprogramm_Groetzingen_2027_im_CD_Stand_14_12.pdf#page=2"
+        }
+      ]
+    },
+    {
       "key": "venue-751fc86ac7786ca7df01",
       "location": "Heynlinschule Stein",
       "scope": null,
@@ -9894,6 +9767,44 @@
           "title": "Vortrag",
           "date": "2027-04-08",
           "url": "https://www.koenigsbach-stein.de/veranstaltungen/?seite=6"
+        }
+      ]
+    },
+    {
+      "key": "venue-048569c1acc31d2db11f",
+      "location": "Kongresszentrum Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "queued",
+      "reason": "Automatischer Abruf vorgemerkt; zuerst einen der nächsten Aktualisierungsläufe abwarten.",
+      "method": null,
+      "place": null,
+      "candidates": [],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [
+        {
+          "street": "Festplatz 9",
+          "city": "Karlsruhe",
+          "postalCode": "76133",
+          "address": "Festplatz 9, 76133 Karlsruhe",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/die_welt_abba_show"
+        }
+      ],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-e7596e9ac756060c",
+          "title": "Die Nacht der Musicals",
+          "date": "2027-01-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/musik/die_nacht_der_musicals"
         }
       ]
     },
@@ -14733,7 +14644,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 38,
+      "eventCount": 37,
       "reviewNote": "",
       "sourceAddresses": [
         {
@@ -14754,12 +14665,6 @@
       ],
       "examples": [
         {
-          "id": "karlsruhe-47e06f99a7d07fca",
-          "title": "Pink Floyd - The DARK SIDE of the MOON",
-          "date": "2027-01-01",
-          "url": "https://kalender.karlsruhe.de/db/termine/musik/pink_floyd_the_dark_side_of_the_moon-64"
-        },
-        {
           "id": "karlsruhe-19ccf647289d2c3e",
           "title": "Dinosaurier - die Geschichte des Überlebens",
           "date": "2027-01-02",
@@ -14776,6 +14681,12 @@
           "title": "Zeitreise - Vom Urknall zum Menschen",
           "date": "2027-01-02",
           "url": "https://kalender.karlsruhe.de/db/termine/literatur/zeitreise_vom_urknall_zum_menschen-109"
+        },
+        {
+          "id": "karlsruhe-b919582803a446e2",
+          "title": "Aurora - Wunder des Nordlichts",
+          "date": "2027-01-02",
+          "url": "https://kalender.karlsruhe.de/db/termine/literatur/aurora_wunder_des_nordlichts-139"
         }
       ]
     },
@@ -15029,7 +14940,7 @@
           "outsideContext": false
         }
       ],
-      "eventCount": 26,
+      "eventCount": 25,
       "reviewNote": "",
       "sourceAddresses": [],
       "organizer": "",
@@ -15041,12 +14952,6 @@
         "Evangelische Kirche Grötzingen"
       ],
       "examples": [
-        {
-          "id": "eki-groetzingen-1035639-2027-01-01-2000",
-          "title": "Posaunenchor",
-          "date": "2027-01-01",
-          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035639-posaunenchor/?vt=1&cb-id=118282"
-        },
         {
           "id": "eki-groetzingen-1035640-2027-01-08-2000",
           "title": "Posaunenchor",
@@ -15064,6 +14969,12 @@
           "title": "Gottesdienst in der Predigtreihe \"Tatort Bibel\" (MLH)",
           "date": "2027-01-10",
           "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1101412-gottesdienst-in-der-predigtreihe-tatort-bibel-mlh/?vt=1&cb-id=118282"
+        },
+        {
+          "id": "eki-groetzingen-1035641-2027-01-15-2000",
+          "title": "Posaunenchor",
+          "date": "2027-01-15",
+          "url": "https://eki-groetzingen.de/terminkalender/detail/termin/id/1035641-posaunenchor/?vt=1&cb-id=118282"
         }
       ]
     },
@@ -22920,16 +22831,16 @@
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-7"
         },
         {
-          "id": "karlsruhe-099b9943ea903e8f",
-          "title": "Show must go on",
-          "date": "2026-12-29",
-          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6"
-        },
-        {
           "id": "karlsruhe-aea6d977a8526ed1",
           "title": "Show must go on",
           "date": "2026-12-29",
           "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-8"
+        },
+        {
+          "id": "karlsruhe-099b9943ea903e8f",
+          "title": "Show must go on",
+          "date": "2026-12-29",
+          "url": "https://kalender.karlsruhe.de/db/termine/theater/show_must_go_on-6"
         }
       ]
     },
@@ -33942,6 +33853,63 @@
       ]
     },
     {
+      "key": "venue-0753356160b6e175035e",
+      "location": "Messe Karlsruhe",
+      "scope": "karlsruhe",
+      "scopeLabel": "Karlsruhe und Umgebung",
+      "status": "resolved",
+      "reason": "Einmalig bestätigte Zuordnung.",
+      "method": "reviewed",
+      "place": {
+        "id": "osm-way-15385485",
+        "name": "Messe Karlsruhe",
+        "latitude": 48.980865,
+        "longitude": 8.3304163,
+        "address": "Messeallee 1, 76287 Rheinstetten",
+        "url": "https://www.openstreetmap.org/way/15385485",
+        "category": "amenity",
+        "type": "exhibition_centre",
+        "street": "Messeallee",
+        "houseNumber": "1"
+      },
+      "candidates": [
+        {
+          "id": "osm-way-15385485",
+          "name": "Messe Karlsruhe",
+          "latitude": 48.980865,
+          "longitude": 8.3304163,
+          "address": "Messeallee 1, 76287 Rheinstetten",
+          "url": "https://www.openstreetmap.org/way/15385485",
+          "category": "amenity",
+          "type": "exhibition_centre",
+          "street": "Messeallee",
+          "houseNumber": "1",
+          "score": 1.0,
+          "exact": false,
+          "outsideContext": true
+        }
+      ],
+      "eventCount": 1,
+      "reviewNote": "",
+      "sourceAddresses": [],
+      "organizer": "",
+      "sourceContext": null,
+      "sourceIds": [
+        "karlsruhe"
+      ],
+      "sources": [
+        "Stadt Karlsruhe"
+      ],
+      "examples": [
+        {
+          "id": "karlsruhe-3976832723d4b2ab",
+          "title": "Einstieg Beruf 2027",
+          "date": "2027-01-16",
+          "url": "https://kalender.karlsruhe.de/db/termine/messen_und_kongresse/einstieg_beruf2027n"
+        }
+      ]
+    },
+    {
       "key": "venue-fb41e204e5682c8feaa8",
       "location": "Mineralix-Arena",
       "scope": "weingarten",
@@ -37232,64 +37200,6 @@
           "title": "Komm ich zeig dir die Natur: Blühender Moorwald erleben",
           "date": "2027-05-21",
           "url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1008/komm-ich-zeig-dir-die-natur-bluehender-moorwald-erleben"
-        }
-      ]
-    },
-    {
-      "key": "venue-037a7207b9715295eb7d",
-      "location": "Trinitatiskirche Aue, Karlsruhe-Durlach-Aue",
-      "scope": "durlach",
-      "scopeLabel": "Durlach",
-      "status": "resolved",
-      "reason": "Einmalig bestätigte Zuordnung.",
-      "method": "reviewed",
-      "place": {
-        "id": "osm-way-118300723",
-        "name": "Trinitatiskirche Aue",
-        "latitude": 48.9881955,
-        "longitude": 8.4608505,
-        "address": "Brühlstraße 37, 76227 Karlsruhe-Durlach-Aue",
-        "url": "https://www.openstreetmap.org/way/118300723",
-        "category": "amenity",
-        "type": "place_of_worship",
-        "street": "Brühlstraße",
-        "houseNumber": "37",
-        "city": "Karlsruhe"
-      },
-      "candidates": [
-        {
-          "id": "osm-way-118300723",
-          "name": "Trinitatiskirche",
-          "latitude": 48.9882143,
-          "longitude": 8.4608668,
-          "address": "Brühlstraße 37, 76227 Karlsruhe",
-          "url": "https://www.openstreetmap.org/way/118300723",
-          "category": "amenity",
-          "type": "place_of_worship",
-          "street": "Brühlstraße",
-          "houseNumber": "37",
-          "score": 0.93,
-          "exact": false,
-          "outsideContext": false
-        }
-      ],
-      "eventCount": 1,
-      "reviewNote": "",
-      "sourceAddresses": [],
-      "organizer": "",
-      "sourceContext": null,
-      "sourceIds": [
-        "bergdoerfer"
-      ],
-      "sources": [
-        "Evangelische Gemeinde Bergdörfer"
-      ],
-      "examples": [
-        {
-          "id": "bergdoerfer-1097607",
-          "title": "Regio-Gottesdienst",
-          "date": "2027-01-01",
-          "url": "https://www.bergdoerfer.info/termine-2/detail/termin/id/1097607-regio-gottesdienst/?vt=1&cb-id=193413"
         }
       ]
     },
